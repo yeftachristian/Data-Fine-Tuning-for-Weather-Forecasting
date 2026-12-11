@@ -1,0 +1,38 @@
+[
+  {
+    "series": "batam_kota",
+    "hourly_rows": 52608,
+    "hourly_targets_identical_to": "batam_kota",
+    "identical": true
+  },
+  {
+    "series": "batu_aji",
+    "hourly_rows": 52608,
+    "hourly_targets_identical_to": "batam_kota",
+    "identical": true
+  },
+  {
+    "series": "batu_ampar",
+    "hourly_rows": 52608,
+    "hourly_targets_identical_to": "batam_kota",
+    "identical": true
+  },
+  {
+    "series": "lubuk_baja",
+    "hourly_rows": 52608,
+    "hourly_targets_identical_to": "batam_kota",
+    "identical": true
+  },
+  {
+    "series": "sagulung",
+    "hourly_rows": 52608,
+    "hourly_targets_identical_to": "batam_kota",
+    "identical": true
+  },
+  {
+    "series": "sei_beduk",
+    "hourly_rows": 52608,
+    "hourly_targets_identical_to": "batam_kota",
+    "identical": true
+  }
+]

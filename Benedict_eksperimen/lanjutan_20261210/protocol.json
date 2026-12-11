@@ -1,0 +1,138 @@
+{
+  "purpose": "Retrospective aligned-data retraining and paired optimization-budget controls; this is not a new untouched final test",
+  "created_local_date": "2026-12-10",
+  "timezone": "Asia/Jakarta",
+  "cached_hourly_timezone_assumption": "Asia/Singapore, as specified by archived downloader; convert to Asia/Jakarta before aggregation",
+  "origin_local_time": "07:00",
+  "target_label_D": {
+    "temperature": "(2*T(D,07)+T(D,13)+T(D,18))/4",
+    "humidity": "(2*RH(D,07)+RH(D,13)+RH(D,18))/4",
+    "rainfall": "accumulation over (D 07:00, D+1 07:00]; hourly stamps represent preceding-hour sums; BMKG RR dated D+1 maps to D"
+  },
+  "availability": "Input label D-1 rainfall ends at origin D07; assume immediate availability, which is an idealized retrospective convention",
+  "features": [
+    "temperature",
+    "humidity",
+    "precipitation",
+    "doy_sin",
+    "doy_cos"
+  ],
+  "input_days": 30,
+  "horizon_days": 7,
+  "qc": "temperature 15-40 C and humidity 0-100%; negative rain missing, no arbitrary upper rain cutoff",
+  "missing": "causal forward-fill of inputs only; do not backfill; keep observed missing labels and use masked training loss and metrics",
+  "primary_8888": "missing: original legend does not establish a numerical trace amount",
+  "sensitivity_8888": "zero: reconstruct station inputs and targets and rerun inference with the same grid-trained weights; no station data fit model weights",
+  "train_A_before": "2024-03-14",
+  "validation_A_before": "2025-02-06",
+  "test_A_data_end": "2025-12-31",
+  "train_B_before": "2023-12-16",
+  "validation_B_before": "2024-06-16",
+  "test_B_data_range": [
+    "2024-06-16",
+    "2026-06-14"
+  ],
+  "test_C_target_range": [
+    "2026-01-01",
+    "2026-09-30"
+  ],
+  "test_windows": "A/B inputs and targets inside test partition; C uses preceding 30-day context; same dates for all methods within each comparison",
+  "architecture": {
+    "model_type": "lstm",
+    "hidden": 64,
+    "weight_decay": 0.001,
+    "linear_skip": true,
+    "layers": 2,
+    "dropout": 0.2
+  },
+  "selection": "freeze architecture and inputs from earlier work; no new feature or architecture search on the previously inspected test periods",
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "batch_size": 64,
+  "base_CL": {
+    "optimizer": "AdamW",
+    "lr": 0.001,
+    "epochs_max": 50,
+    "early_stopping_patience": 10,
+    "scheduler": "ReduceLROnPlateau factor 0.5 patience 5"
+  },
+  "base_FL": {
+    "optimizer": "AdamW with reset for each client/round",
+    "lr": 0.001,
+    "rounds": 20,
+    "local_epochs": 5,
+    "all_clients": true,
+    "selection": "best common validation loss"
+  },
+  "fine_tuning": {
+    "optimizer": "new AdamW",
+    "lr": 0.0001,
+    "scheduler": "none",
+    "update_budget": "20 * ceil(n_public_training_windows / 64)",
+    "checkpoint_interval_updates": "ceil(n_public_training_windows/64)",
+    "early_stopping": false,
+    "selection": "final weights after the identical retained update budget; validation recorded for diagnostics only",
+    "batches": "exactly 64 examples per update, cyclic shuffled sampling; no short final batch"
+  },
+  "fine_tuning_arms": [
+    "FL-publicFT",
+    "FL-clientFT",
+    "CL-publicFT",
+    "CL-clientFT"
+  ],
+  "control_logic": "Within each base model, publicFT and clientFT start from identical weights and have identical gradient-update budgets, optimizer settings, validation schedule, and fixed global client-training class weight",
+  "loss": "masked scaled regression MSE plus masked BCE; class weight dry/wet clipped 0.1-10 computed once on client training labels and shared across clients and FT arms",
+  "threshold": "maximize validation HSS over 0.01..0.99, ties toward 0.5",
+  "baselines": [
+    "Persistence",
+    "WindowMean",
+    "Ridge with alpha selected on validation from 0.1,1,10,100"
+  ],
+  "statistics": "paired forecast-origin loss differences averaged across zones/seeds; DM-HLN with lag 6; Holm jointly over all prespecified pairs and three variables within each test dataset; primary paired ratio moving-block bootstrap 14 days, 5000 draws; individual intervals, no equivalence claim",
+  "pairs": [
+    [
+      "FL-publicFT",
+      "FL"
+    ],
+    [
+      "FL-publicFT",
+      "CL"
+    ],
+    [
+      "FL-publicFT",
+      "FL-clientFT"
+    ],
+    [
+      "CL-publicFT",
+      "CL-clientFT"
+    ],
+    [
+      "FL-publicFT",
+      "CL-publicFT"
+    ],
+    [
+      "FL",
+      "CL"
+    ],
+    [
+      "FL-publicFT",
+      "Ridge"
+    ],
+    [
+      "FL-clientFT",
+      "FL"
+    ],
+    [
+      "CL-clientFT",
+      "CL"
+    ]
+  ],
+  "matched_station_grid": "Evaluate B-trained models on paired BMKG and Nongsa grid windows using the same origin dates; report end-to-end grid versus station errors without attributing their difference to a single causal mechanism",
+  "operational_limit": "Historical gridded products are retrospective proxy observations; availability and later revision at real forecast issue times are not verified",
+  "pre_run_amendment": "Before any training: select final fine-tuning weights so paired arms have identical retained update counts, avoiding validation-selected budget differences."
+}

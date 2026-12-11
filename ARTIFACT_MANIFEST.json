@@ -1,0 +1,1111 @@
+{
+  "version": "1.0.0",
+  "scope": "No BMKG raw/derived series or foldB per-window outputs",
+  "files": [
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/COMPLETE.txt",
+      "sha256": "3ecdccf7d773862c63e6108d373cd88ea4e14083d73dfb29341d2b2bdfb1175d",
+      "bytes": 46
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/environment.json",
+      "sha256": "e4b4a0be7f5f5d1afbc252886616741e7e66b35c6d5c924f7208c002021a3adf",
+      "bytes": 788
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/metrics.json",
+      "sha256": "3162886d40c9d428c6e5cf97cde159f25ef49127e87612b8c0e4480be2508467",
+      "bytes": 133829
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-clientFT__s42.npz",
+      "sha256": "2529ce827317afc0d639f738e942bb608d23e1367241e21f3211f5565e8485fc",
+      "bytes": 202939
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-clientFT__s43.npz",
+      "sha256": "99892a24cfa92a4aeeaf939951b7cfe7d3833e22a33bb28f73b597d9334c5e08",
+      "bytes": 203248
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-clientFT__s44.npz",
+      "sha256": "2c90612371a9b97b1871a8f427c9f5e824a7b80c9541dd307a69c4d18e01b63c",
+      "bytes": 202962
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-clientFT__s45.npz",
+      "sha256": "f450de4fc49c0c022757bdef2f40e132091d35acc1946e52cd25742a1ae3fa8e",
+      "bytes": 202548
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-clientFT__s46.npz",
+      "sha256": "8637cfde56b57e5f582c008f49b2eafc8af0b2fca8270c7661948ce7c2370047",
+      "bytes": 203230
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-publicFT__s42.npz",
+      "sha256": "fc4a3690a5a7a87dea4f5175c00c0048da2ee6c0a088e3e0edd968fcb7a39de3",
+      "bytes": 202872
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-publicFT__s43.npz",
+      "sha256": "4bd9e8446a00df8a33e358b21b3f35a729c6e1a67ab97a321aa4642cea54b7f9",
+      "bytes": 203022
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-publicFT__s44.npz",
+      "sha256": "cab9ba21db66c996787b71409a0f47c65808030ca76bf5720240e54d734cde7d",
+      "bytes": 202552
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-publicFT__s45.npz",
+      "sha256": "6fd801b4aa68abaf402b5d59aecabc7eaf9f3b98a519052e3da22768f7c7b66d",
+      "bytes": 201877
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL-publicFT__s46.npz",
+      "sha256": "ce0f0cda2a65414e04c002c7737d8e3e20a8b458388164584c77315e3afbf0c6",
+      "bytes": 202754
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL__s42.npz",
+      "sha256": "4e2d9ffaba2d1594ec42ee265c76a3e446919710679e1c918a49b562f157bfb1",
+      "bytes": 203096
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL__s43.npz",
+      "sha256": "181589f6ce2fdebc1ec3267b1ac1d92a1cf1926c41aa1b662ea6faeb4739f094",
+      "bytes": 203583
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL__s44.npz",
+      "sha256": "cc863b7e8a4d844eea04c9c6271924294f9a99a3821f09455bbac2b4e9b65881",
+      "bytes": 202797
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL__s45.npz",
+      "sha256": "4a4ed76799883e17e7a6781c81efd58b8ab7fc8647c251313b1b18023ee2c41f",
+      "bytes": 203316
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__CL__s46.npz",
+      "sha256": "d644b5b8a36b995d916e79897525fb110f8fa5a0b21e461e1aad50ad0c81f7c1",
+      "bytes": 203232
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-clientFT__s42.npz",
+      "sha256": "01d4a6f186fa65342ceaee1b56f0f54d6bbe90b8ef46a4a4d181a5818b1763b1",
+      "bytes": 202536
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-clientFT__s43.npz",
+      "sha256": "b513564eefb16ec3fb4a067436032b5f144e91397246e8afc43218c7b76998b5",
+      "bytes": 202355
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-clientFT__s44.npz",
+      "sha256": "469fab02db51f21f10f14692dc04dfd2e10e3e320c47b9e30fc5986e5c8854ee",
+      "bytes": 202829
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-clientFT__s45.npz",
+      "sha256": "a476a3d1787317cf5f70cb5d1145a100f19e5203a7048326276cac297955e1ec",
+      "bytes": 202566
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-clientFT__s46.npz",
+      "sha256": "cdd959fe287df86141a34f335e680da14f35de273aec996f22da4c2591ae19b0",
+      "bytes": 203249
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-publicFT__s42.npz",
+      "sha256": "43407ef0463837fd5cc0ee7997a79a85c398262796bc8c0bb56362f126d7c65c",
+      "bytes": 202336
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-publicFT__s43.npz",
+      "sha256": "032000086195aa8c0223fa9eb6b95b0dd8431fde0839e72600143ed32fc78863",
+      "bytes": 202518
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-publicFT__s44.npz",
+      "sha256": "17b42cebcab9d1ac4ba0d5f9b3a253a56c046d21d63aea5a37a219308856e05f",
+      "bytes": 202818
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-publicFT__s45.npz",
+      "sha256": "63c601c2347bff1aed9c3547836c66d66affd5f4c8facedd0b0263b58b6ff6c9",
+      "bytes": 202360
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL-publicFT__s46.npz",
+      "sha256": "198b05afaef93624d044705d608fb8a9b33bfbcf2ea87f37efc512848f2744b4",
+      "bytes": 203516
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL__s42.npz",
+      "sha256": "0920f09d00763ad426295f48825c1f552ff249f4ccebbf432c96eb8aa9a46f1a",
+      "bytes": 202976
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL__s43.npz",
+      "sha256": "de0e358c053cfbc65558a01e3cdfe4996f33dc62b4f84988e7babcb6111177fd",
+      "bytes": 202845
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL__s44.npz",
+      "sha256": "1e526419b7717417517f1595764aafce15f6099853570d726d2cdae01eabf08b",
+      "bytes": 202818
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL__s45.npz",
+      "sha256": "8adac3d3c604598ebf4dfbbbb78ef1e2b55838958799314508c6cc2cbfad8cdf",
+      "bytes": 202723
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__FL__s46.npz",
+      "sha256": "388c8a25d32b1fe211b055a16fd49fd56f7b6fed5ec08b46cd531cb1d8b24d1b",
+      "bytes": 202903
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__Persistence__sdet.npz",
+      "sha256": "7f808533340362ea4a98396e2c1cff9af983cc9b8c561f8e6334f12de1bd6e40",
+      "bytes": 17320
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__Ridge__sdet.npz",
+      "sha256": "303103a10658bd369b71003959f2cad197ec5b496968254436dfe2296eece714",
+      "bytes": 199875
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__truth.npz",
+      "sha256": "02d8ef4a4c2836a99bdd4ea6757f762ef980731af44078e9da42a0a6a436a771",
+      "bytes": 19138
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/A__WindowMean__sdet.npz",
+      "sha256": "5e075ccecef3b1f7dbda349aef45a10ca8462de0a7cfa3615457646f342e9818",
+      "bytes": 24494
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-clientFT__s42.npz",
+      "sha256": "0350460971c8adceb2409fabd523501cf5dcee16546323c64dc4a0f229fceca1",
+      "bytes": 187134
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-clientFT__s43.npz",
+      "sha256": "4fe526412e0e76899c77268805407574a39a1ff98363ea5696b4c1e3694de752",
+      "bytes": 186912
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-clientFT__s44.npz",
+      "sha256": "81d31ac4fab5f3f26e72b1c9eee1b5c8d850c873956123edc844f3b0128f4a95",
+      "bytes": 187073
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-clientFT__s45.npz",
+      "sha256": "ab2ce26682983d5043d875074ddffd0e63554654e2118d3c3c702ce5fc81a32e",
+      "bytes": 186726
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-clientFT__s46.npz",
+      "sha256": "ab6c6350cc022f2f4c653a84d0383dbbae0e063312834c6137813b857d7c2d62",
+      "bytes": 186753
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-publicFT__s42.npz",
+      "sha256": "92d64097924075dc784672cd18aac9d3f369d22357a5973e147bd1459ff28aa5",
+      "bytes": 187116
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-publicFT__s43.npz",
+      "sha256": "d96df0d06ff20e2fe0acbab068ea1bcd2bcc9b666a214bc1600c553b2c9172ad",
+      "bytes": 187081
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-publicFT__s44.npz",
+      "sha256": "56b851ac4f2999ff47f8cd2aeed8cfdef9175ae0f061527ba629a509070974e6",
+      "bytes": 187320
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-publicFT__s45.npz",
+      "sha256": "9077880acf041e03f3a2c0b030296e989d87705d656cc566d1cff85eab3c8516",
+      "bytes": 187305
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL-publicFT__s46.npz",
+      "sha256": "c3b2bf70411aeef836d9ad5a5135a4f54a694dc3e5fb8127ed550793e38c07d4",
+      "bytes": 187163
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL__s42.npz",
+      "sha256": "62ea59bde9cd39e582de3cf854905717b8a6c668171dfa9353bda8cf3029d630",
+      "bytes": 186744
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL__s43.npz",
+      "sha256": "21109aa3bd685e4f8018f128f47b173ddaa748f62275b573e08655f4786a932d",
+      "bytes": 187177
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL__s44.npz",
+      "sha256": "ccd00b48095a40d2a7e9b5a3f332e1ba6e729af2908213caf4a0951fe132ede9",
+      "bytes": 187136
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL__s45.npz",
+      "sha256": "c787324daa0168fcfbbad5479c021c2bc3c233414dc5cf251c9efc9f1284a230",
+      "bytes": 186630
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__CL__s46.npz",
+      "sha256": "8c7e4ddc6d3b99daaa2e452bb2be10b04c910f7b58867c9cd2f0defd49bc8501",
+      "bytes": 186433
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-clientFT__s42.npz",
+      "sha256": "9df9d1e09839b55eaed99ccacd2e019ea7402ae4db799f86db55f6b4e6d74c05",
+      "bytes": 186835
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-clientFT__s43.npz",
+      "sha256": "44ee82bd8b01466c4f9660ee4784ccffd418c73533362b90e9a151957f61d1bc",
+      "bytes": 187007
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-clientFT__s44.npz",
+      "sha256": "1c5c8e47d85ce59a6de40d21baf13f80f10c9e206a780382dc4542feb48296c2",
+      "bytes": 187066
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-clientFT__s45.npz",
+      "sha256": "8dc9bc126bc97a03d104d96ac1dd03cd4837cdb36224a83a9e744eab90b763ae",
+      "bytes": 186911
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-clientFT__s46.npz",
+      "sha256": "5803f2ea982d5f7e1ae945336eeb978e26fb3348b48542f687462ffe32262ce0",
+      "bytes": 187153
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-publicFT__s42.npz",
+      "sha256": "7eceb7740b0ebfd4d100c8524d1c69a3f7a8e9aee5be8bfb16e1eed794850e6d",
+      "bytes": 186963
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-publicFT__s43.npz",
+      "sha256": "acf3d3f23f520910de3e840cb77375edd4a590dbc5dade3f34b308b47684c8de",
+      "bytes": 186997
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-publicFT__s44.npz",
+      "sha256": "05214acf3ccb3b119d0a12d1ae7bfbccc1ddc40ea3c5d7627a8a55c904fe45d3",
+      "bytes": 187354
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-publicFT__s45.npz",
+      "sha256": "118f89bf19df21bbe0bd9d557227aa856a64bfa610b3bd7ad54412ae15e36f28",
+      "bytes": 187046
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL-publicFT__s46.npz",
+      "sha256": "bbb3f5d73be3a3ba57be2960d5dc625d66777e7ecff3e40c455ad4a4d4a9b5e0",
+      "bytes": 187372
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL__s42.npz",
+      "sha256": "eb0b8cd208a08375ab127a7d1b7caa10155ec4148a934eff701f28a650778a95",
+      "bytes": 186647
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL__s43.npz",
+      "sha256": "0f65a8572ce0b0e47625387ea1a9b7e5567fb1d90927163723500f09539c3052",
+      "bytes": 186558
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL__s44.npz",
+      "sha256": "6ce40d75fd6d7aa5abfeb3a190a024e03f7fc6ef98ca91ec2240247b6689448b",
+      "bytes": 186410
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL__s45.npz",
+      "sha256": "673911cb38c7e4305057910402c1640dfd3b55ffa9bb069ea5381bb084375806",
+      "bytes": 186381
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__FL__s46.npz",
+      "sha256": "171e3507b4084b7d800a2a95c4a6f45cd4b73be968d9f565169ad438294f38e3",
+      "bytes": 186451
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__Persistence__sdet.npz",
+      "sha256": "ea1303b124e1c7f9c2aa4548acb1617da851df3e15c27568f8108473a8c1f1b9",
+      "bytes": 15486
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__Ridge__sdet.npz",
+      "sha256": "d9b852ac4e78d9338b8e36d16fbf11a36a1b4ff182e7f7e4285c8c6d9ef44c9b",
+      "bytes": 185062
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__truth.npz",
+      "sha256": "d9669cf634501d761cdbcd7ef12a690820f169fd51ff9c61de3b8c799ae27d53",
+      "bytes": 17258
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/predictions/C__WindowMean__sdet.npz",
+      "sha256": "7e45d3bf2f449fb8ee4748dcf2d668400f1d3f1c4ca0afc0e99d7432db305ceb",
+      "bytes": 22803
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/protocol.sha256",
+      "sha256": "5d75d062102add8551a074fca3709060ad9a56d4b52baa4d5e9bcdc587b16dde",
+      "bytes": 64
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_CL-clientFT.pt",
+      "sha256": "b38881d0ced9e288628ea6cad016abae7b930007459c8223218bb425c3bda5eb",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_CL-clientFT_history.json",
+      "sha256": "1f83654ae889ff12b4f285344eda7c352dda5902d87a3822c99097c9994b23bb",
+      "bytes": 1650
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_CL-publicFT.pt",
+      "sha256": "f01fd52284373f423d8d38d7f2d43abe9f56f84de13a32a26005e3528cf93bea",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_CL-publicFT_history.json",
+      "sha256": "2d5e53a77337687cf6ee94ed18c18eb3d254e1546b7182bb91bcf7981baf954e",
+      "bytes": 1651
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_CL.pt",
+      "sha256": "fee6790fcf7d37a4a5b59a766ea5ef02001d27ddb8bdbe4a2dff304adff28b2f",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_CL_history.json",
+      "sha256": "6ca834c05b459d21ebaf15ccaa9f762b04d6af756788b903cee1a2f731ff4e13",
+      "bytes": 1904
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_FL-clientFT.pt",
+      "sha256": "bc980b6ed50b6da2ea0f674bdc918e0b3ef819ac6404420a2e036e5ef5b3da44",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_FL-clientFT_history.json",
+      "sha256": "872e6cd01b5a4ea767b62001ff6852644c970a92cc9f96d85436ba3b0980d712",
+      "bytes": 1647
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_FL-publicFT.pt",
+      "sha256": "45e7a790fdb49b95d3ffa6632d99591c2696dc3f5e3cfeca172160441c46c9f7",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_FL-publicFT_history.json",
+      "sha256": "570b57926829473cff4d447ad8ce546170ab5980ab3203d39cba9706bf4303a9",
+      "bytes": 1654
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_FL.pt",
+      "sha256": "94e8d0274257f7c5a9eee2e844d3727048f40ab02ec7bcfe2929b16c2d00bd14",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s42_FL_history.json",
+      "sha256": "be2d90ab84429067522c5e8535dcb680faed244ff86e4dcd0c3677ff6f031d71",
+      "bytes": 2260
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_CL-clientFT.pt",
+      "sha256": "ef37fa292fec8447018b2b696603a445811e296c88232cea17169efa6180a812",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_CL-clientFT_history.json",
+      "sha256": "bddd2128b6721a31a3b8f8f3e704a4c9a2c1659d65ef1c3591a920a07c862bce",
+      "bytes": 1651
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_CL-publicFT.pt",
+      "sha256": "d14dc126a28562f73d2d4ad2e396c4deb0e3cc337f2ffe1434ff4674a9940a16",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_CL-publicFT_history.json",
+      "sha256": "d545da1c9eba98455c52efd6b8dd4556ba902871b841a04b0b1c234a29f0cb31",
+      "bytes": 1659
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_CL.pt",
+      "sha256": "a3698f2ee9d241a6ce39fe2d03b6c3b12c7f6a30a20364bcb3a0dc87f81b6fba",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_CL_history.json",
+      "sha256": "1a832f3ecea511bef5613266d39c043838515cca56a8b3982c9133464e81b40f",
+      "bytes": 2159
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_FL-clientFT.pt",
+      "sha256": "2ee9dda76b3178295c4d3debe281e2c51df47fbf9bb9f04cefb0bc376516b3e7",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_FL-clientFT_history.json",
+      "sha256": "8b332c58f0f84c1b72fa2ce247695ff4e598dec7177a6119e1655c59b16be1cb",
+      "bytes": 1648
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_FL-publicFT.pt",
+      "sha256": "84641d79ce860a2cfc76ac225bebb35aa078345fa2da933ad435f82874bdd49d",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_FL-publicFT_history.json",
+      "sha256": "fcc592b4c5b5b7ab7733eca386efe233bd0d74b4dade3b544c7565d869cdaf8b",
+      "bytes": 1650
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_FL.pt",
+      "sha256": "6427dcc3533732335f197f4ada1f335a3de7d51e98b651fb201f17463ea71af8",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s43_FL_history.json",
+      "sha256": "e213ed33ef4380c6b9518b4e69132a1d6a52b0e5a2ab3efe6fbbe4d39c728a7d",
+      "bytes": 2257
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_CL-clientFT.pt",
+      "sha256": "6b9942e36b6bec626c59af597a9e27f69b63b9249af77226c078005d507b8537",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_CL-clientFT_history.json",
+      "sha256": "3bf1bb5ddd3161f515f88ffe031e5f0c5bdca088b7cfe8af85de4bfa516a4e51",
+      "bytes": 1647
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_CL-publicFT.pt",
+      "sha256": "e2dbf77d9988625e2ecbe6badc9b321569c287dd320c0c0bf7949da4a07dcf4b",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_CL-publicFT_history.json",
+      "sha256": "06b2510d3a2d704437ead3eb1d261640a2bea4405a15d59aae900151fe3855dd",
+      "bytes": 1652
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_CL.pt",
+      "sha256": "aaec7a9545d219351942238edefd6bae203a4a669b761024860f5b31b9f28f8a",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_CL_history.json",
+      "sha256": "8cf50e56a2e0e6abfedb662fa4bedb75b41cf90dd572440845faed3f46aa7885",
+      "bytes": 2030
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_FL-clientFT.pt",
+      "sha256": "8890a54d56683b0a4b085e5334c166ff563a38dc02c418cbc9a8b8af2779685a",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_FL-clientFT_history.json",
+      "sha256": "f3d6a70023f206c5673a29b467a06ddcacfc5e43a2dcefdc250a33475c950cfa",
+      "bytes": 1649
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_FL-publicFT.pt",
+      "sha256": "74a92adc311c70353d8b0eb9d987566378f753157eb98c052818693773deeb1c",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_FL-publicFT_history.json",
+      "sha256": "a07983404595a65a480f43a3ab2f83781bda0b48a877b5b563d6e38700c850a7",
+      "bytes": 1651
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_FL.pt",
+      "sha256": "563bdcc3cab644f2a42a4b155aaf125b07e19d65cb519099321b77dab9e65b1a",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s44_FL_history.json",
+      "sha256": "4fabc8e932642163e379a4b8a85f87f4c5933bbf0b2c19a83415a4ddb4e106b4",
+      "bytes": 2250
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_CL-clientFT.pt",
+      "sha256": "c982330a6baf83f467d925e9ba5ecc302bca8f2f388d3f0b11426e7e2716fe55",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_CL-clientFT_history.json",
+      "sha256": "cc303254ffa3f70eac227742d269044fe0d777d3b8e8561339d5b62e5370326a",
+      "bytes": 1649
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_CL-publicFT.pt",
+      "sha256": "6112edeaeced775eb2fafdc437ea53f6d66101489c0472fa7db2176b17e2bc5e",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_CL-publicFT_history.json",
+      "sha256": "496326830eb5224d03afb73c57a27e4738bc7f003c15fca5dabb759573cbed2b",
+      "bytes": 1652
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_CL.pt",
+      "sha256": "31ddca25bc147e48ccbafa770cb1440177fb99430104e8e80dba3a9d690b524c",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_CL_history.json",
+      "sha256": "b275e9266287c8a82e9fb151647766b1e9bd738cda82d100bdc5108d49ef76de",
+      "bytes": 2157
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_FL-clientFT.pt",
+      "sha256": "04189106769eec7ab626638d1d9dafb0675d98afb5b79cd8355a1cc4d1842491",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_FL-clientFT_history.json",
+      "sha256": "022f049459e4889b0224397c31058d8c8db7d43c44bb020bd31fd87b55147f09",
+      "bytes": 1650
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_FL-publicFT.pt",
+      "sha256": "bf4fb0d3928ac9115a6b736fc3f5a744a4d685ea60317e5731111f2b60cf62b8",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_FL-publicFT_history.json",
+      "sha256": "c98468f7f3bfe7061c6ac3809ae36a6060a68859c0446235b930d65d67829688",
+      "bytes": 1649
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_FL.pt",
+      "sha256": "92ceb54d285be0afe6f1a6d648177c2e52d656427a04373177b29b142648f7d1",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s45_FL_history.json",
+      "sha256": "2dce78717ba62bd741e48435dda50b54d8ebd28ef8e0ba595f3421046e4004f5",
+      "bytes": 2258
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_CL-clientFT.pt",
+      "sha256": "7d9ee2bd25231da453e919fb19e206147a49f9ac8343c4ff32ec99c230022ece",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_CL-clientFT_history.json",
+      "sha256": "55fd5f9be34240310d2aa1ac72bac063281ae5edc6d9fe318bf7e9b143317781",
+      "bytes": 1652
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_CL-publicFT.pt",
+      "sha256": "d647b1abdb58309fe4d8be7a5ae45cbf935282c11cacf84e59459dd925e772be",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_CL-publicFT_history.json",
+      "sha256": "b4b1301ec7217aa56dc23c4ae9eb7c8bd9f016b171459b7fd7949c367681329d",
+      "bytes": 1651
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_CL.pt",
+      "sha256": "e7e323abc54d14ad1bdfc2ffeadc559e9f814889016190b42bbe7d3d87d534a8",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_CL_history.json",
+      "sha256": "db35e9b978800a45434f317eca56645901fda6e5513aff31268fc9c81accbf8f",
+      "bytes": 1900
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_FL-clientFT.pt",
+      "sha256": "4cc8b298e9fcc4564c705b2658445292782914712ebeccb5f39828312a3d846c",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_FL-clientFT_history.json",
+      "sha256": "44da451f0334d097216720a07219c820dae1c4e14cd4e4fde3c7d676b75ba034",
+      "bytes": 1648
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_FL-publicFT.pt",
+      "sha256": "4f01cb9de49a28580cbe1c0de6941aa82e8ce3a9f4ec00de3ce7e7a5e45f0510",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_FL-publicFT_history.json",
+      "sha256": "f9e920ae436b0ebba8ce842ce9c4a4241cd4c062edf6cfe11206ec3f5ae822f4",
+      "bytes": 1652
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_FL.pt",
+      "sha256": "1887db2705be35dc534929d1f57c9b5a2679f8026cc8966a269db6ec19fab4a4",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/A/s46_FL_history.json",
+      "sha256": "4c1cace81e8b0bcc02c1f99984e3652cc7cddcabb3864218b500fe3ee9295542",
+      "bytes": 2260
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/COMPLETE.txt",
+      "sha256": "3ecdccf7d773862c63e6108d373cd88ea4e14083d73dfb29341d2b2bdfb1175d",
+      "bytes": 46
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/environment.json",
+      "sha256": "e4b4a0be7f5f5d1afbc252886616741e7e66b35c6d5c924f7208c002021a3adf",
+      "bytes": 788
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/metrics.json",
+      "sha256": "f53cb921c1106d1ac825d7aee63c28fa4ac61ad4b5694b8ee6855a9bae62c264",
+      "bytes": 160782
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/protocol.sha256",
+      "sha256": "5d75d062102add8551a074fca3709060ad9a56d4b52baa4d5e9bcdc587b16dde",
+      "bytes": 64
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_CL-clientFT.pt",
+      "sha256": "60815b9e3e096608edc90cd971af91f57799573493c29d2952c8627d9ac3eeca",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_CL-clientFT_history.json",
+      "sha256": "1d1a5433fbef1e31d5cd94b8058b308efb1a88d77fd82382aa982600304d8f32",
+      "bytes": 1650
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_CL-publicFT.pt",
+      "sha256": "b14dd5460cc215716a8b6d870b54c088df5d5b707daea9e4938476dac92e8e81",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_CL-publicFT_history.json",
+      "sha256": "bc08df8a4ef92d1f532930a65a6d12504edd9dc01c30717860e3f060e1c3ddf4",
+      "bytes": 1649
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_CL.pt",
+      "sha256": "c3d4f158e2d14af364108278527c7097713fb09de93d7b55c4872a0b5726d6a2",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_CL_history.json",
+      "sha256": "1ea9ad0866bd26139d2faf04043f908de3920e44fa84ce9345fe2c8d246a148c",
+      "bytes": 1766
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_FL-clientFT.pt",
+      "sha256": "07c514362e3417ffd05f6f4b2d95aa2039f2554e32f9f4e674ce409ddd1f43aa",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_FL-clientFT_history.json",
+      "sha256": "56383ecbb5ff7726bd8221be3ed13bcb4bfb40a14672718927384f99e3f921c3",
+      "bytes": 1653
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_FL-publicFT.pt",
+      "sha256": "f08468793bfbec474b9fbfd0f6122dcd353ebc035a1b8cde84d37e130250c096",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_FL-publicFT_history.json",
+      "sha256": "384166afdb82754be4f6b81399c862dd9bcceb467c5f2ed446b88626b3119d31",
+      "bytes": 1651
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_FL.pt",
+      "sha256": "cf8fa9683a80d7dc0fa120a1ffa6abd894382bbd7d4378ae9c8f505c571b1819",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s42_FL_history.json",
+      "sha256": "e13e2b389f987d491a6d1b46b8551693191fe8cddce0f0a51bbe139695231e79",
+      "bytes": 2256
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_CL-clientFT.pt",
+      "sha256": "3e83fa358e891b9b7e8a2f374d518ecde1e6e3cfa6fd615b4a6cc525a0aa4d1e",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_CL-clientFT_history.json",
+      "sha256": "65f8d2073ba3544bd75541152007bee8c3df86b9d7d2ca2807950a49c5f3bc9a",
+      "bytes": 1651
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_CL-publicFT.pt",
+      "sha256": "7bf751d9669512678df2d3e88afaffbd054fcbc2a95f008e8e32faa09138160f",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_CL-publicFT_history.json",
+      "sha256": "375a338e3be38466b00026b386d586f129cd52615632b18f5bb0f17900f5885f",
+      "bytes": 1650
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_CL.pt",
+      "sha256": "e49c671a475e2e6b2ee26ee7ba597878bfc006551643b665091621fa3aed2ee8",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_CL_history.json",
+      "sha256": "341fc059b8f6b063e3afd27bf71e5468c55252840ef9f2021ccead91c51006cd",
+      "bytes": 2416
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_FL-clientFT.pt",
+      "sha256": "1fbb9de00dbd86486033e903ac8d490d467402c5dc14faa7596d8bfe0c0cbf97",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_FL-clientFT_history.json",
+      "sha256": "dfea0c57479bd210d1ce9f8f6103874d9217dd93cdc011ccf32db69b4ec77886",
+      "bytes": 1656
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_FL-publicFT.pt",
+      "sha256": "7b59fff668462d807b9f4f00dcca6f1e24ddc3b36d3b7910a6c4b48846fb0d54",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_FL-publicFT_history.json",
+      "sha256": "8d5ada13f6aa8a509c334bd835c16cb5dd0e8c766550247df63154032ea28f13",
+      "bytes": 1658
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_FL.pt",
+      "sha256": "98004e06c6de974ef77462a9e9313b907590b8d0212b23e3681860f6b698745f",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s43_FL_history.json",
+      "sha256": "23f8ea0e189e07cf4c37ae275198d09fe891b5ae1180a15ca38e7ec23a42ce13",
+      "bytes": 2264
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_CL-clientFT.pt",
+      "sha256": "2afcf83bea38d6fc1bd852548a569800c52791eb8f01c30750d9babd0f936171",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_CL-clientFT_history.json",
+      "sha256": "707dd21c92c4ea82064435b002e28e9b7c44e643379a69f0cc221a8597fc0260",
+      "bytes": 1653
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_CL-publicFT.pt",
+      "sha256": "bae0159b65fbba956c1f5cb0f27c4be980cfee853a6764ca6197f4d08bd4351f",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_CL-publicFT_history.json",
+      "sha256": "6d6015cfeebce030dceedbf348454fe37105b1e13413ea2e7fe38bec8a468603",
+      "bytes": 1648
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_CL.pt",
+      "sha256": "bcf6c059899381263bd1a0541e0aba110064740894fc934ed87227d7f8f1401e",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_CL_history.json",
+      "sha256": "25031a746b0a72db42d856f92ff24a5117ca389084296eaf8126ff971dd1593d",
+      "bytes": 1642
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_FL-clientFT.pt",
+      "sha256": "9719f6dc191f9f7df3c49a0fb2d491c919ee3630dd5e1300e83ad2210fd9a883",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_FL-clientFT_history.json",
+      "sha256": "5174cec7e1b208c104da8bce75f2b8754c7781e89f06ad15844c2e36c2598ad4",
+      "bytes": 1652
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_FL-publicFT.pt",
+      "sha256": "cbee35cb39608750be390854b5f35a267f2d197d38d3b63f2bad48ab6a6c01c0",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_FL-publicFT_history.json",
+      "sha256": "0e1894a468135287d83520bf348174bafc0bce363254ef4d570d5063a265f761",
+      "bytes": 1652
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_FL.pt",
+      "sha256": "f44450977c8fdc76b4737ead5ec096bcc50344ba81bb86382dcb84d579136282",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s44_FL_history.json",
+      "sha256": "30caa9564ba315377ab0047ff17ee1647c0fc0298bf93ee57d129d006055f693",
+      "bytes": 2260
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_CL-clientFT.pt",
+      "sha256": "0a8a80546afd15adffd430c41f22132626a3695d5618d5f88043853fffbb6ff6",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_CL-clientFT_history.json",
+      "sha256": "c719420f8c2b7db03d156102dff4384f4aabeef73322b99d8d4ba5ea16e1b828",
+      "bytes": 1651
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_CL-publicFT.pt",
+      "sha256": "c10fd312961a7d161928e726d85497d5daaee33b8b1fed7d6624e2e41b424185",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_CL-publicFT_history.json",
+      "sha256": "1999373cd3c039777ee18c0547d8cdb36d562cf453a46637adefa0e3f3c79352",
+      "bytes": 1654
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_CL.pt",
+      "sha256": "315a1e48470f8469b618e0b94201147c09709ba6bf89b0ed4b790d3d133e1718",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_CL_history.json",
+      "sha256": "d0b7a03d0b5f5724e16ddba56a1d25d651a1ff545f8c4bd71b4df3c8ecee08f0",
+      "bytes": 1647
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_FL-clientFT.pt",
+      "sha256": "2f17dbd7fa96e3387d7dd9414a69e97edfc5be903707de98a277638250f5e63f",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_FL-clientFT_history.json",
+      "sha256": "d74b6235115e1919a7b4a323f6464546bb18b72a12388511b5f6f845d245167c",
+      "bytes": 1654
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_FL-publicFT.pt",
+      "sha256": "c618d3f7841f0bed5f74d7fd4846c6d433bdb06ab8f3943dd28aa2a6b2f99147",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_FL-publicFT_history.json",
+      "sha256": "c49e5b4db4d387c8f46ac46b4932f3ee2847af9069441bd962dcd902d1df2a22",
+      "bytes": 1657
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_FL.pt",
+      "sha256": "84e020f97eecb07660404067b4151c0d311abb8068c49f2a4120704d48a1c3f8",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s45_FL_history.json",
+      "sha256": "f047397f881b2b0c3b1147bdf14d3a4a5c72995f023965caa9473e8eedbfd101",
+      "bytes": 2252
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_CL-clientFT.pt",
+      "sha256": "4db51ae7df58fdf5e8cd575f0f745d7bb8c41bee66d72fa847feb957881c9037",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_CL-clientFT_history.json",
+      "sha256": "b8dcd79f447ddcca5402335d543b8b93a8c8aeb9b372044b9a209bdd0ee5f596",
+      "bytes": 1649
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_CL-publicFT.pt",
+      "sha256": "4421bd4cf12ede082386dcc615b60d24bbb4a1ca720a82cb5c6aa1593bf203ff",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_CL-publicFT_history.json",
+      "sha256": "cf7458153d9bc0ae0eb17be80e752f396124d0623142d9cab19bea29f10dfc63",
+      "bytes": 1648
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_CL.pt",
+      "sha256": "3378163f0717a18d4e84bd41ddf213fdde49e087196322987b4eea501d255e48",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_CL_history.json",
+      "sha256": "a8f6b101f7a0a1735705d5674b785f9f316c8d3ab2c7e702be38b664b8896a99",
+      "bytes": 2150
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_FL-clientFT.pt",
+      "sha256": "6f26655b2e842a7f09f17f2d2c4e09ecb92cd19edb5dd7ba31a0edaeee373710",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_FL-clientFT_history.json",
+      "sha256": "a577c7ab086174358b17c619f251682c424891b67e266723c6db9325a27a9a07",
+      "bytes": 1653
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_FL-publicFT.pt",
+      "sha256": "b043f85d582346b1db4394bcf12962d2879f74c290457e74790bfaa524862a09",
+      "bytes": 234767
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_FL-publicFT_history.json",
+      "sha256": "cd233db82fac5e0c4b4717ff7c06feb978f7f6a5ad7955381b7401aceee021ac",
+      "bytes": 1656
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_FL.pt",
+      "sha256": "9baad2f3b1209e97d104de5b31e09b142bf6ace51f54bb6f76ef3cb8c739ac32",
+      "bytes": 233965
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/runs_gpu/B/s46_FL_history.json",
+      "sha256": "22d30d9fa152e1354746e6d2aca23e589bdd2bf4f4030b3f194d6f59504e9dca",
+      "bytes": 2259
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/public_regional/johor_bahru.csv",
+      "sha256": "53311974b584a0bca58023b235762556b0de030287eaf85e7f564cacd561e116",
+      "bytes": 2486474
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/public_regional/karimun.csv",
+      "sha256": "7b6ef52fca66e02c1b08eaad601108bbe885f177206d05299f3b5800c665b916",
+      "bytes": 2489222
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/public_regional/lagoi_bintan.csv",
+      "sha256": "4d5f5996ba5b8e8773ea807d9d95564888e8bac331a13865a24298aa91a737ad",
+      "bytes": 2486311
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/public_regional/lingga.csv",
+      "sha256": "bd90311040207fdc3aeb9525992f26847e4827f451ccdb642afd1d415e9f3d03",
+      "bytes": 2486558
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/public_regional/singapore.csv",
+      "sha256": "55b50893a4e3b983eece95aa51e71841fff786a135db2b88fd2b2d5c081f29ce",
+      "bytes": 2486650
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/public_regional/tanjung_pinang.csv",
+      "sha256": "6656098e55861f621ed7f470ec50f25954888a2e01e200ded5d58829e76d0f42",
+      "bytes": 2486525
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/batam_kota.csv",
+      "sha256": "66d44422e694a585d008fb2d0889dfbae29b9e3b531892c930758e51457e1f3b",
+      "bytes": 2486244
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/batu_aji.csv",
+      "sha256": "e3029d850179d508259dcef90e6394ad625fce6e864c7f9985a69a0d46fe6376",
+      "bytes": 2486244
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/batu_ampar.csv",
+      "sha256": "65b5fd0251687f5dcbd166ed035ab4e5386a5760a5de01243228920bb9652121",
+      "bytes": 2485160
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/belakang_padang.csv",
+      "sha256": "ea8c013e6e4fafd85bae004d8cf26f45df6fc5968b1225af97e1de00a7ac78fb",
+      "bytes": 2486692
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/bengkong.csv",
+      "sha256": "06885536f489e088994547b97eaa26d64f0e4caf149812029241006d6388b48b",
+      "bytes": 2486223
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/bulang.csv",
+      "sha256": "2999f9feb27929a01d6913d7380c53e253ca951d22d077909c42dca169baafd3",
+      "bytes": 2486009
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/galang.csv",
+      "sha256": "a25bfa96177c18b8aed08f6bf3b3090c62ea944d58b4f2d2b1f5121d2ea24539",
+      "bytes": 2485062
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/lubuk_baja.csv",
+      "sha256": "01ef01065ab55185137430f31f8bc20c5e1b6fc43d438a9b2a548e1001d8cf17",
+      "bytes": 2474796
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/nongsa.csv",
+      "sha256": "01e7b845a3c37c3e59249d7d37d5be6a691c31296350bdfe2a8540c1b445595c",
+      "bytes": 2486112
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/sagulung.csv",
+      "sha256": "5259c43108a213f5de166a6365eb16fd0015f330702a9b232e9e3016fae61da2",
+      "bytes": 2486244
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/sei_beduk.csv",
+      "sha256": "fe0c8b9ccb03e8b4c249a601f8b5b4390ca50e01b0f601eed4e24345ed059f9f",
+      "bytes": 2486236
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo/sekupang.csv",
+      "sha256": "afcc4eef618afe08a35e997f67c27385da1f220540f73da0a83d7f99405e0533",
+      "bytes": 2485566
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/batam_tengah.csv",
+      "sha256": "71446b877f7c718ffb8a0d7e191437654cab79bd0fc40900d2e3526dcf9fda18",
+      "bytes": 355618
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/belakang_padang.csv",
+      "sha256": "11038b740dfce2f2448d52d9dfca318ddf945631c9a324643254d6738da5e7d7",
+      "bytes": 355633
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/bengkong.csv",
+      "sha256": "a6b2cf4dda9daadca4043571e2fe9718ac16acca284ec4665be438b952f11184",
+      "bytes": 355629
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/bulang.csv",
+      "sha256": "c89b79bca4ce99c3835d0c3a33509b07ae4db904d685b883d8886fc5515ee973",
+      "bytes": 355556
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/galang.csv",
+      "sha256": "c085c4ce6254ac8b230b65e685b556672bf90c2c4e1ad2b514fcd8426419da1d",
+      "bytes": 355516
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/nongsa.csv",
+      "sha256": "90d7f7922587c4db229b6db8352a0996ab0caec9d7f641293d5447a334bb89dd",
+      "bytes": 355621
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/sekupang.csv",
+      "sha256": "ce23b74cdabb2f7ada35c6d5f38bda1925bda9f5319a0872c93637fce7ce45c4",
+      "bytes": 355625
+    }
+  ]
+}

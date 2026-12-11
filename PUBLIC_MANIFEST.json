@@ -1,0 +1,305 @@
+{
+  "version": "1.0.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 9,
+      "sha256": "8b9c3028d6467ff3be7c793141927841d70f47f52d0590677438f488ca154992"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 459,
+      "sha256": "d70f278ff4d5357e292650625b47ef7028e3be1b97af144c88a3a5e8ccdb54e1"
+    },
+    {
+      "path": "ARTIFACT_MANIFEST.json",
+      "bytes": 47273,
+      "sha256": "c8d23476ad5c273b0db99a2e089964a7665dea97e368d60edf54263603f6d138"
+    },
+    {
+      "path": "Benedict_eksperimen/audit/zone_mapping.csv",
+      "bytes": 308,
+      "sha256": "5897d37cdce27aab69d252279321e93a668c2716c89661da3d3940f3628de518"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/aligned_counts.json",
+      "bytes": 871,
+      "sha256": "4f067f6fd2a2cd7384f7d77dd903afc3611dc648d5479c23e620e0887d106003"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/aligned_data.py",
+      "bytes": 9552,
+      "sha256": "e8a64367d548afcf3090b06fcf4794a1ed9e665d2f933700782f516f7299f948"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/aligned_heterogeneity.csv",
+      "bytes": 1852,
+      "sha256": "7eb11c4aa4419125b121a871d61000627f328fa260cc31d0239b5433ac254d60"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/aligned_input_manifest.csv",
+      "bytes": 1515,
+      "sha256": "d3515d9fee211fb8817f8bc9f65d00b09435d5718a85665a45f99dbda1ad52f3"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/aligned_rebuild_checks.json",
+      "bytes": 139,
+      "sha256": "72276a51ec0b5d853dca4427ad2a3c57fb2fa06b289012ba528dc6962f76f7b7"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/alignment_checks.json",
+      "bytes": 867,
+      "sha256": "73216f8ea18f1109420727e3cbba512a8a731414237501aa367fa8bc5a811ccd"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/8888_input_target_sensitivity.csv",
+      "bytes": 9525,
+      "sha256": "6c4e2bc476d68160d25ba8e71b88609f394fdd200b0c03ea7125ececc22c1b11"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/all_comparison_sensitivity.csv",
+      "bytes": 436846,
+      "sha256": "cad47cb0b66ed33d858d36222d8bd1bbe55141a381882cb7f063dd401334551e"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/leads_seed.csv",
+      "bytes": 178662,
+      "sha256": "630a06730fca739ca161f19acb23f3c523998c9770fca06bc7074d44b58d1d0d"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/matched_domain_metrics.csv",
+      "bytes": 8585,
+      "sha256": "3ad32fe4f1941f61e04370085268de0273771d3459bf17f54fdbfb134dedeb5d"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/metrics_seed.csv",
+      "bytes": 55223,
+      "sha256": "68b85c1de36987363002d341497e5ccf8b29663e69893eb87f1b342eb8830915"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/metrics_summary.csv",
+      "bytes": 21503,
+      "sha256": "72720dac9ac2e3b985911c2e84964676594c4cabedf6a86db87fefb5a8e5caeb"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/new_run_manifest.csv",
+      "bytes": 34784,
+      "sha256": "2e1e1e3d9ecd8f46479bc86407f092752e1e0eec35740a61421db5d5b1006cf5"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/primary_comparisons.csv",
+      "bytes": 24243,
+      "sha256": "1f888f677148a50c3fef995a4016b03cea4c825ce52dd22746e3e22df55ba82e"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/rain_conditional_seed.csv",
+      "bytes": 43083,
+      "sha256": "8ece138404b27e4a91a45e973df3ff3259b8d6a6d391bea15bdc99dea8fad1a7"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/rain_events_seed.csv",
+      "bytes": 20732,
+      "sha256": "7578068801926e01cf613a3b142f2961ed520dd814848ce87b7bce88f60b71ba"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/rain_events_summary.csv",
+      "bytes": 8243,
+      "sha256": "ac66448472d6476a3d28cee4f320e32932d8ba0a2b8cf5eac9f33b02328798a2"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/training_checks.csv",
+      "bytes": 414,
+      "sha256": "ff2268cb0e73cc525af98c8bbfa7b5dd0e2fb36bbb81aeae23147ff29c37ffd0"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analysis/zones_seed.csv",
+      "bytes": 94614,
+      "sha256": "5667d92ebcadf3fd54e22ab00cae7f0a7f5463a9be7641998035a56c79882ec8"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/analyze_new_runs.py",
+      "bytes": 9277,
+      "sha256": "fecfb940203162d3e7df09864bbd645d45ea28b9c46c085eb5de73f2e66d9336"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/check_alignment.py",
+      "bytes": 3145,
+      "sha256": "5e22d9cc5b12a39617e89879a6e2aff16fdd2c306a7299210e4062f0aaa6b816"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/check_training_loss.py",
+      "bytes": 1474,
+      "sha256": "ee6429b6296061a51bf20de60fae2d6e8720268a7251c58ec60a1d2bb085e20c"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/client_batam_tengah.csv",
+      "bytes": 83919,
+      "sha256": "7fd531e7f0c87de902afc45db47496fa500aba3bfd583a039b77c451def0cd40"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/client_belakang_padang.csv",
+      "bytes": 83829,
+      "sha256": "37e2a2ffe280a9b774f0527e56e1e6c413685dd3487c0dfe8c9f790d42218871"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/client_bengkong.csv",
+      "bytes": 84297,
+      "sha256": "25e0a3269f55af55a3a53d7e81d251e9f429ef4b0a084e2001cb4756db908970"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/client_bulang.csv",
+      "bytes": 84367,
+      "sha256": "e099de3e729c2e694e86581b0212c4aad53d65517f564aaeb59438e9a687ce21"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/client_galang.csv",
+      "bytes": 84305,
+      "sha256": "318fca4d48bc3e61ae8838581dd99019142a6ba45714bf7c483aeccbaad4239a"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/client_nongsa.csv",
+      "bytes": 84403,
+      "sha256": "2d00af216da8bc272c339c01c263cd03b909a1aae710feb9b5c61aab5f929570"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/client_sekupang.csv",
+      "bytes": 84739,
+      "sha256": "eee592252292e3e5baa045348e2caae19555e8c7566a4fe3b484c8f9c97de6bd"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/public_johor_bahru.csv",
+      "bytes": 75052,
+      "sha256": "02dde37d6005355761a468fd09093973852d01784e67ea0ade4bc325afde9ef8"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/public_karimun.csv",
+      "bytes": 74560,
+      "sha256": "602873d8c0ec6e475c7352b7b092fe1193787df2587d6f048572c3bd52c716a0"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/public_lagoi_bintan.csv",
+      "bytes": 75267,
+      "sha256": "5d5c3aa8d2041be8280ee7e1408e3661646fca0c25f900a6190c722d24784670"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/public_lingga.csv",
+      "bytes": 74736,
+      "sha256": "b1c792ffd3d076d7c97b46b3941ea9f83a219fbe2cf1659fd873393a10fba311"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/public_singapore.csv",
+      "bytes": 74905,
+      "sha256": "8f35a84bda6581f20fa2630f8762bc9e63ae1317b558b2fe70ade1ffa1600238"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_aligned/public_tanjung_pinang.csv",
+      "bytes": 74248,
+      "sha256": "4e55de9b935edd165a92b29ae77e39dd85d0c9b5d6dc52dec73e0c16e4232081"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/data_quality_aligned.csv",
+      "bytes": 685,
+      "sha256": "60b11cdeac6d3c624cae823242a9304ebf137a14768690893acf2e74958197f4"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/duplicate_grid_checks.json",
+      "bytes": 838,
+      "sha256": "7a7b7f95c145db08d114e218501254314568256fc104794bd5698fc3f79e9134"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/gpu_recovery_manifest.json",
+      "bytes": 308,
+      "sha256": "4f7252a049b5080576569a10d2ad394b71a20739828d38a9338875f898a73a32"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/protocol.json",
+      "bytes": 5306,
+      "sha256": "26430022dc312add3886ed916f2d835081b5beb207215b97a75916d8ce9b3b0b"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/references/reference_audit.csv",
+      "bytes": 12229,
+      "sha256": "60ad67249d50fff7937d5164eaa9ef667368afa6ee514367b09d24f479726008"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/requirements-gpu-core-recorded.txt",
+      "bytes": 214,
+      "sha256": "7d9f26756a139100d4bd1ff2f92e8d743021cd33a18214bf23bada6ae49c4502"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/run_training.py",
+      "bytes": 14633,
+      "sha256": "2b7dac58e969bf2a7aed4410ab06cb55c2699d314645b0eb2e55aa405aea3ebc"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/run_training_gpu.py",
+      "bytes": 15753,
+      "sha256": "87df42a8cdc73d17db7dc62b9dbe6164063b99fe800c50eb61786879f00e188a"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/spatial_pairing.csv",
+      "bytes": 684,
+      "sha256": "c9da7126951eb21e11774b3dfaf57a1770922bff1b6a4f4da3630e7971627f59"
+    },
+    {
+      "path": "Benedict_eksperimen/lanjutan_20261210/training_loss_checks.json",
+      "bytes": 209,
+      "sha256": "e31596b35bdd248cb080cd782f85a60775514f88d6bb3a0a4f8ce440b1de7302"
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/config.py",
+      "bytes": 6718,
+      "sha256": "05d74f2535f2cf718c8ddb1e4eab77816bea29c252a3d3fbe51e08d01e6473b7"
+    },
+    {
+      "path": "Benedict_eksperimen/sumber/v5/models.py",
+      "bytes": 5790,
+      "sha256": "9765dbb40ddab8aa82e3dc33a27bb4674146c44a8e3de8406ca52618417bd013"
+    },
+    {
+      "path": "CITATION.cff",
+      "bytes": 520,
+      "sha256": "4a619a810bc6e44080d8017ccb5a3fc2791e8e940186c238e7cc2ebf7804a689"
+    },
+    {
+      "path": "DATA_ACCESS.md",
+      "bytes": 2832,
+      "sha256": "68b1e8b823bed4bbb4e4738a267e4720d33d54864695c08446fc7e3aad880a1c"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3344,
+      "sha256": "1366d6c0271f1069bbda42dc96689e7e04288eba2dc7293067f418a3cfccc390"
+    },
+    {
+      "path": "RELEASE_ASSETS.json",
+      "bytes": 224,
+      "sha256": "c47e0d758df6589df8d90fa5d2c88211310bc82d47bddfe23d2a7ae5d97fd43f"
+    },
+    {
+      "path": "RELEASE_NOTES.md",
+      "bytes": 837,
+      "sha256": "d46c5f2f551191f746d1a923ca1b7ae0f04da8d90bfd534823f9340666179aa0"
+    },
+    {
+      "path": "REPRODUCIBILITY.md",
+      "bytes": 2859,
+      "sha256": "357c7e208131a6a40745be5e86035cc297420cfe00d337d76277e3de28143ac3"
+    },
+    {
+      "path": "notebooks/verify_public_results.ipynb",
+      "bytes": 940,
+      "sha256": "190f523cd4bb18258c4302c8d1b9df5e9f3889db8a87dcbf8d6c23c9490b8019"
+    },
+    {
+      "path": "requirements-analysis.txt",
+      "bytes": 83,
+      "sha256": "ae7cf75ea9b2269d1bc25d7a519066e9b0aae6cb7568376035eec20bd5d09e44"
+    },
+    {
+      "path": "verify_public_artifacts.py",
+      "bytes": 3720,
+      "sha256": "93c6e8024d3b580385135932b7081c2188b595b8b822914a52ca4e8c348ca78a"
+    }
+  ]
+}

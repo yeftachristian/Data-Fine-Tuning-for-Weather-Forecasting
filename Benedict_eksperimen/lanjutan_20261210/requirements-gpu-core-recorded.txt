@@ -1,0 +1,7 @@
+# Exact versions recorded in the completed Colab run. CUDA wheel build: cu130.
+torch==2.14.1
+numpy==2.4.6
+# Additional required packages; their Colab versions were not captured:
+pandas
+scikit-learn
+openpyxl

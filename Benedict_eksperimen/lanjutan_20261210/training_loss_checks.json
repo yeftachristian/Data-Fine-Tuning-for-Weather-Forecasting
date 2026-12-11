@@ -1,0 +1,11 @@
+{
+  "masked_loss_matches_manual": true,
+  "unobserved_labels_do_not_affect_loss": true,
+  "copied_parent_weights_identical": true,
+  "output_shape": [
+    2,
+    7,
+    4
+  ],
+  "parameters": 57504
+}

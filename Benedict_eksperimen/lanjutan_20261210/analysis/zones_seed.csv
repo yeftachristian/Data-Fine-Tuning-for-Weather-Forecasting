@@ -1,0 +1,1684 @@
+dataset,method,seed,target,zone,MAE
+A,Persistence,det,temperature,batam_tengah,0.971891799361342
+A,Persistence,det,temperature,belakang_padang,0.9603364889590349
+A,Persistence,det,temperature,bengkong,1.0182228423164625
+A,Persistence,det,temperature,bulang,1.1103852475230023
+A,Persistence,det,temperature,galang,1.065772762884459
+A,Persistence,det,temperature,nongsa,1.03267915280257
+A,Persistence,det,temperature,sekupang,0.9744637757612402
+A,Persistence,det,humidity,batam_tengah,4.466479818045599
+A,Persistence,det,humidity,belakang_padang,4.757313516766545
+A,Persistence,det,humidity,bengkong,4.85568011882304
+A,Persistence,det,humidity,bulang,6.23110671394456
+A,Persistence,det,humidity,galang,5.900658089030027
+A,Persistence,det,humidity,nongsa,5.0973914716954
+A,Persistence,det,humidity,sekupang,4.82959554254689
+A,Persistence,det,precipitation,batam_tengah,8.985275624017492
+A,Persistence,det,precipitation,belakang_padang,6.909117543155364
+A,Persistence,det,precipitation,bengkong,7.331009327551611
+A,Persistence,det,precipitation,bulang,6.406289626198069
+A,Persistence,det,precipitation,galang,6.751779644983911
+A,Persistence,det,precipitation,nongsa,7.038517841568869
+A,Persistence,det,precipitation,sekupang,8.088200800124463
+A,WindowMean,det,temperature,batam_tengah,0.8036895121440023
+A,WindowMean,det,temperature,belakang_padang,0.8113200812151465
+A,WindowMean,det,temperature,bengkong,0.8617504190550032
+A,WindowMean,det,temperature,bulang,0.9935966233170248
+A,WindowMean,det,temperature,galang,0.9724788033398462
+A,WindowMean,det,temperature,nongsa,0.8860966548984774
+A,WindowMean,det,temperature,sekupang,0.8071126803021963
+A,WindowMean,det,humidity,batam_tengah,3.4979400188384666
+A,WindowMean,det,humidity,belakang_padang,3.9891110015229327
+A,WindowMean,det,humidity,bengkong,3.9860027802391556
+A,WindowMean,det,humidity,bulang,5.478941152527064
+A,WindowMean,det,humidity,galang,5.227035608017288
+A,WindowMean,det,humidity,nongsa,4.204843068227484
+A,WindowMean,det,humidity,sekupang,3.873874595489576
+A,WindowMean,det,precipitation,batam_tengah,6.88258745682597
+A,WindowMean,det,precipitation,belakang_padang,5.587747529454199
+A,WindowMean,det,precipitation,bengkong,5.602735393937189
+A,WindowMean,det,precipitation,bulang,5.229382450056186
+A,WindowMean,det,precipitation,galang,5.384383276206641
+A,WindowMean,det,precipitation,nongsa,5.44010407310515
+A,WindowMean,det,precipitation,sekupang,6.415411997203243
+A,Ridge,det,temperature,batam_tengah,0.7467755234456539
+A,Ridge,det,temperature,belakang_padang,0.7642071629547015
+A,Ridge,det,temperature,bengkong,0.7940927130719152
+A,Ridge,det,temperature,bulang,0.9305991968371587
+A,Ridge,det,temperature,galang,0.8900366866373539
+A,Ridge,det,temperature,nongsa,0.8209200970200083
+A,Ridge,det,temperature,sekupang,0.7596556051134308
+A,Ridge,det,humidity,batam_tengah,3.39677631186602
+A,Ridge,det,humidity,belakang_padang,3.796400731392223
+A,Ridge,det,humidity,bengkong,3.7773578891168276
+A,Ridge,det,humidity,bulang,5.284074363913088
+A,Ridge,det,humidity,galang,4.840202867200118
+A,Ridge,det,humidity,nongsa,4.136432876475319
+A,Ridge,det,humidity,sekupang,3.742140094342318
+A,Ridge,det,precipitation,batam_tengah,6.367418910241865
+A,Ridge,det,precipitation,belakang_padang,5.065162582035067
+A,Ridge,det,precipitation,bengkong,5.042827028535971
+A,Ridge,det,precipitation,bulang,4.646307008399986
+A,Ridge,det,precipitation,galang,4.782269789417275
+A,Ridge,det,precipitation,nongsa,4.895396565585267
+A,Ridge,det,precipitation,sekupang,5.615052294093245
+A,CL,42,temperature,batam_tengah,0.7827061523407741
+A,CL,42,temperature,belakang_padang,0.8019985820188108
+A,CL,42,temperature,bengkong,0.830597629668014
+A,CL,42,temperature,bulang,0.9742122438115529
+A,CL,42,temperature,galang,0.924301985355193
+A,CL,42,temperature,nongsa,0.8633614674479365
+A,CL,42,temperature,sekupang,0.8001254838248801
+A,CL,42,humidity,batam_tengah,3.5900833710178057
+A,CL,42,humidity,belakang_padang,3.983416143944646
+A,CL,42,humidity,bengkong,3.937918831812702
+A,CL,42,humidity,bulang,5.4640794676841615
+A,CL,42,humidity,galang,5.014691200795725
+A,CL,42,humidity,nongsa,4.344619832813072
+A,CL,42,humidity,sekupang,3.8637533796990224
+A,CL,42,precipitation,batam_tengah,6.386605280095022
+A,CL,42,precipitation,belakang_padang,5.124346705841065
+A,CL,42,precipitation,bengkong,5.104262758803798
+A,CL,42,precipitation,bulang,4.7720270542176335
+A,CL,42,precipitation,galang,4.92443537326309
+A,CL,42,precipitation,nongsa,4.983193035618466
+A,CL,42,precipitation,sekupang,5.649408241333409
+A,CL,43,temperature,batam_tengah,0.7716984825562059
+A,CL,43,temperature,belakang_padang,0.7872853114045811
+A,CL,43,temperature,bengkong,0.8214312599438798
+A,CL,43,temperature,bulang,0.9483331143710743
+A,CL,43,temperature,galang,0.9097746389194676
+A,CL,43,temperature,nongsa,0.8467144540668639
+A,CL,43,temperature,sekupang,0.7903754598393433
+A,CL,43,humidity,batam_tengah,3.486297871530608
+A,CL,43,humidity,belakang_padang,3.8250612605786336
+A,CL,43,humidity,bengkong,3.856499663101412
+A,CL,43,humidity,bulang,5.225149507118051
+A,CL,43,humidity,galang,4.866492447650822
+A,CL,43,humidity,nongsa,4.076804742761962
+A,CL,43,humidity,sekupang,3.798480576506363
+A,CL,43,precipitation,batam_tengah,6.4639007228756755
+A,CL,43,precipitation,belakang_padang,5.008687984799536
+A,CL,43,precipitation,bengkong,5.064836025601303
+A,CL,43,precipitation,bulang,4.52579630923338
+A,CL,43,precipitation,galang,4.735966563144874
+A,CL,43,precipitation,nongsa,4.85930918757579
+A,CL,43,precipitation,sekupang,5.601155693308137
+A,CL,44,temperature,batam_tengah,0.7637433982488296
+A,CL,44,temperature,belakang_padang,0.7961785564301712
+A,CL,44,temperature,bengkong,0.8224292422201156
+A,CL,44,temperature,bulang,0.9620105179852244
+A,CL,44,temperature,galang,0.9207186891880342
+A,CL,44,temperature,nongsa,0.8541239817975963
+A,CL,44,temperature,sekupang,0.7876066043282764
+A,CL,44,humidity,batam_tengah,3.4971999043316333
+A,CL,44,humidity,belakang_padang,3.946192610734617
+A,CL,44,humidity,bengkong,3.9128269695875297
+A,CL,44,humidity,bulang,5.381052014422033
+A,CL,44,humidity,galang,4.999263118035267
+A,CL,44,humidity,nongsa,4.257877716257885
+A,CL,44,humidity,sekupang,3.883247702834317
+A,CL,44,precipitation,batam_tengah,6.456017967918365
+A,CL,44,precipitation,belakang_padang,5.187002039323313
+A,CL,44,precipitation,bengkong,5.121986155754644
+A,CL,44,precipitation,bulang,4.702785048958937
+A,CL,44,precipitation,galang,4.910431352992979
+A,CL,44,precipitation,nongsa,4.974813188356722
+A,CL,44,precipitation,sekupang,5.69739389830046
+A,CL,45,temperature,batam_tengah,0.756291236486858
+A,CL,45,temperature,belakang_padang,0.7903149724297266
+A,CL,45,temperature,bengkong,0.807730367391764
+A,CL,45,temperature,bulang,0.9633166388963154
+A,CL,45,temperature,galang,0.9195850033808893
+A,CL,45,temperature,nongsa,0.852323730186042
+A,CL,45,temperature,sekupang,0.7744383419042445
+A,CL,45,humidity,batam_tengah,3.5253223398730325
+A,CL,45,humidity,belakang_padang,3.871104783049332
+A,CL,45,humidity,bengkong,3.8697730129024333
+A,CL,45,humidity,bulang,5.3021896265588815
+A,CL,45,humidity,galang,4.9255777746802245
+A,CL,45,humidity,nongsa,4.164219228074005
+A,CL,45,humidity,sekupang,3.8205497589185726
+A,CL,45,precipitation,batam_tengah,6.526012365601372
+A,CL,45,precipitation,belakang_padang,5.119158097218153
+A,CL,45,precipitation,bengkong,5.118241315742983
+A,CL,45,precipitation,bulang,4.6651574514156025
+A,CL,45,precipitation,galang,4.832097165609848
+A,CL,45,precipitation,nongsa,4.923485825896292
+A,CL,45,precipitation,sekupang,5.611387225962278
+A,CL,46,temperature,batam_tengah,0.7915545453797428
+A,CL,46,temperature,belakang_padang,0.8012140777156389
+A,CL,46,temperature,bengkong,0.8355520240043443
+A,CL,46,temperature,bulang,0.9789667320158468
+A,CL,46,temperature,galang,0.9301712886116552
+A,CL,46,temperature,nongsa,0.8692190401848208
+A,CL,46,temperature,sekupang,0.8008162964849226
+A,CL,46,humidity,batam_tengah,3.6557309073044113
+A,CL,46,humidity,belakang_padang,4.04643397561403
+A,CL,46,humidity,bengkong,4.01448906089898
+A,CL,46,humidity,bulang,5.621517346929423
+A,CL,46,humidity,galang,5.126495227413837
+A,CL,46,humidity,nongsa,4.450938544233853
+A,CL,46,humidity,sekupang,3.968774915497109
+A,CL,46,precipitation,batam_tengah,6.436011290870632
+A,CL,46,precipitation,belakang_padang,5.273657831933253
+A,CL,46,precipitation,bengkong,5.277768592364262
+A,CL,46,precipitation,bulang,5.090121306013997
+A,CL,46,precipitation,galang,5.224451188057995
+A,CL,46,precipitation,nongsa,5.130285525975112
+A,CL,46,precipitation,sekupang,5.870875629410692
+A,FL,42,temperature,batam_tengah,0.7534103319157861
+A,FL,42,temperature,belakang_padang,0.7664169002776609
+A,FL,42,temperature,bengkong,0.7966293853878801
+A,FL,42,temperature,bulang,0.9243786763935656
+A,FL,42,temperature,galang,0.8788568784061843
+A,FL,42,temperature,nongsa,0.8207101324370638
+A,FL,42,temperature,sekupang,0.7686925094805364
+A,FL,42,humidity,batam_tengah,3.448549624944768
+A,FL,42,humidity,belakang_padang,3.8015952517148173
+A,FL,42,humidity,bengkong,3.792112662000577
+A,FL,42,humidity,bulang,5.172693186536293
+A,FL,42,humidity,galang,4.790068977463832
+A,FL,42,humidity,nongsa,4.09195857650184
+A,FL,42,humidity,sekupang,3.7513798788545887
+A,FL,42,precipitation,batam_tengah,6.375032244009515
+A,FL,42,precipitation,belakang_padang,5.056241859529787
+A,FL,42,precipitation,bengkong,5.075486841186089
+A,FL,42,precipitation,bulang,4.690533760344762
+A,FL,42,precipitation,galang,4.86428412303205
+A,FL,42,precipitation,nongsa,4.91108172936869
+A,FL,42,precipitation,sekupang,5.6113437233771535
+A,FL,43,temperature,batam_tengah,0.7472322334724772
+A,FL,43,temperature,belakang_padang,0.766447749851623
+A,FL,43,temperature,bengkong,0.7951551229996776
+A,FL,43,temperature,bulang,0.9255022163335316
+A,FL,43,temperature,galang,0.8866455695618658
+A,FL,43,temperature,nongsa,0.8191329978373736
+A,FL,43,temperature,sekupang,0.7666407575379459
+A,FL,43,humidity,batam_tengah,3.4068788280142974
+A,FL,43,humidity,belakang_padang,3.8620714460100447
+A,FL,43,humidity,bengkong,3.8105690080558072
+A,FL,43,humidity,bulang,5.2823593868737335
+A,FL,43,humidity,galang,4.88573478873563
+A,FL,43,humidity,nongsa,4.129723499136283
+A,FL,43,humidity,sekupang,3.7882205139189913
+A,FL,43,precipitation,batam_tengah,6.3461948184088515
+A,FL,43,precipitation,belakang_padang,5.100668842249937
+A,FL,43,precipitation,bengkong,5.099904550351148
+A,FL,43,precipitation,bulang,4.6963207367998345
+A,FL,43,precipitation,galang,4.901016453405464
+A,FL,43,precipitation,nongsa,4.899549358297795
+A,FL,43,precipitation,sekupang,5.65777021711161
+A,FL,44,temperature,batam_tengah,0.7518587461161881
+A,FL,44,temperature,belakang_padang,0.7791416748508135
+A,FL,44,temperature,bengkong,0.8027459790449732
+A,FL,44,temperature,bulang,0.9463363472628396
+A,FL,44,temperature,galang,0.9012387079009191
+A,FL,44,temperature,nongsa,0.8342826783744258
+A,FL,44,temperature,sekupang,0.7676688602992466
+A,FL,44,humidity,batam_tengah,3.4810164780340096
+A,FL,44,humidity,belakang_padang,3.923522138293344
+A,FL,44,humidity,bengkong,3.9014172082061247
+A,FL,44,humidity,bulang,5.3563279924248555
+A,FL,44,humidity,galang,4.97882873892261
+A,FL,44,humidity,nongsa,4.232659900205883
+A,FL,44,humidity,sekupang,3.8810960610630105
+A,FL,44,precipitation,batam_tengah,6.393697704024602
+A,FL,44,precipitation,belakang_padang,5.137013098027926
+A,FL,44,precipitation,bengkong,5.101212270329023
+A,FL,44,precipitation,bulang,4.724856951330738
+A,FL,44,precipitation,galang,4.91566287422837
+A,FL,44,precipitation,nongsa,4.938595512559477
+A,FL,44,precipitation,sekupang,5.662993725634447
+A,FL,45,temperature,batam_tengah,0.7530353328531861
+A,FL,45,temperature,belakang_padang,0.7745959534405615
+A,FL,45,temperature,bengkong,0.798334227719579
+A,FL,45,temperature,bulang,0.9427091764973641
+A,FL,45,temperature,galang,0.8906585910970092
+A,FL,45,temperature,nongsa,0.8295908220682651
+A,FL,45,temperature,sekupang,0.7697921578097146
+A,FL,45,humidity,batam_tengah,3.4409724607053818
+A,FL,45,humidity,belakang_padang,3.8958074308383295
+A,FL,45,humidity,bengkong,3.8549400749931912
+A,FL,45,humidity,bulang,5.262505500157364
+A,FL,45,humidity,galang,4.896470075929996
+A,FL,45,humidity,nongsa,4.166131553854494
+A,FL,45,humidity,sekupang,3.8216260354847864
+A,FL,45,precipitation,batam_tengah,6.431127230131382
+A,FL,45,precipitation,belakang_padang,5.204662381999671
+A,FL,45,precipitation,bengkong,5.191622256491604
+A,FL,45,precipitation,bulang,4.792875665210475
+A,FL,45,precipitation,galang,4.93193496114187
+A,FL,45,precipitation,nongsa,4.973297540118408
+A,FL,45,precipitation,sekupang,5.7169351414797775
+A,FL,46,temperature,batam_tengah,0.772374895710529
+A,FL,46,temperature,belakang_padang,0.8136201576742529
+A,FL,46,temperature,bengkong,0.8449346727420504
+A,FL,46,temperature,bulang,1.0007685443240222
+A,FL,46,temperature,galang,0.9275003597830517
+A,FL,46,temperature,nongsa,0.8674472258301377
+A,FL,46,temperature,sekupang,0.8116422854999633
+A,FL,46,humidity,batam_tengah,3.5096188698205526
+A,FL,46,humidity,belakang_padang,3.9911307823594053
+A,FL,46,humidity,bengkong,3.9718801051102166
+A,FL,46,humidity,bulang,5.41038443250577
+A,FL,46,humidity,galang,4.984742010703382
+A,FL,46,humidity,nongsa,4.23188846091536
+A,FL,46,humidity,sekupang,3.951340562363824
+A,FL,46,precipitation,batam_tengah,6.384153820160161
+A,FL,46,precipitation,belakang_padang,5.239630516108102
+A,FL,46,precipitation,bengkong,5.216095116924856
+A,FL,46,precipitation,bulang,4.918103533115389
+A,FL,46,precipitation,galang,5.048077341472446
+A,FL,46,precipitation,nongsa,4.94756850705953
+A,FL,46,precipitation,sekupang,5.7813763625225985
+A,FL-publicFT,42,temperature,batam_tengah,0.7412974424097144
+A,FL-publicFT,42,temperature,belakang_padang,0.7590876030143094
+A,FL-publicFT,42,temperature,bengkong,0.7900085960696931
+A,FL-publicFT,42,temperature,bulang,0.9086211895954313
+A,FL-publicFT,42,temperature,galang,0.8742582273739016
+A,FL-publicFT,42,temperature,nongsa,0.8114083009717059
+A,FL-publicFT,42,temperature,sekupang,0.761867003345536
+A,FL-publicFT,42,humidity,batam_tengah,3.423540454791965
+A,FL-publicFT,42,humidity,belakang_padang,3.805448196388814
+A,FL-publicFT,42,humidity,bengkong,3.809819207082197
+A,FL-publicFT,42,humidity,bulang,5.122352990680994
+A,FL-publicFT,42,humidity,galang,4.81150994191572
+A,FL-publicFT,42,humidity,nongsa,4.055847919376695
+A,FL-publicFT,42,humidity,sekupang,3.7545336719142814
+A,FL-publicFT,42,precipitation,batam_tengah,6.365636972571541
+A,FL-publicFT,42,precipitation,belakang_padang,5.0169571866310845
+A,FL-publicFT,42,precipitation,bengkong,5.079407870464357
+A,FL-publicFT,42,precipitation,bulang,4.619776286475401
+A,FL-publicFT,42,precipitation,galang,4.829906109402611
+A,FL-publicFT,42,precipitation,nongsa,4.912522159654852
+A,FL-publicFT,42,precipitation,sekupang,5.610448298462712
+A,FL-publicFT,43,temperature,batam_tengah,0.745402147803639
+A,FL-publicFT,43,temperature,belakang_padang,0.7635128183053331
+A,FL-publicFT,43,temperature,bengkong,0.7928506329488545
+A,FL-publicFT,43,temperature,bulang,0.9140013709177569
+A,FL-publicFT,43,temperature,galang,0.8849075239266145
+A,FL-publicFT,43,temperature,nongsa,0.8148476625290921
+A,FL-publicFT,43,temperature,sekupang,0.7640082593198987
+A,FL-publicFT,43,humidity,batam_tengah,3.4085553493341663
+A,FL-publicFT,43,humidity,belakang_padang,3.8458324862014717
+A,FL-publicFT,43,humidity,bengkong,3.8251331837104043
+A,FL-publicFT,43,humidity,bulang,5.160341077755278
+A,FL-publicFT,43,humidity,galang,4.888169160765709
+A,FL-publicFT,43,humidity,nongsa,4.061693568162253
+A,FL-publicFT,43,humidity,sekupang,3.7987305498425408
+A,FL-publicFT,43,precipitation,batam_tengah,6.352989328152403
+A,FL-publicFT,43,precipitation,belakang_padang,5.041080887356309
+A,FL-publicFT,43,precipitation,bengkong,5.104669732808602
+A,FL-publicFT,43,precipitation,bulang,4.667235662618507
+A,FL-publicFT,43,precipitation,galang,4.88406137296742
+A,FL-publicFT,43,precipitation,nongsa,4.898394014673632
+A,FL-publicFT,43,precipitation,sekupang,5.64720399990162
+A,FL-publicFT,44,temperature,batam_tengah,0.7472650043444771
+A,FL-publicFT,44,temperature,belakang_padang,0.7647993877304873
+A,FL-publicFT,44,temperature,bengkong,0.7944493928460131
+A,FL-publicFT,44,temperature,bulang,0.9184767454789942
+A,FL-publicFT,44,temperature,galang,0.8822919119282039
+A,FL-publicFT,44,temperature,nongsa,0.8200482257338979
+A,FL-publicFT,44,temperature,sekupang,0.760056734201328
+A,FL-publicFT,44,humidity,batam_tengah,3.4387039675589364
+A,FL-publicFT,44,humidity,belakang_padang,3.820564552727471
+A,FL-publicFT,44,humidity,bengkong,3.840548916597706
+A,FL-publicFT,44,humidity,bulang,5.205162862985091
+A,FL-publicFT,44,humidity,galang,4.904311222427941
+A,FL-publicFT,44,humidity,nongsa,4.095488981175341
+A,FL-publicFT,44,humidity,sekupang,3.8050662988805004
+A,FL-publicFT,44,precipitation,batam_tengah,6.381388332151687
+A,FL-publicFT,44,precipitation,belakang_padang,5.029968386805679
+A,FL-publicFT,44,precipitation,bengkong,5.045528448555076
+A,FL-publicFT,44,precipitation,bulang,4.581710945562378
+A,FL-publicFT,44,precipitation,galang,4.815624480397744
+A,FL-publicFT,44,precipitation,nongsa,4.880621511603581
+A,FL-publicFT,44,precipitation,sekupang,5.585018855814292
+A,FL-publicFT,45,temperature,batam_tengah,0.7443948835933691
+A,FL-publicFT,45,temperature,belakang_padang,0.7683298919097439
+A,FL-publicFT,45,temperature,bengkong,0.790073668183727
+A,FL-publicFT,45,temperature,bulang,0.9167679182672895
+A,FL-publicFT,45,temperature,galang,0.8817730684619831
+A,FL-publicFT,45,temperature,nongsa,0.8224582979006049
+A,FL-publicFT,45,temperature,sekupang,0.7620498558650768
+A,FL-publicFT,45,humidity,batam_tengah,3.409354285691669
+A,FL-publicFT,45,humidity,belakang_padang,3.8356854844709423
+A,FL-publicFT,45,humidity,bengkong,3.8223885583156845
+A,FL-publicFT,45,humidity,bulang,5.1349155904025
+A,FL-publicFT,45,humidity,galang,4.849031386056915
+A,FL-publicFT,45,humidity,nongsa,4.069870043475125
+A,FL-publicFT,45,humidity,sekupang,3.790787762400582
+A,FL-publicFT,45,precipitation,batam_tengah,6.390684792224312
+A,FL-publicFT,45,precipitation,belakang_padang,5.091937690210424
+A,FL-publicFT,45,precipitation,bengkong,5.136107720045971
+A,FL-publicFT,45,precipitation,bulang,4.675603261547138
+A,FL-publicFT,45,precipitation,galang,4.880015534352872
+A,FL-publicFT,45,precipitation,nongsa,4.9364791370634045
+A,FL-publicFT,45,precipitation,sekupang,5.668471065492005
+A,FL-publicFT,46,temperature,batam_tengah,0.7678293454129774
+A,FL-publicFT,46,temperature,belakang_padang,0.804578022280302
+A,FL-publicFT,46,temperature,bengkong,0.8232305109181212
+A,FL-publicFT,46,temperature,bulang,0.9450391028230798
+A,FL-publicFT,46,temperature,galang,0.8902209889650461
+A,FL-publicFT,46,temperature,nongsa,0.8472238454163104
+A,FL-publicFT,46,temperature,sekupang,0.806176888192938
+A,FL-publicFT,46,humidity,batam_tengah,3.4921955162580276
+A,FL-publicFT,46,humidity,belakang_padang,4.034381946431666
+A,FL-publicFT,46,humidity,bengkong,3.922165099264412
+A,FL-publicFT,46,humidity,bulang,5.154082950645979
+A,FL-publicFT,46,humidity,galang,4.879908605879659
+A,FL-publicFT,46,humidity,nongsa,4.165261263500941
+A,FL-publicFT,46,humidity,sekupang,3.934919479124608
+A,FL-publicFT,46,precipitation,batam_tengah,6.421244290229142
+A,FL-publicFT,46,precipitation,belakang_padang,5.130298480507747
+A,FL-publicFT,46,precipitation,bengkong,5.165041872447785
+A,FL-publicFT,46,precipitation,bulang,4.8003993488263355
+A,FL-publicFT,46,precipitation,galang,4.993827188010625
+A,FL-publicFT,46,precipitation,nongsa,4.922986082943372
+A,FL-publicFT,46,precipitation,sekupang,5.7475747841050255
+A,FL-clientFT,42,temperature,batam_tengah,0.7461698719026518
+A,FL-clientFT,42,temperature,belakang_padang,0.7672610364269478
+A,FL-clientFT,42,temperature,bengkong,0.7968376686025515
+A,FL-clientFT,42,temperature,bulang,0.9245300088377478
+A,FL-clientFT,42,temperature,galang,0.8776250083175652
+A,FL-clientFT,42,temperature,nongsa,0.8217409348731969
+A,FL-clientFT,42,temperature,sekupang,0.7697118752645551
+A,FL-clientFT,42,humidity,batam_tengah,3.439521153457917
+A,FL-clientFT,42,humidity,belakang_padang,3.81608528349238
+A,FL-clientFT,42,humidity,bengkong,3.8062644820861964
+A,FL-clientFT,42,humidity,bulang,5.1607644700934285
+A,FL-clientFT,42,humidity,galang,4.798728474171089
+A,FL-clientFT,42,humidity,nongsa,4.091275892625025
+A,FL-clientFT,42,humidity,sekupang,3.76956940813218
+A,FL-clientFT,42,precipitation,batam_tengah,6.366971490809331
+A,FL-clientFT,42,precipitation,belakang_padang,5.039639412899066
+A,FL-clientFT,42,precipitation,bengkong,5.086224448282739
+A,FL-clientFT,42,precipitation,bulang,4.664254349242734
+A,FL-clientFT,42,precipitation,galang,4.850469598424022
+A,FL-clientFT,42,precipitation,nongsa,4.896080634173011
+A,FL-clientFT,42,precipitation,sekupang,5.622035103221163
+A,FL-clientFT,43,temperature,batam_tengah,0.7430899948797128
+A,FL-clientFT,43,temperature,belakang_padang,0.7637296283262524
+A,FL-clientFT,43,temperature,bengkong,0.7925378268431129
+A,FL-clientFT,43,temperature,bulang,0.9214092740077963
+A,FL-clientFT,43,temperature,galang,0.8807143625662073
+A,FL-clientFT,43,temperature,nongsa,0.8150765415751486
+A,FL-clientFT,43,temperature,sekupang,0.7638677739329829
+A,FL-clientFT,43,humidity,batam_tengah,3.4080332658861625
+A,FL-clientFT,43,humidity,belakang_padang,3.854503815723942
+A,FL-clientFT,43,humidity,bengkong,3.8233981753255843
+A,FL-clientFT,43,humidity,bulang,5.227914368449508
+A,FL-clientFT,43,humidity,galang,4.878089596038327
+A,FL-clientFT,43,humidity,nongsa,4.086619276235535
+A,FL-clientFT,43,humidity,sekupang,3.80968691092593
+A,FL-clientFT,43,precipitation,batam_tengah,6.365517205770773
+A,FL-clientFT,43,precipitation,belakang_padang,5.075577442680029
+A,FL-clientFT,43,precipitation,bengkong,5.127172215007562
+A,FL-clientFT,43,precipitation,bulang,4.710005897271203
+A,FL-clientFT,43,precipitation,galang,4.891907764063818
+A,FL-clientFT,43,precipitation,nongsa,4.894292503025025
+A,FL-clientFT,43,precipitation,sekupang,5.6823650678226505
+A,FL-clientFT,44,temperature,batam_tengah,0.7551000828512816
+A,FL-clientFT,44,temperature,belakang_padang,0.7863629432726581
+A,FL-clientFT,44,temperature,bengkong,0.8116867906113824
+A,FL-clientFT,44,temperature,bulang,0.950477817708373
+A,FL-clientFT,44,temperature,galang,0.908739102985265
+A,FL-clientFT,44,temperature,nongsa,0.8374097741330211
+A,FL-clientFT,44,temperature,sekupang,0.7814691051630088
+A,FL-clientFT,44,humidity,batam_tengah,3.4293624416669366
+A,FL-clientFT,44,humidity,belakang_padang,3.9328427437978046
+A,FL-clientFT,44,humidity,bengkong,3.891161944214046
+A,FL-clientFT,44,humidity,bulang,5.313925536186854
+A,FL-clientFT,44,humidity,galang,4.941630102610484
+A,FL-clientFT,44,humidity,nongsa,4.190822264672721
+A,FL-clientFT,44,humidity,sekupang,3.8812236255811285
+A,FL-clientFT,44,precipitation,batam_tengah,6.399293345472308
+A,FL-clientFT,44,precipitation,belakang_padang,5.148532899522538
+A,FL-clientFT,44,precipitation,bengkong,5.1197065707388765
+A,FL-clientFT,44,precipitation,bulang,4.84555062882308
+A,FL-clientFT,44,precipitation,galang,5.028773417571938
+A,FL-clientFT,44,precipitation,nongsa,4.9508540865119235
+A,FL-clientFT,44,precipitation,sekupang,5.723718555401675
+A,FL-clientFT,45,temperature,batam_tengah,0.7540759854291138
+A,FL-clientFT,45,temperature,belakang_padang,0.7840864171288991
+A,FL-clientFT,45,temperature,bengkong,0.800764095951789
+A,FL-clientFT,45,temperature,bulang,0.9523184444775296
+A,FL-clientFT,45,temperature,galang,0.9051657732029417
+A,FL-clientFT,45,temperature,nongsa,0.8328388052298231
+A,FL-clientFT,45,temperature,sekupang,0.7723337338064892
+A,FL-clientFT,45,humidity,batam_tengah,3.3949219784115883
+A,FL-clientFT,45,humidity,belakang_padang,3.8942097924733265
+A,FL-clientFT,45,humidity,bengkong,3.8348477948066493
+A,FL-clientFT,45,humidity,bulang,5.2747884087304495
+A,FL-clientFT,45,humidity,galang,4.906766953786835
+A,FL-clientFT,45,humidity,nongsa,4.125477437912575
+A,FL-clientFT,45,humidity,sekupang,3.826779261848974
+A,FL-clientFT,45,precipitation,batam_tengah,6.36040698181836
+A,FL-clientFT,45,precipitation,belakang_padang,5.263201021533487
+A,FL-clientFT,45,precipitation,bengkong,5.178192049410214
+A,FL-clientFT,45,precipitation,bulang,4.937594475712299
+A,FL-clientFT,45,precipitation,galang,5.11092559554442
+A,FL-clientFT,45,precipitation,nongsa,5.019656703969521
+A,FL-clientFT,45,precipitation,sekupang,5.750938973074887
+A,FL-clientFT,46,temperature,batam_tengah,0.7943555728683583
+A,FL-clientFT,46,temperature,belakang_padang,0.8170208951893345
+A,FL-clientFT,46,temperature,bengkong,0.8321380438541913
+A,FL-clientFT,46,temperature,bulang,0.9809807061800313
+A,FL-clientFT,46,temperature,galang,0.9240332351900321
+A,FL-clientFT,46,temperature,nongsa,0.8579529948725112
+A,FL-clientFT,46,temperature,sekupang,0.8145101529571964
+A,FL-clientFT,46,humidity,batam_tengah,3.5598917105092123
+A,FL-clientFT,46,humidity,belakang_padang,4.0685053824913435
+A,FL-clientFT,46,humidity,bengkong,3.956221942724919
+A,FL-clientFT,46,humidity,bulang,5.370891610103255
+A,FL-clientFT,46,humidity,galang,5.014815272382851
+A,FL-clientFT,46,humidity,nongsa,4.245154683500426
+A,FL-clientFT,46,humidity,sekupang,4.0190131430623595
+A,FL-clientFT,46,precipitation,batam_tengah,6.422455649054643
+A,FL-clientFT,46,precipitation,belakang_padang,5.290893483116881
+A,FL-clientFT,46,precipitation,bengkong,5.274828651906338
+A,FL-clientFT,46,precipitation,bulang,5.061709885787435
+A,FL-clientFT,46,precipitation,galang,5.182577481775793
+A,FL-clientFT,46,precipitation,nongsa,5.004930935909055
+A,FL-clientFT,46,precipitation,sekupang,5.8567198451948075
+A,CL-publicFT,42,temperature,batam_tengah,0.7414729156940522
+A,CL-publicFT,42,temperature,belakang_padang,0.7586744076911558
+A,CL-publicFT,42,temperature,bengkong,0.7871724291001222
+A,CL-publicFT,42,temperature,bulang,0.902724138182701
+A,CL-publicFT,42,temperature,galang,0.8747099742024541
+A,CL-publicFT,42,temperature,nongsa,0.8056687336907278
+A,CL-publicFT,42,temperature,sekupang,0.7619593539858724
+A,CL-publicFT,42,humidity,batam_tengah,3.449987667238114
+A,CL-publicFT,42,humidity,belakang_padang,3.7959055647159543
+A,CL-publicFT,42,humidity,bengkong,3.817120154504948
+A,CL-publicFT,42,humidity,bulang,5.142764351415611
+A,CL-publicFT,42,humidity,galang,4.8201412571051945
+A,CL-publicFT,42,humidity,nongsa,4.062190312051238
+A,CL-publicFT,42,humidity,sekupang,3.750895663391143
+A,CL-publicFT,42,precipitation,batam_tengah,6.4057787513984294
+A,CL-publicFT,42,precipitation,belakang_padang,5.018365195129105
+A,CL-publicFT,42,precipitation,bengkong,5.061883022135958
+A,CL-publicFT,42,precipitation,bulang,4.592467750818162
+A,CL-publicFT,42,precipitation,galang,4.820407767584416
+A,CL-publicFT,42,precipitation,nongsa,4.906552459683173
+A,CL-publicFT,42,precipitation,sekupang,5.578133667034094
+A,CL-publicFT,43,temperature,batam_tengah,0.7489643208519068
+A,CL-publicFT,43,temperature,belakang_padang,0.760638110059927
+A,CL-publicFT,43,temperature,bengkong,0.7932894003211086
+A,CL-publicFT,43,temperature,bulang,0.9064830499181278
+A,CL-publicFT,43,temperature,galang,0.8787830395561378
+A,CL-publicFT,43,temperature,nongsa,0.8122286757046511
+A,CL-publicFT,43,temperature,sekupang,0.7644716315825122
+A,CL-publicFT,43,humidity,batam_tengah,3.416940295713695
+A,CL-publicFT,43,humidity,belakang_padang,3.821262621867953
+A,CL-publicFT,43,humidity,bengkong,3.8212159973769464
+A,CL-publicFT,43,humidity,bulang,5.168390568845275
+A,CL-publicFT,43,humidity,galang,4.874032357679466
+A,CL-publicFT,43,humidity,nongsa,4.050803464892316
+A,CL-publicFT,43,humidity,sekupang,3.7797302923104867
+A,CL-publicFT,43,precipitation,batam_tengah,6.352071048358573
+A,CL-publicFT,43,precipitation,belakang_padang,5.019782931883994
+A,CL-publicFT,43,precipitation,bengkong,5.085650014694234
+A,CL-publicFT,43,precipitation,bulang,4.614564442009039
+A,CL-publicFT,43,precipitation,galang,4.837177857814737
+A,CL-publicFT,43,precipitation,nongsa,4.872714724291801
+A,CL-publicFT,43,precipitation,sekupang,5.606429201206133
+A,CL-publicFT,44,temperature,batam_tengah,0.7523525736495845
+A,CL-publicFT,44,temperature,belakang_padang,0.7782260600907926
+A,CL-publicFT,44,temperature,bengkong,0.8068425119475351
+A,CL-publicFT,44,temperature,bulang,0.9423909598824339
+A,CL-publicFT,44,temperature,galang,0.9037747664430675
+A,CL-publicFT,44,temperature,nongsa,0.8388216919808316
+A,CL-publicFT,44,temperature,sekupang,0.7698820886932775
+A,CL-publicFT,44,humidity,batam_tengah,3.4495242531272856
+A,CL-publicFT,44,humidity,belakang_padang,3.8776022559081795
+A,CL-publicFT,44,humidity,bengkong,3.8703845473744707
+A,CL-publicFT,44,humidity,bulang,5.271808391777496
+A,CL-publicFT,44,humidity,galang,4.947418395162849
+A,CL-publicFT,44,humidity,nongsa,4.149959208964139
+A,CL-publicFT,44,humidity,sekupang,3.8244377407778885
+A,CL-publicFT,44,precipitation,batam_tengah,6.392916399889287
+A,CL-publicFT,44,precipitation,belakang_padang,5.022547677231962
+A,CL-publicFT,44,precipitation,bengkong,5.057709938619033
+A,CL-publicFT,44,precipitation,bulang,4.661787920463004
+A,CL-publicFT,44,precipitation,galang,4.8378382961105455
+A,CL-publicFT,44,precipitation,nongsa,4.895046608320014
+A,CL-publicFT,44,precipitation,sekupang,5.611501710094341
+A,CL-publicFT,45,temperature,batam_tengah,0.7565299647427489
+A,CL-publicFT,45,temperature,belakang_padang,0.7792209902372318
+A,CL-publicFT,45,temperature,bengkong,0.8099850524872585
+A,CL-publicFT,45,temperature,bulang,0.9377171773552487
+A,CL-publicFT,45,temperature,galang,0.898936964952905
+A,CL-publicFT,45,temperature,nongsa,0.8380538590764605
+A,CL-publicFT,45,temperature,sekupang,0.7793420459630139
+A,CL-publicFT,45,humidity,batam_tengah,3.430035253084909
+A,CL-publicFT,45,humidity,belakang_padang,3.8577542130625115
+A,CL-publicFT,45,humidity,bengkong,3.8406357934915514
+A,CL-publicFT,45,humidity,bulang,5.188757659748436
+A,CL-publicFT,45,humidity,galang,4.861557516454197
+A,CL-publicFT,45,humidity,nongsa,4.076094892884044
+A,CL-publicFT,45,humidity,sekupang,3.7935910943308904
+A,CL-publicFT,45,precipitation,batam_tengah,6.384817284779366
+A,CL-publicFT,45,precipitation,belakang_padang,5.106394044637157
+A,CL-publicFT,45,precipitation,bengkong,5.117557195920237
+A,CL-publicFT,45,precipitation,bulang,4.7138624845998045
+A,CL-publicFT,45,precipitation,galang,4.874042416399191
+A,CL-publicFT,45,precipitation,nongsa,4.934459215541371
+A,CL-publicFT,45,precipitation,sekupang,5.674108068668976
+A,CL-publicFT,46,temperature,batam_tengah,0.7574410468761308
+A,CL-publicFT,46,temperature,belakang_padang,0.766621060978198
+A,CL-publicFT,46,temperature,bengkong,0.8070663162000815
+A,CL-publicFT,46,temperature,bulang,0.9199818118731026
+A,CL-publicFT,46,temperature,galang,0.883630974823995
+A,CL-publicFT,46,temperature,nongsa,0.822718929512102
+A,CL-publicFT,46,temperature,sekupang,0.7720363864312807
+A,CL-publicFT,46,humidity,batam_tengah,3.469984667409286
+A,CL-publicFT,46,humidity,belakang_padang,3.8188414775935806
+A,CL-publicFT,46,humidity,bengkong,3.851498901873086
+A,CL-publicFT,46,humidity,bulang,5.20338388235612
+A,CL-publicFT,46,humidity,galang,4.876006220794782
+A,CL-publicFT,46,humidity,nongsa,4.09697805969149
+A,CL-publicFT,46,humidity,sekupang,3.809134414055358
+A,CL-publicFT,46,precipitation,batam_tengah,6.3897779263566905
+A,CL-publicFT,46,precipitation,belakang_padang,4.984253477208909
+A,CL-publicFT,46,precipitation,bengkong,5.061639692320119
+A,CL-publicFT,46,precipitation,bulang,4.589647946762114
+A,CL-publicFT,46,precipitation,galang,4.8014903093317205
+A,CL-publicFT,46,precipitation,nongsa,4.8709242292427835
+A,CL-publicFT,46,precipitation,sekupang,5.611584476912271
+A,CL-clientFT,42,temperature,batam_tengah,0.7510530284879732
+A,CL-clientFT,42,temperature,belakang_padang,0.7776018037614678
+A,CL-clientFT,42,temperature,bengkong,0.804508669558878
+A,CL-clientFT,42,temperature,bulang,0.9292438931141987
+A,CL-clientFT,42,temperature,galang,0.8895747948715828
+A,CL-clientFT,42,temperature,nongsa,0.8271410843036862
+A,CL-clientFT,42,temperature,sekupang,0.7791638497548357
+A,CL-clientFT,42,humidity,batam_tengah,3.483917641790828
+A,CL-clientFT,42,humidity,belakang_padang,3.8501976009463754
+A,CL-clientFT,42,humidity,bengkong,3.8537921691626704
+A,CL-clientFT,42,humidity,bulang,5.238214259377809
+A,CL-clientFT,42,humidity,galang,4.864655523053732
+A,CL-clientFT,42,humidity,nongsa,4.148853013714252
+A,CL-clientFT,42,humidity,sekupang,3.8001825638598548
+A,CL-clientFT,42,precipitation,batam_tengah,6.3916851574657665
+A,CL-clientFT,42,precipitation,belakang_padang,5.108914915735637
+A,CL-clientFT,42,precipitation,bengkong,5.098958243122338
+A,CL-clientFT,42,precipitation,bulang,4.670578104582344
+A,CL-clientFT,42,precipitation,galang,4.867477536295926
+A,CL-clientFT,42,precipitation,nongsa,4.936031711295516
+A,CL-clientFT,42,precipitation,sekupang,5.650132843230132
+A,CL-clientFT,43,temperature,batam_tengah,0.7470891906946593
+A,CL-clientFT,43,temperature,belakang_padang,0.7618696379231453
+A,CL-clientFT,43,temperature,bengkong,0.79243613103144
+A,CL-clientFT,43,temperature,bulang,0.9136115547972502
+A,CL-clientFT,43,temperature,galang,0.8835656274417039
+A,CL-clientFT,43,temperature,nongsa,0.8132248389784852
+A,CL-clientFT,43,temperature,sekupang,0.7650266495755333
+A,CL-clientFT,43,humidity,batam_tengah,3.4366185984804476
+A,CL-clientFT,43,humidity,belakang_padang,3.843231617794102
+A,CL-clientFT,43,humidity,bengkong,3.8339921048302466
+A,CL-clientFT,43,humidity,bulang,5.206370781015501
+A,CL-clientFT,43,humidity,galang,4.8817596323951635
+A,CL-clientFT,43,humidity,nongsa,4.071623695704601
+A,CL-clientFT,43,humidity,sekupang,3.8007366267836193
+A,CL-clientFT,43,precipitation,batam_tengah,6.376997499760769
+A,CL-clientFT,43,precipitation,belakang_padang,5.095391049269116
+A,CL-clientFT,43,precipitation,bengkong,5.104236872834964
+A,CL-clientFT,43,precipitation,bulang,4.655795036493163
+A,CL-clientFT,43,precipitation,galang,4.871497406930763
+A,CL-clientFT,43,precipitation,nongsa,4.890536565709585
+A,CL-clientFT,43,precipitation,sekupang,5.641563553546534
+A,CL-clientFT,44,temperature,batam_tengah,0.7620225234010753
+A,CL-clientFT,44,temperature,belakang_padang,0.7892262418347995
+A,CL-clientFT,44,temperature,bengkong,0.813932616904792
+A,CL-clientFT,44,temperature,bulang,0.9651671650931639
+A,CL-clientFT,44,temperature,galang,0.916926063600835
+A,CL-clientFT,44,temperature,nongsa,0.8420080234224421
+A,CL-clientFT,44,temperature,sekupang,0.784915670193096
+A,CL-clientFT,44,humidity,batam_tengah,3.4521021031566157
+A,CL-clientFT,44,humidity,belakang_padang,3.873942434235586
+A,CL-clientFT,44,humidity,bengkong,3.8477186614975354
+A,CL-clientFT,44,humidity,bulang,5.299390855154022
+A,CL-clientFT,44,humidity,galang,4.927615901774049
+A,CL-clientFT,44,humidity,nongsa,4.128325333541803
+A,CL-clientFT,44,humidity,sekupang,3.8321711271928613
+A,CL-clientFT,44,precipitation,batam_tengah,6.45536479447264
+A,CL-clientFT,44,precipitation,belakang_padang,5.078113154899138
+A,CL-clientFT,44,precipitation,bengkong,5.14410930905384
+A,CL-clientFT,44,precipitation,bulang,4.825229970897221
+A,CL-clientFT,44,precipitation,galang,4.991277795522926
+A,CL-clientFT,44,precipitation,nongsa,4.9109225800267255
+A,CL-clientFT,44,precipitation,sekupang,5.719384828096538
+A,CL-clientFT,45,temperature,batam_tengah,0.7701751470914531
+A,CL-clientFT,45,temperature,belakang_padang,0.8034651843237912
+A,CL-clientFT,45,temperature,bengkong,0.8234243853274699
+A,CL-clientFT,45,temperature,bulang,0.9765365131885932
+A,CL-clientFT,45,temperature,galang,0.9220961547955718
+A,CL-clientFT,45,temperature,nongsa,0.8610005120659153
+A,CL-clientFT,45,temperature,sekupang,0.7965675662750735
+A,CL-clientFT,45,humidity,batam_tengah,3.471934489190201
+A,CL-clientFT,45,humidity,belakang_padang,3.9818395301227394
+A,CL-clientFT,45,humidity,bengkong,3.913790118339758
+A,CL-clientFT,45,humidity,bulang,5.347551856373415
+A,CL-clientFT,45,humidity,galang,4.960251111161238
+A,CL-clientFT,45,humidity,nongsa,4.239218002758277
+A,CL-clientFT,45,humidity,sekupang,3.9081774729743115
+A,CL-clientFT,45,precipitation,batam_tengah,6.345046072766032
+A,CL-clientFT,45,precipitation,belakang_padang,5.286418249764307
+A,CL-clientFT,45,precipitation,bengkong,5.248476878847511
+A,CL-clientFT,45,precipitation,bulang,4.95886148980613
+A,CL-clientFT,45,precipitation,galang,5.119365123678626
+A,CL-clientFT,45,precipitation,nongsa,5.047062916556752
+A,CL-clientFT,45,precipitation,sekupang,5.804534445247494
+A,CL-clientFT,46,temperature,batam_tengah,0.7644058508387082
+A,CL-clientFT,46,temperature,belakang_padang,0.7777374347554713
+A,CL-clientFT,46,temperature,bengkong,0.8156867871221712
+A,CL-clientFT,46,temperature,bulang,0.9346801994022423
+A,CL-clientFT,46,temperature,galang,0.9049627098555916
+A,CL-clientFT,46,temperature,nongsa,0.8348936362710596
+A,CL-clientFT,46,temperature,sekupang,0.7812684262339398
+A,CL-clientFT,46,humidity,batam_tengah,3.5411216590766035
+A,CL-clientFT,46,humidity,belakang_padang,3.869932568055836
+A,CL-clientFT,46,humidity,bengkong,3.8878858018537548
+A,CL-clientFT,46,humidity,bulang,5.281135551642349
+A,CL-clientFT,46,humidity,galang,4.942128877532825
+A,CL-clientFT,46,humidity,nongsa,4.183080504894954
+A,CL-clientFT,46,humidity,sekupang,3.8727500577021785
+A,CL-clientFT,46,precipitation,batam_tengah,6.3925928277490724
+A,CL-clientFT,46,precipitation,belakang_padang,5.121694004380197
+A,CL-clientFT,46,precipitation,bengkong,5.128493089099909
+A,CL-clientFT,46,precipitation,bulang,4.6932650950952075
+A,CL-clientFT,46,precipitation,galang,4.901205255840244
+A,CL-clientFT,46,precipitation,nongsa,4.962110129868415
+A,CL-clientFT,46,precipitation,sekupang,5.687957067574773
+C,Persistence,det,temperature,batam_tengah,0.8684056059060217
+C,Persistence,det,temperature,belakang_padang,0.8672151335935149
+C,Persistence,det,temperature,bengkong,0.8788790113470527
+C,Persistence,det,temperature,bulang,0.8302968904384003
+C,Persistence,det,temperature,galang,0.8088015091489381
+C,Persistence,det,temperature,nongsa,0.8715756121901282
+C,Persistence,det,temperature,sekupang,0.9039458922360146
+C,Persistence,det,humidity,batam_tengah,5.363162265734726
+C,Persistence,det,humidity,belakang_padang,5.971642565127679
+C,Persistence,det,humidity,bengkong,5.376939503122231
+C,Persistence,det,humidity,bulang,5.925896197095027
+C,Persistence,det,humidity,galang,5.587479992943566
+C,Persistence,det,humidity,nongsa,5.587212362029197
+C,Persistence,det,humidity,sekupang,5.79293743641763
+C,Persistence,det,precipitation,batam_tengah,5.982503928750386
+C,Persistence,det,precipitation,belakang_padang,4.571161064120491
+C,Persistence,det,precipitation,bengkong,5.982343618255238
+C,Persistence,det,precipitation,bulang,4.4564472663970225
+C,Persistence,det,precipitation,galang,5.077207077954337
+C,Persistence,det,precipitation,nongsa,4.864526488755941
+C,Persistence,det,precipitation,sekupang,5.011771057070162
+C,WindowMean,det,temperature,batam_tengah,0.7450850687287209
+C,WindowMean,det,temperature,belakang_padang,0.7633998415698464
+C,WindowMean,det,temperature,bengkong,0.7645121534091384
+C,WindowMean,det,temperature,bulang,0.7513494853861131
+C,WindowMean,det,temperature,galang,0.7325616268119179
+C,WindowMean,det,temperature,nongsa,0.7589350996838973
+C,WindowMean,det,temperature,sekupang,0.7951465788341704
+C,WindowMean,det,humidity,batam_tengah,5.3911717447002285
+C,WindowMean,det,humidity,belakang_padang,6.2335830084329755
+C,WindowMean,det,humidity,bengkong,5.466862792315618
+C,WindowMean,det,humidity,bulang,6.173354673921392
+C,WindowMean,det,humidity,galang,5.924424768961197
+C,WindowMean,det,humidity,nongsa,5.55707152454913
+C,WindowMean,det,humidity,sekupang,6.060553765539309
+C,WindowMean,det,precipitation,batam_tengah,5.45107729377802
+C,WindowMean,det,precipitation,belakang_padang,4.255905051639433
+C,WindowMean,det,precipitation,bengkong,5.272200780781659
+C,WindowMean,det,precipitation,bulang,4.183170993524863
+C,WindowMean,det,precipitation,galang,4.813761507937811
+C,WindowMean,det,precipitation,nongsa,4.482799986228865
+C,WindowMean,det,precipitation,sekupang,4.4861549122319815
+C,Ridge,det,temperature,batam_tengah,0.7144147363686192
+C,Ridge,det,temperature,belakang_padang,0.7513301751395481
+C,Ridge,det,temperature,bengkong,0.7352981087739229
+C,Ridge,det,temperature,bulang,0.7425665653855358
+C,Ridge,det,temperature,galang,0.6977951168184806
+C,Ridge,det,temperature,nongsa,0.7337736881882702
+C,Ridge,det,temperature,sekupang,0.756877771605139
+C,Ridge,det,humidity,batam_tengah,4.6987756695448875
+C,Ridge,det,humidity,belakang_padang,5.581834257318732
+C,Ridge,det,humidity,bengkong,4.737238590573168
+C,Ridge,det,humidity,bulang,6.058721661759035
+C,Ridge,det,humidity,galang,5.485674307523659
+C,Ridge,det,humidity,nongsa,5.009213691984924
+C,Ridge,det,humidity,sekupang,5.307177887044532
+C,Ridge,det,precipitation,batam_tengah,4.377289611601045
+C,Ridge,det,precipitation,belakang_padang,3.419771653368328
+C,Ridge,det,precipitation,bengkong,4.397404112555625
+C,Ridge,det,precipitation,bulang,3.4553708869977835
+C,Ridge,det,precipitation,galang,3.881778543915673
+C,Ridge,det,precipitation,nongsa,3.6608390226689105
+C,Ridge,det,precipitation,sekupang,3.7148541316565438
+C,CL,42,temperature,batam_tengah,0.7584240302610933
+C,CL,42,temperature,belakang_padang,0.7984771197846129
+C,CL,42,temperature,bengkong,0.77963807507592
+C,CL,42,temperature,bulang,0.8322782593018362
+C,CL,42,temperature,galang,0.7642865413137143
+C,CL,42,temperature,nongsa,0.7909845389932028
+C,CL,42,temperature,sekupang,0.8004555240424959
+C,CL,42,humidity,batam_tengah,4.860924522273358
+C,CL,42,humidity,belakang_padang,5.784220749072814
+C,CL,42,humidity,bengkong,4.912228853196113
+C,CL,42,humidity,bulang,6.334274838989976
+C,CL,42,humidity,galang,5.718589639842287
+C,CL,42,humidity,nongsa,5.232611013772718
+C,CL,42,humidity,sekupang,5.475456972566118
+C,CL,42,precipitation,batam_tengah,4.461535983138412
+C,CL,42,precipitation,belakang_padang,3.5919380984590488
+C,CL,42,precipitation,bengkong,4.477249886180833
+C,CL,42,precipitation,bulang,3.5364606925243995
+C,CL,42,precipitation,galang,3.9604272809041063
+C,CL,42,precipitation,nongsa,3.792006143545677
+C,CL,42,precipitation,sekupang,3.858323115131924
+C,CL,43,temperature,batam_tengah,0.75239927313301
+C,CL,43,temperature,belakang_padang,0.7863381764925758
+C,CL,43,temperature,bengkong,0.7781326800122371
+C,CL,43,temperature,bulang,0.7936300448136511
+C,CL,43,temperature,galang,0.7459615867618828
+C,CL,43,temperature,nongsa,0.7835976124575204
+C,CL,43,temperature,sekupang,0.7928362540729292
+C,CL,43,humidity,batam_tengah,4.664354388633471
+C,CL,43,humidity,belakang_padang,5.5522569847208985
+C,CL,43,humidity,bengkong,4.723301833934999
+C,CL,43,humidity,bulang,5.78687326381269
+C,CL,43,humidity,galang,5.343531996888742
+C,CL,43,humidity,nongsa,4.911709903331285
+C,CL,43,humidity,sekupang,5.273173867476184
+C,CL,43,precipitation,batam_tengah,4.355789390802703
+C,CL,43,precipitation,belakang_padang,3.2779773446547398
+C,CL,43,precipitation,bengkong,4.345187900312855
+C,CL,43,precipitation,bulang,3.253938978391417
+C,CL,43,precipitation,galang,3.7296590380482235
+C,CL,43,precipitation,nongsa,3.5805906846186515
+C,CL,43,precipitation,sekupang,3.6447332455045873
+C,CL,44,temperature,batam_tengah,0.7714971284167278
+C,CL,44,temperature,belakang_padang,0.8209855083222692
+C,CL,44,temperature,bengkong,0.7920884335978647
+C,CL,44,temperature,bulang,0.8508079839046145
+C,CL,44,temperature,galang,0.7844207665702122
+C,CL,44,temperature,nongsa,0.8072392497871443
+C,CL,44,temperature,sekupang,0.8128766018544499
+C,CL,44,humidity,batam_tengah,4.7776696382199075
+C,CL,44,humidity,belakang_padang,5.676258121855824
+C,CL,44,humidity,bengkong,4.8306614899775635
+C,CL,44,humidity,bulang,6.018194460881592
+C,CL,44,humidity,galang,5.541921653359761
+C,CL,44,humidity,nongsa,5.066766750117303
+C,CL,44,humidity,sekupang,5.374537125572666
+C,CL,44,precipitation,batam_tengah,4.4260983241910345
+C,CL,44,precipitation,belakang_padang,3.418555665675525
+C,CL,44,precipitation,bengkong,4.415134574813343
+C,CL,44,precipitation,bulang,3.409285243092341
+C,CL,44,precipitation,galang,3.8429700107363023
+C,CL,44,precipitation,nongsa,3.6988795921724704
+C,CL,44,precipitation,sekupang,3.7617553918955795
+C,CL,45,temperature,batam_tengah,0.7772017969301896
+C,CL,45,temperature,belakang_padang,0.8259730790629625
+C,CL,45,temperature,bengkong,0.7946046152620024
+C,CL,45,temperature,bulang,0.8475771108497714
+C,CL,45,temperature,galang,0.7809046137581668
+C,CL,45,temperature,nongsa,0.8096513518552336
+C,CL,45,temperature,sekupang,0.8129894528049655
+C,CL,45,humidity,batam_tengah,4.579604486146032
+C,CL,45,humidity,belakang_padang,5.49323568247167
+C,CL,45,humidity,bengkong,4.614856244409193
+C,CL,45,humidity,bulang,5.93796062112301
+C,CL,45,humidity,galang,5.371311985789422
+C,CL,45,humidity,nongsa,4.894576907987069
+C,CL,45,humidity,sekupang,5.223160039045519
+C,CL,45,precipitation,batam_tengah,4.414485934318873
+C,CL,45,precipitation,belakang_padang,3.4786175937305113
+C,CL,45,precipitation,bengkong,4.349172425400349
+C,CL,45,precipitation,bulang,3.452795162836589
+C,CL,45,precipitation,galang,3.9085155977379706
+C,CL,45,precipitation,nongsa,3.643004352347442
+C,CL,45,precipitation,sekupang,3.738494788949792
+C,CL,46,temperature,batam_tengah,0.7650243892843166
+C,CL,46,temperature,belakang_padang,0.817773572004307
+C,CL,46,temperature,bengkong,0.7885354635484593
+C,CL,46,temperature,bulang,0.8568503664036113
+C,CL,46,temperature,galang,0.7919609035126598
+C,CL,46,temperature,nongsa,0.8065027386954661
+C,CL,46,temperature,sekupang,0.8070081615907231
+C,CL,46,humidity,batam_tengah,4.896895754075803
+C,CL,46,humidity,belakang_padang,5.841997051698247
+C,CL,46,humidity,bengkong,4.95226122109631
+C,CL,46,humidity,bulang,6.4710568570401845
+C,CL,46,humidity,galang,5.842289413852192
+C,CL,46,humidity,nongsa,5.3079528971876675
+C,CL,46,humidity,sekupang,5.497816997138238
+C,CL,46,precipitation,batam_tengah,4.593361619112484
+C,CL,46,precipitation,belakang_padang,3.922667255630112
+C,CL,46,precipitation,bengkong,4.568349396320605
+C,CL,46,precipitation,bulang,3.9444471128312837
+C,CL,46,precipitation,galang,4.258183874787814
+C,CL,46,precipitation,nongsa,3.96826743261182
+C,CL,46,precipitation,sekupang,4.050996558213534
+C,FL,42,temperature,batam_tengah,0.7504483055086172
+C,FL,42,temperature,belakang_padang,0.7846472685575613
+C,FL,42,temperature,bengkong,0.7732951448459942
+C,FL,42,temperature,bulang,0.7957290008528594
+C,FL,42,temperature,galang,0.7386710522581766
+C,FL,42,temperature,nongsa,0.7732654069438218
+C,FL,42,temperature,sekupang,0.798703120697495
+C,FL,42,humidity,batam_tengah,4.679102485864924
+C,FL,42,humidity,belakang_padang,5.563572262620594
+C,FL,42,humidity,bengkong,4.725296792019619
+C,FL,42,humidity,bulang,5.917691454777684
+C,FL,42,humidity,galang,5.3990674781697265
+C,FL,42,humidity,nongsa,4.96984353430326
+C,FL,42,humidity,sekupang,5.307880713889917
+C,FL,42,precipitation,batam_tengah,4.419736993442792
+C,FL,42,precipitation,belakang_padang,3.547416482935971
+C,FL,42,precipitation,bengkong,4.432587885909249
+C,FL,42,precipitation,bulang,3.501473597093914
+C,FL,42,precipitation,galang,3.9356369233110677
+C,FL,42,precipitation,nongsa,3.7376300538802862
+C,FL,42,precipitation,sekupang,3.8155367631582795
+C,FL,43,temperature,batam_tengah,0.749175842717856
+C,FL,43,temperature,belakang_padang,0.7899704346878762
+C,FL,43,temperature,bengkong,0.7733885569646436
+C,FL,43,temperature,bulang,0.8208919900697205
+C,FL,43,temperature,galang,0.7579778106918049
+C,FL,43,temperature,nongsa,0.7818093807573558
+C,FL,43,temperature,sekupang,0.794549675661335
+C,FL,43,humidity,batam_tengah,4.697353720218501
+C,FL,43,humidity,belakang_padang,5.624684696595512
+C,FL,43,humidity,bengkong,4.733390599919743
+C,FL,43,humidity,bulang,6.011254528488559
+C,FL,43,humidity,galang,5.510411470187673
+C,FL,43,humidity,nongsa,4.992836418988681
+C,FL,43,humidity,sekupang,5.322613597235111
+C,FL,43,precipitation,batam_tengah,4.406754355022555
+C,FL,43,precipitation,belakang_padang,3.507263592690022
+C,FL,43,precipitation,bengkong,4.411461026986305
+C,FL,43,precipitation,bulang,3.486596805310109
+C,FL,43,precipitation,galang,3.92438171200809
+C,FL,43,precipitation,nongsa,3.716864163409809
+C,FL,43,precipitation,sekupang,3.782428396384368
+C,FL,44,temperature,batam_tengah,0.7696499617868977
+C,FL,44,temperature,belakang_padang,0.8301819627332203
+C,FL,44,temperature,bengkong,0.7885480720515937
+C,FL,44,temperature,bulang,0.8839440424854326
+C,FL,44,temperature,galang,0.8035942953241388
+C,FL,44,temperature,nongsa,0.8151746487604736
+C,FL,44,temperature,sekupang,0.8131014414175491
+C,FL,44,humidity,batam_tengah,4.717013669817635
+C,FL,44,humidity,belakang_padang,5.6249493455555175
+C,FL,44,humidity,bengkong,4.751856469674312
+C,FL,44,humidity,bulang,6.106003428092291
+C,FL,44,humidity,galang,5.551878298968156
+C,FL,44,humidity,nongsa,5.026971211849272
+C,FL,44,humidity,sekupang,5.321129637137015
+C,FL,44,precipitation,batam_tengah,4.456652744954732
+C,FL,44,precipitation,belakang_padang,3.592647410490699
+C,FL,44,precipitation,bengkong,4.418055885995117
+C,FL,44,precipitation,bulang,3.641038595107292
+C,FL,44,precipitation,galang,4.010234180393386
+C,FL,44,precipitation,nongsa,3.740213825489475
+C,FL,44,precipitation,sekupang,3.8148846787930237
+C,FL,45,temperature,batam_tengah,0.7463397500092744
+C,FL,45,temperature,belakang_padang,0.8090814628213278
+C,FL,45,temperature,bengkong,0.7673876248559192
+C,FL,45,temperature,bulang,0.8538457942940195
+C,FL,45,temperature,galang,0.7693796326222427
+C,FL,45,temperature,nongsa,0.7882942446672451
+C,FL,45,temperature,sekupang,0.7880840148435933
+C,FL,45,humidity,batam_tengah,4.588020757406775
+C,FL,45,humidity,belakang_padang,5.4760713408885
+C,FL,45,humidity,bengkong,4.6254327160716375
+C,FL,45,humidity,bulang,5.9673239236977595
+C,FL,45,humidity,galang,5.388395947272157
+C,FL,45,humidity,nongsa,4.895243771768879
+C,FL,45,humidity,sekupang,5.208138426591394
+C,FL,45,precipitation,batam_tengah,4.382725915208323
+C,FL,45,precipitation,belakang_padang,3.503152188509623
+C,FL,45,precipitation,bengkong,4.328856241677521
+C,FL,45,precipitation,bulang,3.5594350234543084
+C,FL,45,precipitation,galang,3.943987826279072
+C,FL,45,precipitation,nongsa,3.623568341777789
+C,FL,45,precipitation,sekupang,3.7210525746386023
+C,FL,46,temperature,batam_tengah,0.7664130217509834
+C,FL,46,temperature,belakang_padang,0.8663953788271558
+C,FL,46,temperature,bengkong,0.7745029945434766
+C,FL,46,temperature,bulang,0.9231243133544922
+C,FL,46,temperature,galang,0.8232401036017077
+C,FL,46,temperature,nongsa,0.8241449338730291
+C,FL,46,temperature,sekupang,0.8209101726436053
+C,FL,46,humidity,batam_tengah,4.74837142838202
+C,FL,46,humidity,belakang_padang,5.711929415176742
+C,FL,46,humidity,bengkong,4.709101281490091
+C,FL,46,humidity,bulang,6.332524217469862
+C,FL,46,humidity,galang,5.6814662592496505
+C,FL,46,humidity,nongsa,5.0931754114794945
+C,FL,46,humidity,sekupang,5.354641562799134
+C,FL,46,precipitation,batam_tengah,4.427168355456421
+C,FL,46,precipitation,belakang_padang,3.7168746339072514
+C,FL,46,precipitation,bengkong,4.352019778423414
+C,FL,46,precipitation,bulang,3.838441871220237
+C,FL,46,precipitation,galang,4.135776769878107
+C,FL,46,precipitation,nongsa,3.7240145148170254
+C,FL,46,precipitation,sekupang,3.8100858443182952
+C,FL-publicFT,42,temperature,batam_tengah,0.7399484921165046
+C,FL-publicFT,42,temperature,belakang_padang,0.7734824395422122
+C,FL-publicFT,42,temperature,bengkong,0.761485786091012
+C,FL-publicFT,42,temperature,bulang,0.7569331030848193
+C,FL-publicFT,42,temperature,galang,0.7075294108873003
+C,FL-publicFT,42,temperature,nongsa,0.7571134847903265
+C,FL-publicFT,42,temperature,sekupang,0.7919740049261151
+C,FL-publicFT,42,humidity,batam_tengah,4.686279145838297
+C,FL-publicFT,42,humidity,belakang_padang,5.503457960819675
+C,FL-publicFT,42,humidity,bengkong,4.712517633739163
+C,FL-publicFT,42,humidity,bulang,5.663634984489429
+C,FL-publicFT,42,humidity,galang,5.313275679603115
+C,FL-publicFT,42,humidity,nongsa,4.9064746201516725
+C,FL-publicFT,42,humidity,sekupang,5.327594620330631
+C,FL-publicFT,42,precipitation,batam_tengah,4.473201356361804
+C,FL-publicFT,42,precipitation,belakang_padang,3.4788284482800145
+C,FL-publicFT,42,precipitation,bengkong,4.453462441438393
+C,FL-publicFT,42,precipitation,bulang,3.4520579756179264
+C,FL-publicFT,42,precipitation,galang,3.9203421098203535
+C,FL-publicFT,42,precipitation,nongsa,3.736918322957251
+C,FL-publicFT,42,precipitation,sekupang,3.8007678351907677
+C,FL-publicFT,43,temperature,batam_tengah,0.7453904598393244
+C,FL-publicFT,43,temperature,belakang_padang,0.7846459439248564
+C,FL-publicFT,43,temperature,bengkong,0.7686720685310833
+C,FL-publicFT,43,temperature,bulang,0.7855729898582364
+C,FL-publicFT,43,temperature,galang,0.7325426563979344
+C,FL-publicFT,43,temperature,nongsa,0.7693413070588905
+C,FL-publicFT,43,temperature,sekupang,0.7972515385823176
+C,FL-publicFT,43,humidity,batam_tengah,4.7140663110234
+C,FL-publicFT,43,humidity,belakang_padang,5.493768829786567
+C,FL-publicFT,43,humidity,bengkong,4.703144161250899
+C,FL-publicFT,43,humidity,bulang,5.728206052826074
+C,FL-publicFT,43,humidity,galang,5.400463918621621
+C,FL-publicFT,43,humidity,nongsa,4.892984511700463
+C,FL-publicFT,43,humidity,sekupang,5.335455162248361
+C,FL-publicFT,43,precipitation,batam_tengah,4.476594955398795
+C,FL-publicFT,43,precipitation,belakang_padang,3.5223153681098647
+C,FL-publicFT,43,precipitation,bengkong,4.4569413254185495
+C,FL-publicFT,43,precipitation,bulang,3.5336152755846197
+C,FL-publicFT,43,precipitation,galang,3.9870110524887066
+C,FL-publicFT,43,precipitation,nongsa,3.7543650518837715
+C,FL-publicFT,43,precipitation,sekupang,3.853735620174866
+C,FL-publicFT,44,temperature,batam_tengah,0.7448590729184301
+C,FL-publicFT,44,temperature,belakang_padang,0.7804300737865728
+C,FL-publicFT,44,temperature,bengkong,0.7615663539668084
+C,FL-publicFT,44,temperature,bulang,0.7848317302950822
+C,FL-publicFT,44,temperature,galang,0.731412587540873
+C,FL-publicFT,44,temperature,nongsa,0.7745106035276427
+C,FL-publicFT,44,temperature,sekupang,0.7954937336341528
+C,FL-publicFT,44,humidity,batam_tengah,4.861898251814661
+C,FL-publicFT,44,humidity,belakang_padang,5.584803116391725
+C,FL-publicFT,44,humidity,bengkong,4.823039181925129
+C,FL-publicFT,44,humidity,bulang,5.899668240942631
+C,FL-publicFT,44,humidity,galang,5.540877087604815
+C,FL-publicFT,44,humidity,nongsa,5.0671133793503795
+C,FL-publicFT,44,humidity,sekupang,5.467097903395031
+C,FL-publicFT,44,precipitation,batam_tengah,4.507831994678333
+C,FL-publicFT,44,precipitation,belakang_padang,3.4629008889855064
+C,FL-publicFT,44,precipitation,bengkong,4.422150658749028
+C,FL-publicFT,44,precipitation,bulang,3.546500243724674
+C,FL-publicFT,44,precipitation,galang,3.9867202130010164
+C,FL-publicFT,44,precipitation,nongsa,3.7229375468807193
+C,FL-publicFT,44,precipitation,sekupang,3.8148504946048987
+C,FL-publicFT,45,temperature,batam_tengah,0.7498749773281663
+C,FL-publicFT,45,temperature,belakang_padang,0.791075952937094
+C,FL-publicFT,45,temperature,bengkong,0.7629437178708194
+C,FL-publicFT,45,temperature,bulang,0.7840633984234576
+C,FL-publicFT,45,temperature,galang,0.7425607382262563
+C,FL-publicFT,45,temperature,nongsa,0.7726881497680599
+C,FL-publicFT,45,temperature,sekupang,0.796346178662018
+C,FL-publicFT,45,humidity,batam_tengah,4.838525166927397
+C,FL-publicFT,45,humidity,belakang_padang,5.636129339472249
+C,FL-publicFT,45,humidity,bengkong,4.856272424460095
+C,FL-publicFT,45,humidity,bulang,5.8148217484426725
+C,FL-publicFT,45,humidity,galang,5.513655999817907
+C,FL-publicFT,45,humidity,nongsa,5.042092324834
+C,FL-publicFT,45,humidity,sekupang,5.468465842812886
+C,FL-publicFT,45,precipitation,batam_tengah,4.489686685263983
+C,FL-publicFT,45,precipitation,belakang_padang,3.460938744701409
+C,FL-publicFT,45,precipitation,bengkong,4.431970959841216
+C,FL-publicFT,45,precipitation,bulang,3.4619616857660587
+C,FL-publicFT,45,precipitation,galang,3.9490750684353553
+C,FL-publicFT,45,precipitation,nongsa,3.7080531215216466
+C,FL-publicFT,45,precipitation,sekupang,3.789706587571194
+C,FL-publicFT,46,temperature,batam_tengah,0.7848298800954722
+C,FL-publicFT,46,temperature,belakang_padang,0.8193260527601084
+C,FL-publicFT,46,temperature,bengkong,0.7941437420709813
+C,FL-publicFT,46,temperature,bulang,0.8453177599552292
+C,FL-publicFT,46,temperature,galang,0.790526873291081
+C,FL-publicFT,46,temperature,nongsa,0.8102166352902204
+C,FL-publicFT,46,temperature,sekupang,0.8532958921102868
+C,FL-publicFT,46,humidity,batam_tengah,4.926041482156965
+C,FL-publicFT,46,humidity,belakang_padang,5.639119360011934
+C,FL-publicFT,46,humidity,bengkong,4.899238019017627
+C,FL-publicFT,46,humidity,bulang,5.921824447607343
+C,FL-publicFT,46,humidity,galang,5.578432425003501
+C,FL-publicFT,46,humidity,nongsa,5.103409380884717
+C,FL-publicFT,46,humidity,sekupang,5.566309851844914
+C,FL-publicFT,46,precipitation,batam_tengah,4.583517179483076
+C,FL-publicFT,46,precipitation,belakang_padang,3.5065974143755794
+C,FL-publicFT,46,precipitation,bengkong,4.445082441657989
+C,FL-publicFT,46,precipitation,bulang,3.6796404101141893
+C,FL-publicFT,46,precipitation,galang,4.100926421502971
+C,FL-publicFT,46,precipitation,nongsa,3.7831196665141977
+C,FL-publicFT,46,precipitation,sekupang,3.8781878973475474
+C,FL-clientFT,42,temperature,batam_tengah,0.7576150001211559
+C,FL-clientFT,42,temperature,belakang_padang,0.7913569822357325
+C,FL-clientFT,42,temperature,bengkong,0.7767320513533934
+C,FL-clientFT,42,temperature,bulang,0.8135099732473995
+C,FL-clientFT,42,temperature,galang,0.744293776216706
+C,FL-clientFT,42,temperature,nongsa,0.7764966749392326
+C,FL-clientFT,42,temperature,sekupang,0.8030650953738813
+C,FL-clientFT,42,humidity,batam_tengah,4.66964343679723
+C,FL-clientFT,42,humidity,belakang_padang,5.499885852991291
+C,FL-clientFT,42,humidity,bengkong,4.660351977238622
+C,FL-clientFT,42,humidity,bulang,5.910274152515916
+C,FL-clientFT,42,humidity,galang,5.371396105068772
+C,FL-clientFT,42,humidity,nongsa,4.903334277271905
+C,FL-clientFT,42,humidity,sekupang,5.269115654142736
+C,FL-clientFT,42,precipitation,batam_tengah,4.445457616712302
+C,FL-clientFT,42,precipitation,belakang_padang,3.5490985588196002
+C,FL-clientFT,42,precipitation,bengkong,4.437384722591913
+C,FL-clientFT,42,precipitation,bulang,3.549236602240096
+C,FL-clientFT,42,precipitation,galang,3.9524519420271256
+C,FL-clientFT,42,precipitation,nongsa,3.73937376742458
+C,FL-clientFT,42,precipitation,sekupang,3.800437699220058
+C,FL-clientFT,43,temperature,batam_tengah,0.7315451334733386
+C,FL-clientFT,43,temperature,belakang_padang,0.7620410337494044
+C,FL-clientFT,43,temperature,bengkong,0.7540132135806586
+C,FL-clientFT,43,temperature,bulang,0.7771954207320848
+C,FL-clientFT,43,temperature,galang,0.7130428659144157
+C,FL-clientFT,43,temperature,nongsa,0.7528962369523883
+C,FL-clientFT,43,temperature,sekupang,0.7796446880342617
+C,FL-clientFT,43,humidity,batam_tengah,4.644385838393798
+C,FL-clientFT,43,humidity,belakang_padang,5.487278100958223
+C,FL-clientFT,43,humidity,bengkong,4.6617165816027955
+C,FL-clientFT,43,humidity,bulang,5.920030564277041
+C,FL-clientFT,43,humidity,galang,5.360217299035298
+C,FL-clientFT,43,humidity,nongsa,4.903447758902708
+C,FL-clientFT,43,humidity,sekupang,5.27023486060341
+C,FL-clientFT,43,precipitation,batam_tengah,4.441487138047456
+C,FL-clientFT,43,precipitation,belakang_padang,3.5096434203019875
+C,FL-clientFT,43,precipitation,bengkong,4.434413402575009
+C,FL-clientFT,43,precipitation,bulang,3.577157269631113
+C,FL-clientFT,43,precipitation,galang,3.9803690155973053
+C,FL-clientFT,43,precipitation,nongsa,3.743465701289527
+C,FL-clientFT,43,precipitation,sekupang,3.8081358744896883
+C,FL-clientFT,44,temperature,batam_tengah,0.7647287961695525
+C,FL-clientFT,44,temperature,belakang_padang,0.8100599836958736
+C,FL-clientFT,44,temperature,bengkong,0.7770274270977675
+C,FL-clientFT,44,temperature,bulang,0.8222850485240922
+C,FL-clientFT,44,temperature,galang,0.7637812367985758
+C,FL-clientFT,44,temperature,nongsa,0.794164807608958
+C,FL-clientFT,44,temperature,sekupang,0.8121515869009999
+C,FL-clientFT,44,humidity,batam_tengah,4.734127226329985
+C,FL-clientFT,44,humidity,belakang_padang,5.479641407680359
+C,FL-clientFT,44,humidity,bengkong,4.689476698971866
+C,FL-clientFT,44,humidity,bulang,5.864263433514591
+C,FL-clientFT,44,humidity,galang,5.398034378957978
+C,FL-clientFT,44,humidity,nongsa,4.938110253592747
+C,FL-clientFT,44,humidity,sekupang,5.350606931601698
+C,FL-clientFT,44,precipitation,batam_tengah,4.522946071088984
+C,FL-clientFT,44,precipitation,belakang_padang,3.605215151600416
+C,FL-clientFT,44,precipitation,bengkong,4.433111799403491
+C,FL-clientFT,44,precipitation,bulang,3.646443900244122
+C,FL-clientFT,44,precipitation,galang,4.044494165905884
+C,FL-clientFT,44,precipitation,nongsa,3.7732273936441088
+C,FL-clientFT,44,precipitation,sekupang,3.849059489822247
+C,FL-clientFT,45,temperature,batam_tengah,0.771526454029522
+C,FL-clientFT,45,temperature,belakang_padang,0.8147493396103861
+C,FL-clientFT,45,temperature,bengkong,0.7830113828851936
+C,FL-clientFT,45,temperature,bulang,0.8166453390596001
+C,FL-clientFT,45,temperature,galang,0.7692412472842785
+C,FL-clientFT,45,temperature,nongsa,0.7972868781092334
+C,FL-clientFT,45,temperature,sekupang,0.817458797228279
+C,FL-clientFT,45,humidity,batam_tengah,4.652416676235046
+C,FL-clientFT,45,humidity,belakang_padang,5.436353619179029
+C,FL-clientFT,45,humidity,bengkong,4.608435523133664
+C,FL-clientFT,45,humidity,bulang,5.830182266847663
+C,FL-clientFT,45,humidity,galang,5.388832920945985
+C,FL-clientFT,45,humidity,nongsa,4.861170132444657
+C,FL-clientFT,45,humidity,sekupang,5.26738934544971
+C,FL-clientFT,45,precipitation,batam_tengah,4.500340988270544
+C,FL-clientFT,45,precipitation,belakang_padang,3.666845053023773
+C,FL-clientFT,45,precipitation,bengkong,4.406626032911532
+C,FL-clientFT,45,precipitation,bulang,3.633897478844215
+C,FL-clientFT,45,precipitation,galang,4.079068118755179
+C,FL-clientFT,45,precipitation,nongsa,3.7684870498138294
+C,FL-clientFT,45,precipitation,sekupang,3.860285330288722
+C,FL-clientFT,46,temperature,batam_tengah,0.7992390387194752
+C,FL-clientFT,46,temperature,belakang_padang,0.8435179861935146
+C,FL-clientFT,46,temperature,bengkong,0.8009339950504374
+C,FL-clientFT,46,temperature,bulang,0.8657407275873943
+C,FL-clientFT,46,temperature,galang,0.8027399715221522
+C,FL-clientFT,46,temperature,nongsa,0.8366953980929077
+C,FL-clientFT,46,temperature,sekupang,0.8521530524876871
+C,FL-clientFT,46,humidity,batam_tengah,4.966013378226993
+C,FL-clientFT,46,humidity,belakang_padang,5.770946737404747
+C,FL-clientFT,46,humidity,bengkong,4.9226141695417525
+C,FL-clientFT,46,humidity,bulang,6.207596225238471
+C,FL-clientFT,46,humidity,galang,5.75465604109583
+C,FL-clientFT,46,humidity,nongsa,5.258648230979761
+C,FL-clientFT,46,humidity,sekupang,5.617454487987863
+C,FL-clientFT,46,precipitation,batam_tengah,4.621197703542111
+C,FL-clientFT,46,precipitation,belakang_padang,3.7605896267288506
+C,FL-clientFT,46,precipitation,bengkong,4.5351566640832575
+C,FL-clientFT,46,precipitation,bulang,3.9126942551282715
+C,FL-clientFT,46,precipitation,galang,4.283944008785209
+C,FL-clientFT,46,precipitation,nongsa,3.9276555784847917
+C,FL-clientFT,46,precipitation,sekupang,4.0324151676493
+C,CL-publicFT,42,temperature,batam_tengah,0.7199024580072246
+C,CL-publicFT,42,temperature,belakang_padang,0.7546877771727601
+C,CL-publicFT,42,temperature,bengkong,0.7454178730008946
+C,CL-publicFT,42,temperature,bulang,0.7411745060185432
+C,CL-publicFT,42,temperature,galang,0.6907924705166559
+C,CL-publicFT,42,temperature,nongsa,0.7398009047653663
+C,CL-publicFT,42,temperature,sekupang,0.7701640335744304
+C,CL-publicFT,42,humidity,batam_tengah,4.670117618566914
+C,CL-publicFT,42,humidity,belakang_padang,5.4887844063241955
+C,CL-publicFT,42,humidity,bengkong,4.6922374090579435
+C,CL-publicFT,42,humidity,bulang,5.6542997773539385
+C,CL-publicFT,42,humidity,galang,5.302736562991155
+C,CL-publicFT,42,humidity,nongsa,4.865299965749775
+C,CL-publicFT,42,humidity,sekupang,5.276461467059173
+C,CL-publicFT,42,precipitation,batam_tengah,4.399418369332481
+C,CL-publicFT,42,precipitation,belakang_padang,3.382618587265023
+C,CL-publicFT,42,precipitation,bengkong,4.385107056743531
+C,CL-publicFT,42,precipitation,bulang,3.3430274421854445
+C,CL-publicFT,42,precipitation,galang,3.809650231915172
+C,CL-publicFT,42,precipitation,nongsa,3.672250020842443
+C,CL-publicFT,42,precipitation,sekupang,3.7155952974090054
+C,CL-publicFT,43,temperature,batam_tengah,0.7355082467509311
+C,CL-publicFT,43,temperature,belakang_padang,0.7694423761260644
+C,CL-publicFT,43,temperature,bengkong,0.7607562175850743
+C,CL-publicFT,43,temperature,bulang,0.7635185104949772
+C,CL-publicFT,43,temperature,galang,0.7274686610271358
+C,CL-publicFT,43,temperature,nongsa,0.7615090957486482
+C,CL-publicFT,43,temperature,sekupang,0.7820347499694335
+C,CL-publicFT,43,humidity,batam_tengah,4.79138496688753
+C,CL-publicFT,43,humidity,belakang_padang,5.620660372632528
+C,CL-publicFT,43,humidity,bengkong,4.831110260842508
+C,CL-publicFT,43,humidity,bulang,5.724862765602532
+C,CL-publicFT,43,humidity,galang,5.425136874358625
+C,CL-publicFT,43,humidity,nongsa,5.002508874753378
+C,CL-publicFT,43,humidity,sekupang,5.445371788028984
+C,CL-publicFT,43,precipitation,batam_tengah,4.440686155240155
+C,CL-publicFT,43,precipitation,belakang_padang,3.4199476356076453
+C,CL-publicFT,43,precipitation,bengkong,4.411553398017866
+C,CL-publicFT,43,precipitation,bulang,3.404626272483233
+C,CL-publicFT,43,precipitation,galang,3.889888921217398
+C,CL-publicFT,43,precipitation,nongsa,3.6784594173838645
+C,CL-publicFT,43,precipitation,sekupang,3.762744090560208
+C,CL-publicFT,44,temperature,batam_tengah,0.755462560760841
+C,CL-publicFT,44,temperature,belakang_padang,0.8154100129284152
+C,CL-publicFT,44,temperature,bengkong,0.7747009475324292
+C,CL-publicFT,44,temperature,bulang,0.8160806322174318
+C,CL-publicFT,44,temperature,galang,0.7505612727982147
+C,CL-publicFT,44,temperature,nongsa,0.7940852041229199
+C,CL-publicFT,44,temperature,sekupang,0.8150883761875893
+C,CL-publicFT,44,humidity,batam_tengah,4.771697765368711
+C,CL-publicFT,44,humidity,belakang_padang,5.5517422230630205
+C,CL-publicFT,44,humidity,bengkong,4.761395845775492
+C,CL-publicFT,44,humidity,bulang,5.812949517884313
+C,CL-publicFT,44,humidity,galang,5.402133943691427
+C,CL-publicFT,44,humidity,nongsa,4.983465824361916
+C,CL-publicFT,44,humidity,sekupang,5.369049998896207
+C,CL-publicFT,44,precipitation,batam_tengah,4.467087212853321
+C,CL-publicFT,44,precipitation,belakang_padang,3.4310806094882578
+C,CL-publicFT,44,precipitation,bengkong,4.396102065404846
+C,CL-publicFT,44,precipitation,bulang,3.4848182519599837
+C,CL-publicFT,44,precipitation,galang,3.8859813055312875
+C,CL-publicFT,44,precipitation,nongsa,3.7272540880357194
+C,CL-publicFT,44,precipitation,sekupang,3.7611048606594597
+C,CL-publicFT,45,temperature,batam_tengah,0.7598899700477073
+C,CL-publicFT,45,temperature,belakang_padang,0.7977535009001461
+C,CL-publicFT,45,temperature,bengkong,0.7771869677793157
+C,CL-publicFT,45,temperature,bulang,0.7773004636973733
+C,CL-publicFT,45,temperature,galang,0.7426380935105619
+C,CL-publicFT,45,temperature,nongsa,0.7850823124313558
+C,CL-publicFT,45,temperature,sekupang,0.8062548231734127
+C,CL-publicFT,45,humidity,batam_tengah,4.853345467866966
+C,CL-publicFT,45,humidity,belakang_padang,5.702831127479026
+C,CL-publicFT,45,humidity,bengkong,4.873196254381208
+C,CL-publicFT,45,humidity,bulang,5.858589735689362
+C,CL-publicFT,45,humidity,galang,5.542755669868841
+C,CL-publicFT,45,humidity,nongsa,5.073193418973267
+C,CL-publicFT,45,humidity,sekupang,5.526169586589848
+C,CL-publicFT,45,precipitation,batam_tengah,4.507260585414049
+C,CL-publicFT,45,precipitation,belakang_padang,3.510542693359049
+C,CL-publicFT,45,precipitation,bengkong,4.426860226633415
+C,CL-publicFT,45,precipitation,bulang,3.5133256255591725
+C,CL-publicFT,45,precipitation,galang,4.015680058453673
+C,CL-publicFT,45,precipitation,nongsa,3.718180035001266
+C,CL-publicFT,45,precipitation,sekupang,3.7988595633726185
+C,CL-publicFT,46,temperature,batam_tengah,0.7271895707131963
+C,CL-publicFT,46,temperature,belakang_padang,0.7642339519666056
+C,CL-publicFT,46,temperature,bengkong,0.7455780566089482
+C,CL-publicFT,46,temperature,bulang,0.7656867719704356
+C,CL-publicFT,46,temperature,galang,0.7179210023997364
+C,CL-publicFT,46,temperature,nongsa,0.7480761822434655
+C,CL-publicFT,46,temperature,sekupang,0.7740277932760484
+C,CL-publicFT,46,humidity,batam_tengah,4.726254793333458
+C,CL-publicFT,46,humidity,belakang_padang,5.533770504579498
+C,CL-publicFT,46,humidity,bengkong,4.738251969290009
+C,CL-publicFT,46,humidity,bulang,5.735927996117524
+C,CL-publicFT,46,humidity,galang,5.3864179257086215
+C,CL-publicFT,46,humidity,nongsa,4.94402124640647
+C,CL-publicFT,46,humidity,sekupang,5.352080388525835
+C,CL-publicFT,46,precipitation,batam_tengah,4.41269548497237
+C,CL-publicFT,46,precipitation,belakang_padang,3.3740298396376063
+C,CL-publicFT,46,precipitation,bengkong,4.36174419206463
+C,CL-publicFT,46,precipitation,bulang,3.3840969279249
+C,CL-publicFT,46,precipitation,galang,3.837225701651945
+C,CL-publicFT,46,precipitation,nongsa,3.63196230124445
+C,CL-publicFT,46,precipitation,sekupang,3.71044820928403
+C,CL-clientFT,42,temperature,batam_tengah,0.7450819081836617
+C,CL-clientFT,42,temperature,belakang_padang,0.7960129202592175
+C,CL-clientFT,42,temperature,bengkong,0.7650815352454677
+C,CL-clientFT,42,temperature,bulang,0.7918542562926626
+C,CL-clientFT,42,temperature,galang,0.7448903120029667
+C,CL-clientFT,42,temperature,nongsa,0.7785201034423436
+C,CL-clientFT,42,temperature,sekupang,0.790765597005143
+C,CL-clientFT,42,humidity,batam_tengah,4.7344464158680175
+C,CL-clientFT,42,humidity,belakang_padang,5.5535300322686245
+C,CL-clientFT,42,humidity,bengkong,4.729154208179716
+C,CL-clientFT,42,humidity,bulang,5.833705108136401
+C,CL-clientFT,42,humidity,galang,5.428994625248713
+C,CL-clientFT,42,humidity,nongsa,4.951251128448274
+C,CL-clientFT,42,humidity,sekupang,5.322685021267274
+C,CL-clientFT,42,precipitation,batam_tengah,4.417406777257808
+C,CL-clientFT,42,precipitation,belakang_padang,3.532933056669448
+C,CL-clientFT,42,precipitation,bengkong,4.398600562997093
+C,CL-clientFT,42,precipitation,bulang,3.4574854084932873
+C,CL-clientFT,42,precipitation,galang,3.928515807475841
+C,CL-clientFT,42,precipitation,nongsa,3.675548368957793
+C,CL-clientFT,42,precipitation,sekupang,3.762553575528669
+C,CL-clientFT,43,temperature,batam_tengah,0.7320451292524751
+C,CL-clientFT,43,temperature,belakang_padang,0.7584403269172288
+C,CL-clientFT,43,temperature,bengkong,0.7558345212982325
+C,CL-clientFT,43,temperature,bulang,0.7580142717682914
+C,CL-clientFT,43,temperature,galang,0.7216859238871028
+C,CL-clientFT,43,temperature,nongsa,0.7533168272260296
+C,CL-clientFT,43,temperature,sekupang,0.777262359586484
+C,CL-clientFT,43,humidity,batam_tengah,4.700983597544695
+C,CL-clientFT,43,humidity,belakang_padang,5.537240666715521
+C,CL-clientFT,43,humidity,bengkong,4.712351881162951
+C,CL-clientFT,43,humidity,bulang,5.790867049787184
+C,CL-clientFT,43,humidity,galang,5.418254450210727
+C,CL-clientFT,43,humidity,nongsa,4.945594105891457
+C,CL-clientFT,43,humidity,sekupang,5.30241405064566
+C,CL-clientFT,43,precipitation,batam_tengah,4.413040497273988
+C,CL-clientFT,43,precipitation,belakang_padang,3.4575243063536143
+C,CL-clientFT,43,precipitation,bengkong,4.405160718132558
+C,CL-clientFT,43,precipitation,bulang,3.4128534297228112
+C,CL-clientFT,43,precipitation,galang,3.9020985051822126
+C,CL-clientFT,43,precipitation,nongsa,3.687242406209629
+C,CL-clientFT,43,precipitation,sekupang,3.7693078581935393
+C,CL-clientFT,44,temperature,batam_tengah,0.7559207846864524
+C,CL-clientFT,44,temperature,belakang_padang,0.8134961554301238
+C,CL-clientFT,44,temperature,bengkong,0.7704854856014507
+C,CL-clientFT,44,temperature,bulang,0.8218796435621986
+C,CL-clientFT,44,temperature,galang,0.7586225496376817
+C,CL-clientFT,44,temperature,nongsa,0.7920382026684609
+C,CL-clientFT,44,temperature,sekupang,0.8105068410890762
+C,CL-clientFT,44,humidity,batam_tengah,4.682641018642468
+C,CL-clientFT,44,humidity,belakang_padang,5.5334019260396285
+C,CL-clientFT,44,humidity,bengkong,4.675485140502995
+C,CL-clientFT,44,humidity,bulang,5.815698949202552
+C,CL-clientFT,44,humidity,galang,5.363755370538588
+C,CL-clientFT,44,humidity,nongsa,4.89777453051588
+C,CL-clientFT,44,humidity,sekupang,5.317901692969586
+C,CL-clientFT,44,precipitation,batam_tengah,4.510519425743975
+C,CL-clientFT,44,precipitation,belakang_padang,3.5723367143290816
+C,CL-clientFT,44,precipitation,bengkong,4.43186288362657
+C,CL-clientFT,44,precipitation,bulang,3.54948369273293
+C,CL-clientFT,44,precipitation,galang,3.9584851356964696
+C,CL-clientFT,44,precipitation,nongsa,3.763277307678953
+C,CL-clientFT,44,precipitation,sekupang,3.8514545336046786
+C,CL-clientFT,45,temperature,batam_tengah,0.752596519923325
+C,CL-clientFT,45,temperature,belakang_padang,0.7944304107535389
+C,CL-clientFT,45,temperature,bengkong,0.7689004390873713
+C,CL-clientFT,45,temperature,bulang,0.8062178436736489
+C,CL-clientFT,45,temperature,galang,0.7547568703412116
+C,CL-clientFT,45,temperature,nongsa,0.7782207415536357
+C,CL-clientFT,45,temperature,sekupang,0.7966175610015199
+C,CL-clientFT,45,humidity,batam_tengah,4.7075946209837625
+C,CL-clientFT,45,humidity,belakang_padang,5.537640750695194
+C,CL-clientFT,45,humidity,bengkong,4.70666787610327
+C,CL-clientFT,45,humidity,bulang,5.929831184889302
+C,CL-clientFT,45,humidity,galang,5.47168426350389
+C,CL-clientFT,45,humidity,nongsa,4.951018736029513
+C,CL-clientFT,45,humidity,sekupang,5.328868876171979
+C,CL-clientFT,45,precipitation,batam_tengah,4.524170844272026
+C,CL-clientFT,45,precipitation,belakang_padang,3.741389877898863
+C,CL-clientFT,45,precipitation,bengkong,4.437656981452957
+C,CL-clientFT,45,precipitation,bulang,3.706229381283188
+C,CL-clientFT,45,precipitation,galang,4.164256130149334
+C,CL-clientFT,45,precipitation,nongsa,3.7981181924175043
+C,CL-clientFT,45,precipitation,sekupang,3.893350499724484
+C,CL-clientFT,46,temperature,batam_tengah,0.7209500577629665
+C,CL-clientFT,46,temperature,belakang_padang,0.7577789004567219
+C,CL-clientFT,46,temperature,bengkong,0.7429504619045267
+C,CL-clientFT,46,temperature,bulang,0.758345766715534
+C,CL-clientFT,46,temperature,galang,0.714955514098566
+C,CL-clientFT,46,temperature,nongsa,0.7446110553445505
+C,CL-clientFT,46,temperature,sekupang,0.7674437849964286
+C,CL-clientFT,46,humidity,batam_tengah,4.64072663545481
+C,CL-clientFT,46,humidity,belakang_padang,5.50090316274448
+C,CL-clientFT,46,humidity,bengkong,4.653527881832542
+C,CL-clientFT,46,humidity,bulang,5.798411602512154
+C,CL-clientFT,46,humidity,galang,5.375819545560115
+C,CL-clientFT,46,humidity,nongsa,4.898326341068763
+C,CL-clientFT,46,humidity,sekupang,5.243303620413448
+C,CL-clientFT,46,precipitation,batam_tengah,4.3602653015076065
+C,CL-clientFT,46,precipitation,belakang_padang,3.4762702798296448
+C,CL-clientFT,46,precipitation,bengkong,4.343930669252473
+C,CL-clientFT,46,precipitation,bulang,3.4537175637458084
+C,CL-clientFT,46,precipitation,galang,3.8984062300009357
+C,CL-clientFT,46,precipitation,nongsa,3.6519824215926033
+C,CL-clientFT,46,precipitation,sekupang,3.718453868988397
+B,Persistence,det,temperature,Hang Nadim,0.9780870416783176
+B,Persistence,det,humidity,Hang Nadim,4.921974715290058
+B,Persistence,det,precipitation,Hang Nadim,11.334187123921147
+B,WindowMean,det,temperature,Hang Nadim,0.8613574618384952
+B,WindowMean,det,humidity,Hang Nadim,4.290724235916845
+B,WindowMean,det,precipitation,Hang Nadim,9.933764037881163
+B,Ridge,det,temperature,Hang Nadim,0.8576335505931998
+B,Ridge,det,humidity,Hang Nadim,3.9137564434805645
+B,Ridge,det,precipitation,Hang Nadim,8.279245019218443
+B,CL,42,temperature,Hang Nadim,0.8324745561972866
+B,CL,42,humidity,Hang Nadim,4.1768473143726
+B,CL,42,precipitation,Hang Nadim,8.337891260978681
+B,CL,43,temperature,Hang Nadim,0.8360185861046893
+B,CL,43,humidity,Hang Nadim,4.21701904278002
+B,CL,43,precipitation,Hang Nadim,8.610520135710034
+B,CL,44,temperature,Hang Nadim,0.869594759558727
+B,CL,44,humidity,Hang Nadim,4.354513848941121
+B,CL,44,precipitation,Hang Nadim,8.333977635275415
+B,CL,45,temperature,Hang Nadim,0.8596341151400857
+B,CL,45,humidity,Hang Nadim,4.329666840713114
+B,CL,45,precipitation,Hang Nadim,8.210338569367877
+B,CL,46,temperature,Hang Nadim,0.9071119450412075
+B,CL,46,humidity,Hang Nadim,4.206303304162278
+B,CL,46,precipitation,Hang Nadim,8.650620004717807
+B,FL,42,temperature,Hang Nadim,0.9767980675824129
+B,FL,42,humidity,Hang Nadim,4.595190140616646
+B,FL,42,precipitation,Hang Nadim,8.571662912469924
+B,FL,43,temperature,Hang Nadim,1.0480211730151785
+B,FL,43,humidity,Hang Nadim,4.462674439948653
+B,FL,43,precipitation,Hang Nadim,8.47549360286133
+B,FL,44,temperature,Hang Nadim,0.8637537884481222
+B,FL,44,humidity,Hang Nadim,4.262042378818982
+B,FL,44,precipitation,Hang Nadim,8.397495521741241
+B,FL,45,temperature,Hang Nadim,0.8613287084890479
+B,FL,45,humidity,Hang Nadim,4.192551807284822
+B,FL,45,precipitation,Hang Nadim,8.36488431450967
+B,FL,46,temperature,Hang Nadim,0.8533821915921612
+B,FL,46,humidity,Hang Nadim,4.245346910755454
+B,FL,46,precipitation,Hang Nadim,8.304122001580351
+B,FL-publicFT,42,temperature,Hang Nadim,0.8456973880130073
+B,FL-publicFT,42,humidity,Hang Nadim,4.141233362037849
+B,FL-publicFT,42,precipitation,Hang Nadim,8.30101144840474
+B,FL-publicFT,43,temperature,Hang Nadim,0.8950717535197821
+B,FL-publicFT,43,humidity,Hang Nadim,4.199056002165308
+B,FL-publicFT,43,precipitation,Hang Nadim,8.269677748247606
+B,FL-publicFT,44,temperature,Hang Nadim,0.8502035335618623
+B,FL-publicFT,44,humidity,Hang Nadim,4.211183744960165
+B,FL-publicFT,44,precipitation,Hang Nadim,8.383027413481745
+B,FL-publicFT,45,temperature,Hang Nadim,0.8584793867757212
+B,FL-publicFT,45,humidity,Hang Nadim,4.204400897099784
+B,FL-publicFT,45,precipitation,Hang Nadim,8.343276789428637
+B,FL-publicFT,46,temperature,Hang Nadim,0.8306879803608973
+B,FL-publicFT,46,humidity,Hang Nadim,4.0484459868560645
+B,FL-publicFT,46,precipitation,Hang Nadim,8.137002136821039
+B,FL-clientFT,42,temperature,Hang Nadim,0.8666247491909287
+B,FL-clientFT,42,humidity,Hang Nadim,4.0901121282253134
+B,FL-clientFT,42,precipitation,Hang Nadim,8.381266712928182
+B,FL-clientFT,43,temperature,Hang Nadim,0.8603587181045699
+B,FL-clientFT,43,humidity,Hang Nadim,4.099697516446653
+B,FL-clientFT,43,precipitation,Hang Nadim,8.469130824739239
+B,FL-clientFT,44,temperature,Hang Nadim,0.8609826762856614
+B,FL-clientFT,44,humidity,Hang Nadim,4.152380078877402
+B,FL-clientFT,44,precipitation,Hang Nadim,8.45101355540885
+B,FL-clientFT,45,temperature,Hang Nadim,0.8574048897281821
+B,FL-clientFT,45,humidity,Hang Nadim,4.05096819926183
+B,FL-clientFT,45,precipitation,Hang Nadim,8.407653678745794
+B,FL-clientFT,46,temperature,Hang Nadim,0.8411101768051711
+B,FL-clientFT,46,humidity,Hang Nadim,4.043640857036766
+B,FL-clientFT,46,precipitation,Hang Nadim,8.348620382044716
+B,CL-publicFT,42,temperature,Hang Nadim,0.8786269852216159
+B,CL-publicFT,42,humidity,Hang Nadim,4.268165196764963
+B,CL-publicFT,42,precipitation,Hang Nadim,8.527650655311701
+B,CL-publicFT,43,temperature,Hang Nadim,0.88530327555716
+B,CL-publicFT,43,humidity,Hang Nadim,4.232544670348756
+B,CL-publicFT,43,precipitation,Hang Nadim,8.393634225512116
+B,CL-publicFT,44,temperature,Hang Nadim,0.8428689881566381
+B,CL-publicFT,44,humidity,Hang Nadim,4.210986494207058
+B,CL-publicFT,44,precipitation,Hang Nadim,8.308332629761217
+B,CL-publicFT,45,temperature,Hang Nadim,0.8539801113778993
+B,CL-publicFT,45,humidity,Hang Nadim,4.193226495199021
+B,CL-publicFT,45,precipitation,Hang Nadim,8.293426792467848
+B,CL-publicFT,46,temperature,Hang Nadim,0.8540294629916583
+B,CL-publicFT,46,humidity,Hang Nadim,4.137774684310721
+B,CL-publicFT,46,precipitation,Hang Nadim,8.292787475724808
+B,CL-clientFT,42,temperature,Hang Nadim,0.8534372149239223
+B,CL-clientFT,42,humidity,Hang Nadim,4.141977309001104
+B,CL-clientFT,42,precipitation,Hang Nadim,8.506468401046977
+B,CL-clientFT,43,temperature,Hang Nadim,0.8641050405980041
+B,CL-clientFT,43,humidity,Hang Nadim,4.237166400595661
+B,CL-clientFT,43,precipitation,Hang Nadim,8.733452722863674
+B,CL-clientFT,44,temperature,Hang Nadim,0.8488079913250812
+B,CL-clientFT,44,humidity,Hang Nadim,4.099944319731917
+B,CL-clientFT,44,precipitation,Hang Nadim,8.351897730651878
+B,CL-clientFT,45,temperature,Hang Nadim,0.8506730389678584
+B,CL-clientFT,45,humidity,Hang Nadim,4.0541979086519495
+B,CL-clientFT,45,precipitation,Hang Nadim,8.44365127715186
+B,CL-clientFT,46,temperature,Hang Nadim,0.8740672475405512
+B,CL-clientFT,46,humidity,Hang Nadim,4.174228348158925
+B,CL-clientFT,46,precipitation,Hang Nadim,8.591687299839998
+B_grid_paired,Persistence,det,temperature,nongsa,0.8979901007292713
+B_grid_paired,Persistence,det,humidity,nongsa,4.8220469542224
+B_grid_paired,Persistence,det,precipitation,nongsa,6.998969353568035
+B_grid_paired,WindowMean,det,temperature,nongsa,0.8177985169916541
+B_grid_paired,WindowMean,det,humidity,nongsa,4.596775609324873
+B_grid_paired,WindowMean,det,precipitation,nongsa,6.153900999108176
+B_grid_paired,Ridge,det,temperature,nongsa,0.7256996868025811
+B_grid_paired,Ridge,det,humidity,nongsa,4.044398609571077
+B_grid_paired,Ridge,det,precipitation,nongsa,4.9519263820776835
+B_grid_paired,CL,42,temperature,nongsa,0.7631708981449691
+B_grid_paired,CL,42,humidity,nongsa,4.322346300617785
+B_grid_paired,CL,42,precipitation,nongsa,5.0865964036126945
+B_grid_paired,CL,43,temperature,nongsa,0.7412841488616635
+B_grid_paired,CL,43,humidity,nongsa,4.200262462495652
+B_grid_paired,CL,43,precipitation,nongsa,5.034891010416429
+B_grid_paired,CL,44,temperature,nongsa,0.787785714691483
+B_grid_paired,CL,44,humidity,nongsa,4.561414279438397
+B_grid_paired,CL,44,precipitation,nongsa,5.1779632622100005
+B_grid_paired,CL,45,temperature,nongsa,0.7786188320237764
+B_grid_paired,CL,45,humidity,nongsa,4.543185288919368
+B_grid_paired,CL,45,precipitation,nongsa,5.086164761677928
+B_grid_paired,CL,46,temperature,nongsa,0.7941638810490609
+B_grid_paired,CL,46,humidity,nongsa,4.254421563621306
+B_grid_paired,CL,46,precipitation,nongsa,5.084792637697227
+B_grid_paired,FL,42,temperature,nongsa,0.875605606585526
+B_grid_paired,FL,42,humidity,nongsa,4.853023287636106
+B_grid_paired,FL,42,precipitation,nongsa,5.387420365020519
+B_grid_paired,FL,43,temperature,nongsa,0.8968406363483116
+B_grid_paired,FL,43,humidity,nongsa,4.868098733745096
+B_grid_paired,FL,43,precipitation,nongsa,5.262089839920485
+B_grid_paired,FL,44,temperature,nongsa,0.7808702040691765
+B_grid_paired,FL,44,humidity,nongsa,4.450523552612481
+B_grid_paired,FL,44,precipitation,nongsa,5.185405359337181
+B_grid_paired,FL,45,temperature,nongsa,0.7843490050910945
+B_grid_paired,FL,45,humidity,nongsa,4.44971181711839
+B_grid_paired,FL,45,precipitation,nongsa,5.12594670622349
+B_grid_paired,FL,46,temperature,nongsa,0.7891668423110247
+B_grid_paired,FL,46,humidity,nongsa,4.370805125805649
+B_grid_paired,FL,46,precipitation,nongsa,5.169495635447282
+B_grid_paired,FL-publicFT,42,temperature,nongsa,0.7506051481298456
+B_grid_paired,FL-publicFT,42,humidity,nongsa,4.1426004202580655
+B_grid_paired,FL-publicFT,42,precipitation,nongsa,5.047513220817852
+B_grid_paired,FL-publicFT,43,temperature,nongsa,0.7703781540775712
+B_grid_paired,FL-publicFT,43,humidity,nongsa,4.215868655589899
+B_grid_paired,FL-publicFT,43,precipitation,nongsa,5.025426215231664
+B_grid_paired,FL-publicFT,44,temperature,nongsa,0.7411823705210437
+B_grid_paired,FL-publicFT,44,humidity,nongsa,4.1362788181308865
+B_grid_paired,FL-publicFT,44,precipitation,nongsa,5.029103121665538
+B_grid_paired,FL-publicFT,45,temperature,nongsa,0.7475466318313325
+B_grid_paired,FL-publicFT,45,humidity,nongsa,4.174486311655196
+B_grid_paired,FL-publicFT,45,precipitation,nongsa,5.028587043754967
+B_grid_paired,FL-publicFT,46,temperature,nongsa,0.7442045925425834
+B_grid_paired,FL-publicFT,46,humidity,nongsa,4.052742955906321
+B_grid_paired,FL-publicFT,46,precipitation,nongsa,4.9962838699607675
+B_grid_paired,FL-clientFT,42,temperature,nongsa,0.761090854054209
+B_grid_paired,FL-clientFT,42,humidity,nongsa,4.140421961538817
+B_grid_paired,FL-clientFT,42,precipitation,nongsa,5.044533928681546
+B_grid_paired,FL-clientFT,43,temperature,nongsa,0.7556763524936416
+B_grid_paired,FL-clientFT,43,humidity,nongsa,4.12217823438265
+B_grid_paired,FL-clientFT,43,precipitation,nongsa,4.984541793469239
+B_grid_paired,FL-clientFT,44,temperature,nongsa,0.7511733363176518
+B_grid_paired,FL-clientFT,44,humidity,nongsa,4.134578166168219
+B_grid_paired,FL-clientFT,44,precipitation,nongsa,5.026098180106867
+B_grid_paired,FL-clientFT,45,temperature,nongsa,0.7528384516740971
+B_grid_paired,FL-clientFT,45,humidity,nongsa,4.0898447691399005
+B_grid_paired,FL-clientFT,45,precipitation,nongsa,5.010892475529556
+B_grid_paired,FL-clientFT,46,temperature,nongsa,0.7512820693444429
+B_grid_paired,FL-clientFT,46,humidity,nongsa,4.083490792020673
+B_grid_paired,FL-clientFT,46,precipitation,nongsa,5.004187817210526
+B_grid_paired,CL-publicFT,42,temperature,nongsa,0.7606835444915715
+B_grid_paired,CL-publicFT,42,humidity,nongsa,4.225656871524356
+B_grid_paired,CL-publicFT,42,precipitation,nongsa,5.134279104579763
+B_grid_paired,CL-publicFT,43,temperature,nongsa,0.749277468736185
+B_grid_paired,CL-publicFT,43,humidity,nongsa,4.172400176316236
+B_grid_paired,CL-publicFT,43,precipitation,nongsa,5.031198257176846
+B_grid_paired,CL-publicFT,44,temperature,nongsa,0.7430429385878626
+B_grid_paired,CL-publicFT,44,humidity,nongsa,4.1421742625050735
+B_grid_paired,CL-publicFT,44,precipitation,nongsa,5.035747670266916
+B_grid_paired,CL-publicFT,45,temperature,nongsa,0.7476755581401446
+B_grid_paired,CL-publicFT,45,humidity,nongsa,4.184003982119304
+B_grid_paired,CL-publicFT,45,precipitation,nongsa,5.017492930501411
+B_grid_paired,CL-publicFT,46,temperature,nongsa,0.7356771084972815
+B_grid_paired,CL-publicFT,46,humidity,nongsa,4.119587522564513
+B_grid_paired,CL-publicFT,46,precipitation,nongsa,5.016734806242489
+B_grid_paired,CL-clientFT,42,temperature,nongsa,0.7434819555115488
+B_grid_paired,CL-clientFT,42,humidity,nongsa,4.152368855756525
+B_grid_paired,CL-clientFT,42,precipitation,nongsa,5.080235161652112
+B_grid_paired,CL-clientFT,43,temperature,nongsa,0.7461929085377048
+B_grid_paired,CL-clientFT,43,humidity,nongsa,4.315595576109971
+B_grid_paired,CL-clientFT,43,precipitation,nongsa,5.136229517860244
+B_grid_paired,CL-clientFT,44,temperature,nongsa,0.7449439191690451
+B_grid_paired,CL-clientFT,44,humidity,nongsa,4.110018494054967
+B_grid_paired,CL-clientFT,44,precipitation,nongsa,4.9960996779881786
+B_grid_paired,CL-clientFT,45,temperature,nongsa,0.7541524682234696
+B_grid_paired,CL-clientFT,45,humidity,nongsa,4.095631291364498
+B_grid_paired,CL-clientFT,45,precipitation,nongsa,5.012299862856338
+B_grid_paired,CL-clientFT,46,temperature,nongsa,0.7507965364694055
+B_grid_paired,CL-clientFT,46,humidity,nongsa,4.141537353540789
+B_grid_paired,CL-clientFT,46,precipitation,nongsa,5.015121847365019
+B_8888_zero,Persistence,det,temperature,Hang Nadim,0.9780870416783176
+B_8888_zero,Persistence,det,humidity,Hang Nadim,4.921974715290058
+B_8888_zero,Persistence,det,precipitation,Hang Nadim,10.851532335878652
+B_8888_zero,WindowMean,det,temperature,Hang Nadim,0.8613574618384952
+B_8888_zero,WindowMean,det,humidity,Hang Nadim,4.290724235916845
+B_8888_zero,WindowMean,det,precipitation,Hang Nadim,9.519241006315278
+B_8888_zero,Ridge,det,temperature,Hang Nadim,0.859492340669807
+B_8888_zero,Ridge,det,humidity,Hang Nadim,3.9116447966164154
+B_8888_zero,Ridge,det,precipitation,Hang Nadim,7.918015287842748
+B_8888_zero,CL,42,temperature,Hang Nadim,0.8310329132142988
+B_8888_zero,CL,42,humidity,Hang Nadim,4.182566142431168
+B_8888_zero,CL,42,precipitation,Hang Nadim,7.985014596940876
+B_8888_zero,CL,43,temperature,Hang Nadim,0.8380581563439622
+B_8888_zero,CL,43,humidity,Hang Nadim,4.223414162954481
+B_8888_zero,CL,43,precipitation,Hang Nadim,8.319399073894289
+B_8888_zero,CL,44,temperature,Hang Nadim,0.8658840184947973
+B_8888_zero,CL,44,humidity,Hang Nadim,4.339140953955712
+B_8888_zero,CL,44,precipitation,Hang Nadim,7.9916273210405935
+B_8888_zero,CL,45,temperature,Hang Nadim,0.8576515097884487
+B_8888_zero,CL,45,humidity,Hang Nadim,4.345757200751838
+B_8888_zero,CL,45,precipitation,Hang Nadim,7.856342174424684
+B_8888_zero,CL,46,temperature,Hang Nadim,0.909189849410001
+B_8888_zero,CL,46,humidity,Hang Nadim,4.2112751718747985
+B_8888_zero,CL,46,precipitation,Hang Nadim,8.355001708413194
+B_8888_zero,FL,42,temperature,Hang Nadim,0.9784956141566031
+B_8888_zero,FL,42,humidity,Hang Nadim,4.610372582260443
+B_8888_zero,FL,42,precipitation,Hang Nadim,8.241553159263255
+B_8888_zero,FL,43,temperature,Hang Nadim,1.0595850770533932
+B_8888_zero,FL,43,humidity,Hang Nadim,4.451993270304689
+B_8888_zero,FL,43,precipitation,Hang Nadim,8.14979405210471
+B_8888_zero,FL,44,temperature,Hang Nadim,0.8614407537205149
+B_8888_zero,FL,44,humidity,Hang Nadim,4.2498094790302785
+B_8888_zero,FL,44,precipitation,Hang Nadim,8.055572515921995
+B_8888_zero,FL,45,temperature,Hang Nadim,0.8588916312245038
+B_8888_zero,FL,45,humidity,Hang Nadim,4.20647200798895
+B_8888_zero,FL,45,precipitation,Hang Nadim,8.018726950635513
+B_8888_zero,FL,46,temperature,Hang Nadim,0.8504201176976991
+B_8888_zero,FL,46,humidity,Hang Nadim,4.260168553283352
+B_8888_zero,FL,46,precipitation,Hang Nadim,7.932971142647368
+B_8888_zero,FL-publicFT,42,temperature,Hang Nadim,0.8456265180780823
+B_8888_zero,FL-publicFT,42,humidity,Hang Nadim,4.149885059263111
+B_8888_zero,FL-publicFT,42,precipitation,Hang Nadim,7.952447688250993
+B_8888_zero,FL-publicFT,43,temperature,Hang Nadim,0.9005110309532416
+B_8888_zero,FL-publicFT,43,humidity,Hang Nadim,4.201165063433784
+B_8888_zero,FL-publicFT,43,precipitation,Hang Nadim,7.924925169964199
+B_8888_zero,FL-publicFT,44,temperature,Hang Nadim,0.8524729300715018
+B_8888_zero,FL-publicFT,44,humidity,Hang Nadim,4.233966065396773
+B_8888_zero,FL-publicFT,44,precipitation,Hang Nadim,8.040952031957621
+B_8888_zero,FL-publicFT,45,temperature,Hang Nadim,0.8595629369467958
+B_8888_zero,FL-publicFT,45,humidity,Hang Nadim,4.220187845979123
+B_8888_zero,FL-publicFT,45,precipitation,Hang Nadim,7.996225270790898
+B_8888_zero,FL-publicFT,46,temperature,Hang Nadim,0.8296162006265723
+B_8888_zero,FL-publicFT,46,humidity,Hang Nadim,4.055735765597521
+B_8888_zero,FL-publicFT,46,precipitation,Hang Nadim,7.767148868765829
+B_8888_zero,FL-clientFT,42,temperature,Hang Nadim,0.8666095639277772
+B_8888_zero,FL-clientFT,42,humidity,Hang Nadim,4.0929163608617865
+B_8888_zero,FL-clientFT,42,precipitation,Hang Nadim,8.061675098988827
+B_8888_zero,FL-clientFT,43,temperature,Hang Nadim,0.8629784675461316
+B_8888_zero,FL-clientFT,43,humidity,Hang Nadim,4.098495867148647
+B_8888_zero,FL-clientFT,43,precipitation,Hang Nadim,8.165553724420244
+B_8888_zero,FL-clientFT,44,temperature,Hang Nadim,0.8629021633779651
+B_8888_zero,FL-clientFT,44,humidity,Hang Nadim,4.161681892994236
+B_8888_zero,FL-clientFT,44,precipitation,Hang Nadim,8.136508615587994
+B_8888_zero,FL-clientFT,45,temperature,Hang Nadim,0.8564903221531421
+B_8888_zero,FL-clientFT,45,humidity,Hang Nadim,4.058872365233972
+B_8888_zero,FL-clientFT,45,precipitation,Hang Nadim,8.083053190211764
+B_8888_zero,FL-clientFT,46,temperature,Hang Nadim,0.839959400360227
+B_8888_zero,FL-clientFT,46,humidity,Hang Nadim,4.048967635501318
+B_8888_zero,FL-clientFT,46,precipitation,Hang Nadim,8.020710898628824
+B_8888_zero,CL-publicFT,42,temperature,Hang Nadim,0.8834951019758933
+B_8888_zero,CL-publicFT,42,humidity,Hang Nadim,4.287035364682983
+B_8888_zero,CL-publicFT,42,precipitation,Hang Nadim,8.202234925929742
+B_8888_zero,CL-publicFT,43,temperature,Hang Nadim,0.889900384060355
+B_8888_zero,CL-publicFT,43,humidity,Hang Nadim,4.2586935259980825
+B_8888_zero,CL-publicFT,43,precipitation,Hang Nadim,8.062872150427745
+B_8888_zero,CL-publicFT,44,temperature,Hang Nadim,0.8455425951314253
+B_8888_zero,CL-publicFT,44,humidity,Hang Nadim,4.234441206347596
+B_8888_zero,CL-publicFT,44,precipitation,Hang Nadim,7.9669706786626
+B_8888_zero,CL-publicFT,45,temperature,Hang Nadim,0.8547368152833088
+B_8888_zero,CL-publicFT,45,humidity,Hang Nadim,4.2113139243549575
+B_8888_zero,CL-publicFT,45,precipitation,Hang Nadim,7.944693195608523
+B_8888_zero,CL-publicFT,46,temperature,Hang Nadim,0.858654063894586
+B_8888_zero,CL-publicFT,46,humidity,Hang Nadim,4.160608656896412
+B_8888_zero,CL-publicFT,46,precipitation,Hang Nadim,7.961576987149707
+B_8888_zero,CL-clientFT,42,temperature,Hang Nadim,0.8564192395042178
+B_8888_zero,CL-clientFT,42,humidity,Hang Nadim,4.147684533334078
+B_8888_zero,CL-clientFT,42,precipitation,Hang Nadim,8.198526333570172
+B_8888_zero,CL-clientFT,43,temperature,Hang Nadim,0.8683229598574381
+B_8888_zero,CL-clientFT,43,humidity,Hang Nadim,4.24870011379389
+B_8888_zero,CL-clientFT,43,precipitation,Hang Nadim,8.447095852915977
+B_8888_zero,CL-clientFT,44,temperature,Hang Nadim,0.8515871944832473
+B_8888_zero,CL-clientFT,44,humidity,Hang Nadim,4.1020707897342765
+B_8888_zero,CL-clientFT,44,precipitation,Hang Nadim,8.033668638279904
+B_8888_zero,CL-clientFT,45,temperature,Hang Nadim,0.8516605403147587
+B_8888_zero,CL-clientFT,45,humidity,Hang Nadim,4.059374098187008
+B_8888_zero,CL-clientFT,45,precipitation,Hang Nadim,8.12179774778199
+B_8888_zero,CL-clientFT,46,temperature,Hang Nadim,0.8784878112881043
+B_8888_zero,CL-clientFT,46,humidity,Hang Nadim,4.19332240444192
+B_8888_zero,CL-clientFT,46,precipitation,Hang Nadim,8.30557629131629

@@ -1,0 +1,16 @@
+role,name,rows,overlap_hours,max_overlap_difference,rain_above_300,temperature_missing,humidity_missing,precipitation_missing
+client,batam_tengah,2465,960.0,0.0,0,0,0,0
+client,belakang_padang,2465,960.0,0.0,0,0,0,0
+client,bengkong,2465,960.0,0.0,0,0,0,0
+client,bulang,2465,960.0,0.0,0,0,0,0
+client,galang,2465,960.0,0.0,1,0,0,0
+client,nongsa,2465,960.0,0.0,0,0,0,0
+client,sekupang,2465,960.0,0.0,0,0,0,0
+public,johor_bahru,2191,,,0,0,0,0
+public,karimun,2191,,,0,0,0,0
+public,lagoi_bintan,2191,,,0,0,0,0
+public,lingga,2191,,,0,0,0,0
+public,singapore,2191,,,0,0,0,0
+public,tanjung_pinang,2191,,,0,0,0,0
+station,BMKG_missing,729,,,0,1,1,64
+station,BMKG_zero,729,,,0,1,1,7

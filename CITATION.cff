@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this versioned research code and the associated manuscript."
+type: software
+title: "Centralized and Federated Learning with Public-Data Fine-Tuning for Batam Weather Forecasting"
+authors:
+  - family-names: Christian
+    given-names: Yefta
+    email: yefta@uib.ac.id
+  - family-names: Benedict
+  - family-names: Herman
+  - family-names: Siahaan
+    given-names: Mangapul
+  - family-names: Jufri
+    given-names: Muhammad
+version: 1.0.0
+date-released: '2026-12-11'

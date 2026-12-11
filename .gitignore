@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.pem
+*.key
+.review/
+artifacts/
+outputs/
+Benedict_eksperimen/lanjutan_20261210/runs/
+Benedict_eksperimen/lanjutan_20261210/runs_gpu/
+Benedict_eksperimen/lanjutan_20261210/data_aligned/bmkg_*.csv
+Benedict_eksperimen/sumber/v5/data/raw/bmkg/
+Benedict_eksperimen/sumber/v5/data/raw/open_meteo/
+Benedict_eksperimen/sumber/v5/data/raw/open_meteo_fresh/
+Benedict_eksperimen/sumber/v5/data/public_regional/
