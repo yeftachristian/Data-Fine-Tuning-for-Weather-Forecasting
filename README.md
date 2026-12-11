@@ -1,0 +1,34 @@
+# Batam weather forecasting: aligned retraining and continuation controls
+
+Research code for **Centralized and Federated Learning with Public-Data Fine-Tuning for Batam Weather Forecasting**.
+
+Authors: Yefta Christian (corresponding author), Benedict, Herman, Mangapul Siahaan, Muhammad Jufri.
+Contact: yefta@uib.ac.id.
+
+This repository documents the completed retrospective rerun, not an untouched prospective test. It compares CL, FL, four equal-budget continuation controls, and three simple baselines using seeds42–46. Original runs used a TeslaT4 in Colab, Python3.13.18, PyTorch2.14.1+cu130, NumPy2.4.6 and cuDNN92900.
+
+## What is provided
+
+- The exact executed training, alignment and analysis sources, with a frozen protocol.
+- Thirteen aligned Open-Meteo client/public series and aggregate scientific results for A, B and C.
+- A versioned release asset containing the archived Open-Meteo inputs, all60 grid-trained neural checkpoints, training histories, environment records, and A/C grid predictions and targets.
+- File manifests and a local verification script. No Zenodo deposit or DOI has been created.
+
+**Station-data boundary:** BMKG exports, the two aligned BMKG series, and all foldB per-window predictions/targets are excluded. Persistence outputs can reveal station readings, so these are also withheld. Aggregate published station metrics remain included. The public package alone cannot independently recompute the station metrics or the full27-test family for B. See [DATA_ACCESS.md](DATA_ACCESS.md).
+
+## Quick verification
+
+1. Clone this repository and install `requirements-analysis.txt` in a separate environment.
+2. Download `batam-weather-artifacts-v1.0.0.zip` from the repository's v1.0.0 release and extract it into the repository root, preserving relative paths. Compare its SHA-256 with `RELEASE_ASSETS.json` first.
+3. Run `python verify_public_artifacts.py`. This checks file hashes,60 model-file paths, completed seed metadata and recomputes every available A/C per-seed MAE from the stored predictions.
+4. Optional with PyTorch installed: `python verify_public_artifacts.py --check-model` additionally loads one saved GPU-trained model on CPU and checks a small A input batch against its archived predictions. Inference across library/device versions can differ slightly.
+
+Verification of stored predictions is different from retraining. See [REPRODUCIBILITY.md](REPRODUCIBILITY.md) for the distinction and full-data requirements.
+
+## Scientific limits
+
+The test periods had already been examined. Seven neighbouring zones have modest heterogeneity, and only one physical station was evaluated. CL/FL base budgets differ; only the paired continuation budgets match. Raw-data locality does not establish formal privacy, and no operational warning performance is claimed. Archived requests do not identify a pinned historical API backend or prove real-time availability.
+
+## Licensing and attribution
+
+Open-Meteo API data are attributed under CC BY4.0; see [DATA_ACCESS.md](DATA_ACCESS.md) for sources and transformations. A software license has not yet been specified by the authors. This statement grants no new blanket license over source code, model outputs, or third-party station data. No publisher PDFs, credentials, browser outputs, or manuscript drafts are included.
