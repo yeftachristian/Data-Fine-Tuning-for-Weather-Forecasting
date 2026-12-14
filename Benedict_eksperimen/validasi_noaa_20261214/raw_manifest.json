@@ -1,0 +1,54 @@
+[
+  {
+    "id": "IDI0000WIDD",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_IDI0000WIDD_2026.psv",
+    "bytes": 10966846,
+    "sha256": "15d81173ce09d648bcf04da1e8bcaa0d3ac01b731e9aaf23c4b20c287037ddd0",
+    "downloaded_utc": "2026-12-14T09:07:31.560951+00:00"
+  },
+  {
+    "id": "IDI0000WIDN",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_IDI0000WIDN_2026.psv",
+    "bytes": 10801653,
+    "sha256": "4ce162ef90c580c9aa441c15c4f57d9353425ea56d120fb9e07c15417808f8b8",
+    "downloaded_utc": "2026-12-14T09:07:34.747996+00:00"
+  },
+  {
+    "id": "MYI0000WMKJ",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_MYI0000WMKJ_2026.psv",
+    "bytes": 6413452,
+    "sha256": "d6929f710ffbb2d1eb41d6f00a4ee4a1dffd28fca8641adacbc58c19f481a06d",
+    "downloaded_utc": "2026-12-14T09:07:27.771588+00:00"
+  },
+  {
+    "id": "SNI0000WSSS",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_SNI0000WSSS_2026.psv",
+    "bytes": 13996943,
+    "sha256": "405364db6c3346289bd5b81f8e615143cdeeebeb48e3537631f1ad9ed6065f98",
+    "downloaded_utc": "2026-12-14T09:07:36.348279+00:00"
+  },
+  {
+    "id": "SNM00048692",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_SNM00048692_2026.psv",
+    "bytes": 6678156,
+    "sha256": "f245067a46f9d5ce7f69f2fa53169f370f11b556ae20c69b4b6a1ff66e8eb575",
+    "downloaded_utc": "2026-12-14T09:07:40.936044+00:00"
+  },
+  {
+    "id": "SNI0000WSAP",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_SNI0000WSAP_2026.psv",
+    "bytes": 6391042,
+    "sha256": "910df7a07ba29c78e3e4f274246df31c0c5c0445da69a853ba5aecc4002c9d51",
+    "downloaded_utc": "2026-12-14T09:07:50.580920+00:00"
+  },
+  {
+    "id": "SNM00048687",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_SNM00048687_2026.psv",
+    "error": "HTTP Error 404: Not Found"
+  },
+  {
+    "id": "MYM00048672",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/access/by-year/2026/psv/GHCNh_MYM00048672_2026.psv",
+    "error": "HTTP Error 404: Not Found"
+  }
+]

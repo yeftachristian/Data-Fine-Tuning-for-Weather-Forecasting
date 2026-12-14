@@ -1,0 +1,14 @@
+[
+  {
+    "name": "station_list.csv",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/doc/ghcnh-station-list.csv",
+    "bytes": 2203945,
+    "sha256": "812ea50bd5efd1b9cc09d5800c55825b3d43b3c5aa75ab17b2848f43b1bfaaef"
+  },
+  {
+    "name": "documentation.pdf",
+    "url": "https://noaa-ghcnh-pds.s3.amazonaws.com/hourly/doc/ghcnh_DOCUMENTATION.pdf",
+    "bytes": 423879,
+    "sha256": "df5694efdc2d498f006a343165bae65701d14809174b9bed660149bd4fe591b7"
+  }
+]

@@ -1,0 +1,14 @@
+{
+  "completed_utc": "2026-12-14T09:18:28.090148+00:00",
+  "protocol_sha256": "e96dd13258ecec012a2967375aa37f6fde6955e1529ddf6765a03e67cf85f555",
+  "amendment_sha256": "8d8cf96df9c023ad1525613c9423d7aca1c792279e1c2c1526e1eab71f47e4fe",
+  "evaluation_code_sha256": "d417a9cbfd3aedf8167c62dae1a5b9fe994e678af7e3d5ac494748da3ab56162",
+  "numpy": "2.3.5",
+  "torch": "2.15.0+cpu",
+  "cpu_gpu_equivalence_passed": true,
+  "hypotheses": 72,
+  "origins": 55,
+  "neural_weights_evaluated": 30,
+  "training_or_tuning_on_NOAA": false,
+  "grid_cells": 6
+}

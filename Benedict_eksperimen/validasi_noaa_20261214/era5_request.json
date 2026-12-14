@@ -1,0 +1,13 @@
+{
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=1.121%2C0.9227%2C1.6413%2C1.3502%2C1.4167%2C1.3604%2C1.3833%2C2.0167&longitude=104.1188%2C104.5323%2C103.6696%2C103.9944%2C103.8833%2C103.9095%2C103.7167%2C103.3167&start_date=2026-08-31&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&models=era5&timezone=Asia%2FJakarta",
+  "parameters": {
+    "latitude": "1.121,0.9227,1.6413,1.3502,1.4167,1.3604,1.3833,2.0167",
+    "longitude": "104.1188,104.5323,103.6696,103.9944,103.8833,103.9095,103.7167,103.3167",
+    "start_date": "2026-08-31",
+    "end_date": "2026-12-01",
+    "hourly": "temperature_2m,relative_humidity_2m,precipitation",
+    "models": "era5",
+    "timezone": "Asia/Jakarta"
+  },
+  "protocol_sha256": "e96dd13258ecec012a2967375aa37f6fde6955e1529ddf6765a03e67cf85f555"
+}

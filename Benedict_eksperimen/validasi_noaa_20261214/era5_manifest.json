@@ -1,0 +1,112 @@
+{
+  "url": "https://archive-api.open-meteo.com/v1/archive?latitude=1.121%2C0.9227%2C1.6413%2C1.3502%2C1.4167%2C1.3604%2C1.3833%2C2.0167&longitude=104.1188%2C104.5323%2C103.6696%2C103.9944%2C103.8833%2C103.9095%2C103.7167%2C103.3167&start_date=2026-08-31&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&models=era5&timezone=Asia%2FJakarta",
+  "bytes": 574439,
+  "sha256": "f7f441b965a88287f06176a1ccc6bc919c22336ec9f41d1c230be00b804aece8",
+  "downloaded_utc": "2026-12-14T09:07:53.294677+00:00",
+  "locations": [
+    {
+      "id": "IDI0000WIDD",
+      "response_latitude": 1.0,
+      "response_longitude": 104.0,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    },
+    {
+      "id": "IDI0000WIDN",
+      "response_latitude": 1.0,
+      "response_longitude": 104.5,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    },
+    {
+      "id": "MYI0000WMKJ",
+      "response_latitude": 1.75,
+      "response_longitude": 103.75,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    },
+    {
+      "id": "SNI0000WSSS",
+      "response_latitude": 1.5,
+      "response_longitude": 104.0,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    },
+    {
+      "id": "SNM00048692",
+      "response_latitude": 1.5,
+      "response_longitude": 104.0,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    },
+    {
+      "id": "SNI0000WSAP",
+      "response_latitude": 1.5,
+      "response_longitude": 104.0,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    },
+    {
+      "id": "SNM00048687",
+      "response_latitude": 1.5,
+      "response_longitude": 103.75,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    },
+    {
+      "id": "MYM00048672",
+      "response_latitude": 2.0,
+      "response_longitude": 103.25,
+      "timezone": "Asia/Jakarta",
+      "units": {
+        "time": "iso8601",
+        "temperature_2m": "\u00b0C",
+        "relative_humidity_2m": "%",
+        "precipitation": "mm"
+      },
+      "hours": 2232
+    }
+  ]
+}

@@ -1,0 +1,130 @@
+[
+  {
+    "station": "IDI0000WIDD",
+    "variable": "precipitation",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  },
+  {
+    "station": "IDI0000WIDD",
+    "variable": "precipitation_24_hour",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  },
+  {
+    "station": "IDI0000WIDN",
+    "variable": "precipitation",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  },
+  {
+    "station": "IDI0000WIDN",
+    "variable": "precipitation_24_hour",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  },
+  {
+    "station": "MYI0000WMKJ",
+    "variable": "precipitation",
+    "reported": 15,
+    "minimum": 0.0,
+    "maximum": 50.0,
+    "above_300": 0,
+    "sources": {
+      "412": 15
+    },
+    "status": "quarantined: source provenance/period anomalies"
+  },
+  {
+    "station": "MYI0000WMKJ",
+    "variable": "precipitation_24_hour",
+    "reported": 56,
+    "minimum": 0.0,
+    "maximum": 103.6,
+    "above_300": 0,
+    "sources": {
+      "412": 56
+    },
+    "status": "quarantined: source provenance/period anomalies"
+  },
+  {
+    "station": "SNI0000WSSS",
+    "variable": "precipitation",
+    "reported": 496,
+    "minimum": 4.8,
+    "maximum": 1638.0,
+    "above_300": 227,
+    "sources": {
+      "412": 496
+    },
+    "status": "quarantined: source provenance/period anomalies"
+  },
+  {
+    "station": "SNI0000WSSS",
+    "variable": "precipitation_24_hour",
+    "reported": 1764,
+    "minimum": 0.0,
+    "maximum": 1469.9,
+    "above_300": 1709,
+    "sources": {
+      "412": 1764
+    },
+    "status": "quarantined: source provenance/period anomalies"
+  },
+  {
+    "station": "SNM00048692",
+    "variable": "precipitation",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  },
+  {
+    "station": "SNM00048692",
+    "variable": "precipitation_24_hour",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  },
+  {
+    "station": "SNI0000WSAP",
+    "variable": "precipitation",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  },
+  {
+    "station": "SNI0000WSAP",
+    "variable": "precipitation_24_hour",
+    "reported": 0,
+    "minimum": null,
+    "maximum": null,
+    "above_300": 0,
+    "sources": {},
+    "status": "not reported"
+  }
+]

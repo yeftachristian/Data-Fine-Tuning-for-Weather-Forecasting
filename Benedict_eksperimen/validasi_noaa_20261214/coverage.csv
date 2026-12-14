@@ -1,0 +1,9 @@
+station,name,role,raw_available,temperature_days,humidity_days,rain_days,secondary_complete_input_windows,era5_complete_days
+IDI0000WIDD,HANG NADIM,same-site diagnostic,True,58,58,0,0,91
+IDI0000WIDN,KIJANG,additional physical station,True,58,58,0,0,91
+MYI0000WMKJ,SULTAN ISMAIL,additional physical station,True,57,57,0,0,91
+SNI0000WSSS,SINGAPORE CHANGI INTL,additional physical station,True,58,58,0,0,91
+SNM00048692,SINGAPORE/SELETAR,additional physical station,True,57,57,0,0,91
+SNI0000WSAP,PAYA LEBAR,additional physical station,True,57,57,0,0,91
+SNM00048687,SINGAPORE/TENGAH,additional physical station,False,0,0,0,0,91
+MYM00048672,KLUANG,additional physical station,False,0,0,0,0,91

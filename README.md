@@ -32,3 +32,8 @@ The test periods had already been examined. Seven neighbouring zones have modest
 ## Licensing and attribution
 
 Open-Meteo API data are attributed under CC BY4.0; see [DATA_ACCESS.md](DATA_ACCESS.md) for sources and transformations. A software license has not yet been specified by the authors. This statement grants no new blanket license over source code, model outputs, or third-party station data. No publisher PDFs, credentials, browser outputs, or manuscript drafts are included.
+
+
+## Reserved NOAA validation extension
+
+The 14 December 2026 extension evaluates frozen models at five additional NOAA sites and the original-site diagnostic. It reports no significant public-versus-client continuation benefit for temperature/RH, and quarantines unverifiable rainfall. See [protocol, full results and reproduction instructions](Benedict_eksperimen/validasi_noaa_20261214/README.md). Original v1.0.0 results are unchanged.

@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-14T09:12:36.190410+00:00",
+  "before_model_inference": true,
+  "original_protocol_sha256": "e96dd13258ecec012a2967375aa37f6fde6955e1529ddf6765a03e67cf85f555",
+  "clarifications": [
+    "The 72-hypothesis Holm family is 3 contrasts x 3 variables x (7 additional physical stations plus their pooled summary). Hang Nadim is a same-site diagnostic outside the inferential family. Unavailable hypotheses remain p=1.",
+    "Rainfall from source 412 is quarantined pending independent verification. Quality audit (before model inference) found repeated unflagged implausible Changi 24-hour totals (including 1469.9 mm) and hourly amounts with uncertain accumulation periods. The only other rain-reporting selected station is Senai, also source 412. Hence no NOAA rainfall outcome is used for confirmatory inference, and no replacement station is selected.",
+    "Secondary all-variable station-input windows are unavailable after rainfall quarantine; report zero eligible rather than fill rainfall from another source. Primary ERA5-input temperature/RH transfer remains evaluable.",
+    "Timestamp matching is at or before each scheduled local observation within 30 minutes, with QC applied before selection; otherwise the scheduled component is missing. Daily values require all three components. Rain values are never substituted from ERA5 into observation targets."
+  ]
+}
