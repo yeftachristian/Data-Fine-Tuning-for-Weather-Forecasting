@@ -1,6 +1,6 @@
 # Batam weather forecasting: aligned retraining and continuation controls
 
-Research code for **Centralized and Federated Learning with Public-Data Fine-Tuning for Batam Weather Forecasting**.
+Research code for **Controlled Public-Data Continuation for Federated Weather Forecasting in Batam** (original release title: Centralized and Federated Learning with Public-Data Fine-Tuning for Batam Weather Forecasting).
 
 Authors: Yefta Christian (corresponding author), Benedict, Herman, Mangapul Siahaan, Muhammad Jufri.
 Contact: yefta@uib.ac.id.
@@ -27,7 +27,7 @@ Verification of stored predictions is different from retraining. See [REPRODUCIB
 
 ## Scientific limits
 
-The test periods had already been examined. Seven neighbouring zones have modest heterogeneity, and only one physical station was evaluated. CL/FL base budgets differ; only the paired continuation budgets match. Raw-data locality does not establish formal privacy, and no operational warning performance is claimed. Archived requests do not identify a pinned historical API backend or prove real-time availability.
+The original A–C test periods had already been examined. Seven neighbouring zones have modest heterogeneity, and the original comparison evaluated one physical station. The later reserved NOAA extension adds five sites for temperature/RH; it does not establish external rainfall benefit. CL/FL base budgets differ; only the paired continuation budgets match. Raw-data locality does not establish formal privacy, and no operational warning performance is claimed. Archived requests do not identify a pinned historical API backend or prove real-time availability.
 
 ## Licensing and attribution
 

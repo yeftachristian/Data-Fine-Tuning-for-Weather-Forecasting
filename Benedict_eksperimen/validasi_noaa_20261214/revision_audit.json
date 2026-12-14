@@ -1,0 +1,12 @@
+{
+  "original_table2_cells": 81,
+  "original_comparison_cells": 81,
+  "new_per_seed_MAE_checks": 540,
+  "references_unchanged": 29,
+  "protected_authors_affiliations_contributions_unchanged": true,
+  "family_hypotheses": 72,
+  "primary_accepted": 0,
+  "abstract_words": 140,
+  "new_table_cells": 48,
+  "docx_sha256": "1f04f07b28b975cc9997bd6ca6e1e1595f21203c0dc03bd07fa9971e309e075e"
+}

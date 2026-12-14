@@ -6,6 +6,12 @@ import numpy as np,pandas as pd
 import aligned_data as D
 H=R/'Benedict_eksperimen/validasi_noaa_20261214';out=H/'daily';out.mkdir(exist_ok=True)
 P=json.loads((H/'protocol.json').read_text());assert hashlib.sha256((H/'protocol.json').read_bytes()).hexdigest()==(H/'protocol.sha256').read_text()
+for entry in json.loads((H/'raw_manifest.json').read_text()):
+ if 'error' in entry:continue
+ rawfile=H/f"raw/{entry['id']}_2026.psv"
+ assert rawfile.exists() and hashlib.sha256(rawfile.read_bytes()).hexdigest()==entry['sha256'],f'Original NOAA snapshot required: {rawfile.name}'
+era=json.loads((H/'era5_manifest.json').read_text())
+assert hashlib.sha256((H/'raw/era5_station_inputs.json').read_bytes()).hexdigest()==era['sha256'],'Original ERA5 snapshot required'
 amend=dict(created_utc=datetime.datetime.now(datetime.timezone.utc).isoformat(),before_model_inference=True,original_protocol_sha256=(H/'protocol.sha256').read_text(),clarifications=[
  'The 72-hypothesis Holm family is 3 contrasts x 3 variables x (7 additional physical stations plus their pooled summary). Hang Nadim is a same-site diagnostic outside the inferential family. Unavailable hypotheses remain p=1.',
  'Rainfall from source 412 is quarantined pending independent verification. Quality audit (before model inference) found repeated unflagged implausible Changi 24-hour totals (including 1469.9 mm) and hourly amounts with uncertain accumulation periods. The only other rain-reporting selected station is Senai, also source 412. Hence no NOAA rainfall outcome is used for confirmatory inference, and no replacement station is selected.',
