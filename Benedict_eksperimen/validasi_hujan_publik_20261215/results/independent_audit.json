@@ -1,0 +1,21 @@
+{
+  "protocol_sha256": "8998fa166552b5c89ae24b5d8a539782b563f512489a47e4bcc9e84ca3d9a3b6",
+  "primary_targets_recomputed_from_raw_bins": 275,
+  "stored_MAE_RMSE_bias_checks": 2700,
+  "event_contingency_table_checks": 225,
+  "primary_effect_checks": 18,
+  "holm_families_checked": 4,
+  "models_original_gpu_equivalence_checked": 30,
+  "source": "All primary targets are sums of288 observed NEA bins; no MSS reconstruction or missing-value filling",
+  "results_sha256": {
+    "comparisons.csv": "b9bfb1dd2c49e19b9ad78f227a4b5a75c4e1ce812c0744107da68e0954a8b10c",
+    "heavy_rain.csv": "b5858852851c8de7347915e0951aa1e2d4917977b36fef6e5701eddeb5c49b8b",
+    "leave_one_gauge_out.csv": "a4ef0f15ab4e78703aff515b9d18f551ff63b713d19d8ad4b3a2284b5c26832d",
+    "metrics_by_lead.csv": "35fdc8ef0515cf1f00d89b50c08444078365e2aede6fdd2b09387c5fbe91cbc6",
+    "metrics_seed.csv": "7185f9d56fdd2b847d536d190db20e943bdd9806c96a9d04502a36297156ccfa",
+    "origin_losses.csv": "4f6ac1c98e8d01a5d73084cd7c232db4f6266723e49f10eabf01c58b242929ea",
+    "rain_events_seed.csv": "f4390b7a781e100f0cdd26bb7d574964dc40af20f18252b4e357f966f4739307",
+    "sensitivity.csv": "d19f836ff53a8963d8ac1971e3b0f9843053a11c83fc70ae332381b25e77d71f",
+    "window_metrics.csv": "cf3b63e62a8eb11685b6b6518e5d951f5ae3cff0f0cbf59220e0e20a9c47a203"
+  }
+}

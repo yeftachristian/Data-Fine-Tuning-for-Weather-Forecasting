@@ -1,0 +1,14 @@
+{
+  "file": "artifacts/frozen-public-rain-v1.zip",
+  "bytes": 968445,
+  "sha256": "739e2052e5e26caf3d3a0361ac5a07afccb6119424c31128210df88337d515f5",
+  "git_blob_sha1": "98d04e2740c7f6c35103c9eb840cfdbf4fcf791e",
+  "extract_at": "repository root",
+  "excludes": [
+    "MSS website exports",
+    "BMKG data",
+    "manuscripts",
+    "publisher PDFs",
+    "credentials"
+  ]
+}

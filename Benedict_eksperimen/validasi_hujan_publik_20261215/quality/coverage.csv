@@ -1,0 +1,6 @@
+station,name,raw_points,invalid_points,conflicting_duplicate_times,metadata_changed,civil_comparisons,civil_agreement_fraction,source_eligible,valid_target_days,strict_target_days,reconstructed_target_days,inference_eligible
+S24,Upper Changi Road North,18111,0,0,False,60,1.0,True,58,58,0,True
+S43,Kim Chuan Road,18035,0,0,False,58,1.0,True,55,55,0,True
+S50,Clementi Road,18074,0,0,False,57,1.0,True,54,54,0,True
+S104,Woodlands Avenue 9,18066,0,0,False,58,1.0,True,55,55,0,True
+S108,Marina Gardens Drive,18070,0,0,False,56,1.0,True,53,53,0,True

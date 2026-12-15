@@ -1,0 +1,129 @@
+{
+  "created_utc": "2026-12-15T06:42:14.137233+00:00",
+  "design": "Follow-up historical gauge validation after original A/B/C and NOAA T/RH results were known; fixed before new rain-target retrieval and forecast comparisons. Not prospective, not an external preregistration.",
+  "new_targets_not_used_for_model_or_source_selection": true,
+  "stations": [
+    {
+      "id": "S24",
+      "deviceId": "S24",
+      "name": "Upper Changi Road North",
+      "location": {
+        "longitude": 103.9823,
+        "latitude": 1.3678
+      },
+      "mss_web_metadata_excerpt": "station_code:\"S24\",\n\t\t\t\t\t\t\t\t\t\tstation_name:\"Changi Meteorological Station\",\n\t\t\t\t\t\t\t\t\t\tlongitude:\"103.98230000\",\n\t\t\t\t\t\t\t\t\t\tlatitude:\"1.36780000\"};"
+    },
+    {
+      "id": "S43",
+      "deviceId": "S43",
+      "name": "Kim Chuan Road",
+      "location": {
+        "latitude": 1.3406,
+        "longitude": 103.8882
+      },
+      "mss_web_metadata_excerpt": "station_code:\"S43\",\n\t\t\t\t\t\t\t\t\t\tstation_name:\"Kim Chuan Road\",\n\t\t\t\t\t\t\t\t\t\tlongitude:\"103.88820000\",\n\t\t\t\t\t\t\t\t\t\tlatitude:\"1.34060000\"};"
+    },
+    {
+      "id": "S50",
+      "deviceId": "S50",
+      "name": "Clementi Road",
+      "location": {
+        "longitude": 103.7762,
+        "latitude": 1.3318
+      },
+      "mss_web_metadata_excerpt": "station_code:\"S50\",\n\t\t\t\t\t\t\t\t\t\tstation_name:\"Clementi Road\",\n\t\t\t\t\t\t\t\t\t\tlongitude:\"103.77620000\",\n\t\t\t\t\t\t\t\t\t\tlatitude:\"1.33180000\"};"
+    },
+    {
+      "id": "S104",
+      "deviceId": "S104",
+      "name": "Woodlands Avenue 9",
+      "location": {
+        "longitude": 103.7854,
+        "latitude": 1.4439
+      },
+      "mss_web_metadata_excerpt": "station_code:\"S104\",\n\t\t\t\t\t\t\t\t\t\tstation_name:\"Woodlands Avenue 9\",\n\t\t\t\t\t\t\t\t\t\tlongitude:\"103.78540000\",\n\t\t\t\t\t\t\t\t\t\tlatitude:\"1.44390000\"};"
+    },
+    {
+      "id": "S108",
+      "deviceId": "S108",
+      "name": "Marina Gardens Drive",
+      "location": {
+        "longitude": 103.8703,
+        "latitude": 1.2799
+      },
+      "mss_web_metadata_excerpt": "station_code:\"S108\",\n\t\t\t\t\t\t\t\t\t\tstation_name:\"Marina Barrage\",\n\t\t\t\t\t\t\t\t\t\tlongitude:\"103.87030000\",\n\t\t\t\t\t\t\t\t\t\tlatitude:\"1.27990000\"};"
+    }
+  ],
+  "selection": "Five fixed Singapore gauges spanning east, central, west, north and south, selected by official metadata/geography and MSS CSV availability in context September; no substitution based on model errors.",
+  "target_start": "2026-10-01",
+  "target_end": "2026-11-30",
+  "origin_end": "2026-11-24",
+  "origins": 55,
+  "context_start": "2026-09-01",
+  "raw_api_start": "2026-09-30",
+  "raw_api_end": "2026-12-01",
+  "forecast_models": "Frozen B-fold CL/FL and their equal-budget public/client continuation arms, seeds42-46; original-training ridge alpha100, persistence and window mean. No new fitting/threshold/scaler selection on Singapore targets.",
+  "checkpoint_sha256": {
+    "s42_CL-clientFT.pt": "60815b9e3e096608edc90cd971af91f57799573493c29d2952c8627d9ac3eeca",
+    "s42_CL-publicFT.pt": "b14dd5460cc215716a8b6d870b54c088df5d5b707daea9e4938476dac92e8e81",
+    "s42_CL.pt": "c3d4f158e2d14af364108278527c7097713fb09de93d7b55c4872a0b5726d6a2",
+    "s42_FL-clientFT.pt": "07c514362e3417ffd05f6f4b2d95aa2039f2554e32f9f4e674ce409ddd1f43aa",
+    "s42_FL-publicFT.pt": "f08468793bfbec474b9fbfd0f6122dcd353ebc035a1b8cde84d37e130250c096",
+    "s42_FL.pt": "cf8fa9683a80d7dc0fa120a1ffa6abd894382bbd7d4378ae9c8f505c571b1819",
+    "s43_CL-clientFT.pt": "3e83fa358e891b9b7e8a2f374d518ecde1e6e3cfa6fd615b4a6cc525a0aa4d1e",
+    "s43_CL-publicFT.pt": "7bf751d9669512678df2d3e88afaffbd054fcbc2a95f008e8e32faa09138160f",
+    "s43_CL.pt": "e49c671a475e2e6b2ee26ee7ba597878bfc006551643b665091621fa3aed2ee8",
+    "s43_FL-clientFT.pt": "1fbb9de00dbd86486033e903ac8d490d467402c5dc14faa7596d8bfe0c0cbf97",
+    "s43_FL-publicFT.pt": "7b59fff668462d807b9f4f00dcca6f1e24ddc3b36d3b7910a6c4b48846fb0d54",
+    "s43_FL.pt": "98004e06c6de974ef77462a9e9313b907590b8d0212b23e3681860f6b698745f",
+    "s44_CL-clientFT.pt": "2afcf83bea38d6fc1bd852548a569800c52791eb8f01c30750d9babd0f936171",
+    "s44_CL-publicFT.pt": "bae0159b65fbba956c1f5cb0f27c4be980cfee853a6764ca6197f4d08bd4351f",
+    "s44_CL.pt": "bcf6c059899381263bd1a0541e0aba110064740894fc934ed87227d7f8f1401e",
+    "s44_FL-clientFT.pt": "9719f6dc191f9f7df3c49a0fb2d491c919ee3630dd5e1300e83ad2210fd9a883",
+    "s44_FL-publicFT.pt": "cbee35cb39608750be390854b5f35a267f2d197d38d3b63f2bad48ab6a6c01c0",
+    "s44_FL.pt": "f44450977c8fdc76b4737ead5ec096bcc50344ba81bb86382dcb84d579136282",
+    "s45_CL-clientFT.pt": "0a8a80546afd15adffd430c41f22132626a3695d5618d5f88043853fffbb6ff6",
+    "s45_CL-publicFT.pt": "c10fd312961a7d161928e726d85497d5daaee33b8b1fed7d6624e2e41b424185",
+    "s45_CL.pt": "315a1e48470f8469b618e0b94201147c09709ba6bf89b0ed4b790d3d133e1718",
+    "s45_FL-clientFT.pt": "2f17dbd7fa96e3387d7dd9414a69e97edfc5be903707de98a277638250f5e63f",
+    "s45_FL-publicFT.pt": "c618d3f7841f0bed5f74d7fd4846c6d433bdb06ab8f3943dd28aa2a6b2f99147",
+    "s45_FL.pt": "84e020f97eecb07660404067b4151c0d311abb8068c49f2a4120704d48a1c3f8",
+    "s46_CL-clientFT.pt": "4db51ae7df58fdf5e8cd575f0f745d7bb8c41bee66d72fa847feb957881c9037",
+    "s46_CL-publicFT.pt": "4421bd4cf12ede082386dcc615b60d24bbb4a1ca720a82cb5c6aa1593bf203ff",
+    "s46_CL.pt": "3378163f0717a18d4e84bd41ddf213fdde49e087196322987b4eea501d255e48",
+    "s46_FL-clientFT.pt": "6f26655b2e842a7f09f17f2d2c4e09ecb92cd19edb5dd7ba31a0edaeee373710",
+    "s46_FL-publicFT.pt": "b043f85d582346b1db4394bcf12962d2879f74c290457e74790bfaa524862a09",
+    "s46_FL.pt": "9baad2f3b1209e97d104de5b31e09b142bf6ace51f54bb6f76ef3cb8c739ac32"
+  },
+  "input": "Source-pinned Open-Meteo models=era5 hourly T/RH/rain at official NEA coordinates, original UTC+7 daily aggregation, 30-day context, original B scaler. Grid-to-gauge retrospective transfer; regional overlap and reanalysis dependence remain.",
+  "rain_interval": "Label D rainfall is (D07,D+107] UTC+7, equivalent to (D08,D+108] Singapore time. NEA TB1 Rainfall 5 Minute Total F is treated as the preceding five-minute amount; exact timestamps, no rounding.",
+  "measurement_primary": "Use complete 288-bin 08-to-08 NEA sums where available. Otherwise use the identity MSS calendar-day total D minus complete NEA (D00,D08] plus complete NEA (D+100,D+108]. Both edge intervals must have exactly96 finite nonnegative five-minute amounts. No target filling and no partial sums treated as complete. Keep measurement mode in daily audit.",
+  "mss_clock": "MSS calendar-day sums are interpreted as 00-to-24 Singapore time, consistent with published descriptions of these gauges. Verify against full NEA 288-bin civil-day totals before any forecast comparison; a conflict is not resolved by picking the clock giving lower model errors.",
+  "quality_gates": "Require valid nonnegative MSS daily totals, consistent reported 30/60/120-minute maxima (total >= max120 >= max60 >= max30, tolerance0.2mm). Compare all complete NEA civil-day sums to matching MSS totals with absolute tolerance0.2mm (one tipping-bucket increment); a failing civil day excludes any target using it or its edge interval. Reject conflicting duplicate timestamps, non-five-minute endpoints, missing/negative/non-numeric records. An edge sum must not exceed its same-day MSS total+0.2mm. No upper clipping, estimated rescaling, wet/dry-based selection, or replacing missing observations with reanalysis.",
+  "quality_eligibility": "At least20 complete civil-day comparisons per station, >=90% within0.2mm, are required for primary source/clock eligibility. A station failing is descriptive/quarantined without substitution. Require >=40 unique valid target dates and >=40 paired origin losses for station inference. Pooled inference requires >=3 eligible gauges, with equal available-gauge weighting per origin. Missing or ineligible hypotheses retain p=1.",
+  "primary_contrasts": [
+    [
+      "FL-publicFT",
+      "FL-clientFT"
+    ],
+    [
+      "CL-publicFT",
+      "CL-clientFT"
+    ],
+    [
+      "FL-publicFT",
+      "Ridge"
+    ]
+  ],
+  "statistics": "Rain only, fixed Holm family 3 contrasts x (5 stations + pooled)=18. Average available leads then seeds then eligible stations per origin. DM-HLN horizon7, uniform lag6, >=40 paired origins. 5000 paired moving-block bootstrap draws, primary block14, individual 95% relative-MAE intervals. A public-continuation benefit requires negative effect, Holm p<.05, CI upper<0, and >=4/5 seed wins. Missing hypotheses p1; no pseudo-replication across seeds/leads/sites.",
+  "sensitivities": "Strict 288-bin NEA targets only; timing labels shifted one five-minute bin in each direction (diagnostic, never selected by skill); bootstrap blocks7/28; Bartlett HAC lags6/13; leave-one-gauge-out pooled effects. Report coverage, magnitude and signs, including degradation or lack of significance.",
+  "other_metrics": "Pooled-target MAE/RMSE/bias, origin-weighted MAE, lead metrics and >=1mm/day HSS/POD/FAR/CSI at thresholds frozen from original B validation, and >=50mm/day event counts/conditional errors. Occurrence and heavy-rain results are descriptive; do not tune thresholds or claim calibration/warning utility.",
+  "reporting": "Report source consistency before inference, all five sites including failures, frozen model provenance, reconstructed versus strict target counts, same-provider daily cross-check limitations, nearby/overlapping geography, limited season and retrospective design. Report all signs, no substitutions or silent corrections.",
+  "sources": [
+    "https://data.gov.sg/datasets/d_6580738cdd7db79374ed3152159fbd69/view",
+    "https://www.weather.gov.sg/climate-historical-daily/",
+    "https://guide.data.gov.sg/developer-guide/api-overview/api-rate-limits"
+  ],
+  "raw_rate_limit": "No key:6calls/10sec; client spaces starts>=2.1sec and obeys Retry-After.",
+  "noaa_quarantine_unchanged": true
+}

@@ -1,0 +1,207 @@
+[
+  {
+    "path": "adjust_sensitivity.py",
+    "bytes": 1253,
+    "sha256": "a67794774e75b86d066be4672e7ffd6bde1f5600d133c35124602f89ba48462a"
+  },
+  {
+    "path": "amendment.sha256",
+    "bytes": 64,
+    "sha256": "ca52862be69219f3cdab858dae94f00d771d4698a2ee2bf491aaa1fff2e71a9f"
+  },
+  {
+    "path": "amendment_before_inference.json",
+    "bytes": 1411,
+    "sha256": "f19acb3ab43afef151c428eaf6cb3db162a9262bb48f6bab3c5d75d6094312aa"
+  },
+  {
+    "path": "audit_results.py",
+    "bytes": 5651,
+    "sha256": "1d0dbcf126df8c16679294a61f46a629de5a94db725e00a19f39b0e3b3b1ae0c"
+  },
+  {
+    "path": "daily/S104_era5.csv",
+    "bytes": 3258,
+    "sha256": "6a21a7925e753f6fcefe4f632bf1df6eaa0bb2490984c907685cd8bce006714d"
+  },
+  {
+    "path": "daily/S104_gauge.csv",
+    "bytes": 2682,
+    "sha256": "ffce59b87a3ad93359f78ee8fcc5753012cc298484af14e1bdee2886b1d45025"
+  },
+  {
+    "path": "daily/S108_era5.csv",
+    "bytes": 3263,
+    "sha256": "45fb4f5c8b179d3acdda251f4ecb00d42952ed2686083b3854b4f407dbf1c7a8"
+  },
+  {
+    "path": "daily/S108_gauge.csv",
+    "bytes": 2714,
+    "sha256": "5780ba1185ec1422fbacc1da93395dd5e0be8b19a575873e30f6830898f5df9d"
+  },
+  {
+    "path": "daily/S24_era5.csv",
+    "bytes": 3164,
+    "sha256": "67ba34508b8853d78088623b62214ca314ff0e9cf81d8a57bec705c2beccd1f7"
+  },
+  {
+    "path": "daily/S24_gauge.csv",
+    "bytes": 2617,
+    "sha256": "c6a31b7701873827d5afa5e6cd19c2d7d120ff726826cd903e1aabc20abe8316"
+  },
+  {
+    "path": "daily/S43_era5.csv",
+    "bytes": 3164,
+    "sha256": "67ba34508b8853d78088623b62214ca314ff0e9cf81d8a57bec705c2beccd1f7"
+  },
+  {
+    "path": "daily/S43_gauge.csv",
+    "bytes": 2581,
+    "sha256": "ada3c7aa864243ce29453223d63ad7ad2e7f140f8e4db89dd6d74c89cf06ce61"
+  },
+  {
+    "path": "daily/S50_era5.csv",
+    "bytes": 3161,
+    "sha256": "43578052b5b9ea8f91bfd5d1f475643cbba1d656e4dc3b8b89373b6b43179a60"
+  },
+  {
+    "path": "daily/S50_gauge.csv",
+    "bytes": 2702,
+    "sha256": "ed6d945ab3f382d7799fba9c3a465612e20fb2b7e2db3bbf04934259ad918323"
+  },
+  {
+    "path": "evaluate_frozen_rain.py",
+    "bytes": 13369,
+    "sha256": "4afbde6b28b5d349ff92b95a012b538578c651e0160807b1cfaa12e83adba48e"
+  },
+  {
+    "path": "fetch_public_snapshots.py",
+    "bytes": 1694,
+    "sha256": "7772b4f6e934a1fe48353c1479457af6a966c0cd869cb72f7f5c097dacfd019d"
+  },
+  {
+    "path": "prepare_gauges.py",
+    "bytes": 8265,
+    "sha256": "50f14de581c7f884f1d3cf27928a4cdd17df662f3fd3c15b219cdb1b3e150ffd"
+  },
+  {
+    "path": "protocol.json",
+    "bytes": 10120,
+    "sha256": "8998fa166552b5c89ae24b5d8a539782b563f512489a47e4bcc9e84ca3d9a3b6"
+  },
+  {
+    "path": "protocol.sha256",
+    "bytes": 64,
+    "sha256": "8bd2a412b462e6d71f0e1198d4db6c442dbca8acbdcd6a26157a589b30365e2b"
+  },
+  {
+    "path": "public_snapshot/nea_selected_5minute.csv",
+    "bytes": 673651,
+    "sha256": "d882b5503721a4801503f987f75ceac200919f64bbed5601bceedda49d37670f"
+  },
+  {
+    "path": "quality/civil_day_checks.csv",
+    "bytes": 14148,
+    "sha256": "c1999fab591fa497a444b7e6a922e5f1bc2c9518978448e60efbccd1e6c5131c"
+  },
+  {
+    "path": "quality/COMPLETE.json",
+    "bytes": 317,
+    "sha256": "f70b32a470f39325c33053f10b979e0f9296c0636108aa9f2d32ca3579115bec"
+  },
+  {
+    "path": "quality/coverage.csv",
+    "bytes": 551,
+    "sha256": "0370987cb70b9508c519e91f67e040c62bbc2aabf82044b282a07f9d607b4572"
+  },
+  {
+    "path": "quality/daily_target_audit.csv",
+    "bytes": 21925,
+    "sha256": "e29739260218b520db073f4fe31386f3dc0186c7b8e537ec0ce72e7075c7335f"
+  },
+  {
+    "path": "raw/era5_inputs.json",
+    "bytes": 359016,
+    "sha256": "4189fcc0ebd71bd1e22e6a9981a95a1cf3498a17ba537eb4a3fc13c8d2569511"
+  },
+  {
+    "path": "raw_manifest.json",
+    "bytes": 297702,
+    "sha256": "c3b84a4732f9f7ac8b67fb18362eeedfd3aa3ff92f8d5c5ea4a193dc2c10864b"
+  },
+  {
+    "path": "README.md",
+    "bytes": 6120,
+    "sha256": "f2a891ad948d60a525e7aad88310afa0d30522e442a18d88037c593aa842d523"
+  },
+  {
+    "path": "results/comparisons.csv",
+    "bytes": 13769,
+    "sha256": "b9bfb1dd2c49e19b9ad78f227a4b5a75c4e1ce812c0744107da68e0954a8b10c"
+  },
+  {
+    "path": "results/environment.json",
+    "bytes": 4753,
+    "sha256": "64c1b12b9be78fb3bf017856f48ae467c4afd16dd4e1caea1dd825b17384d597"
+  },
+  {
+    "path": "results/frozen_original_thresholds.json",
+    "bytes": 934,
+    "sha256": "9025807ccfb52741ebffff3b26389e259964890a92bcddd66e794d4b48e773ec"
+  },
+  {
+    "path": "results/heavy_rain.csv",
+    "bytes": 2073,
+    "sha256": "b5858852851c8de7347915e0951aa1e2d4917977b36fef6e5701eddeb5c49b8b"
+  },
+  {
+    "path": "results/independent_audit.json",
+    "bytes": 1335,
+    "sha256": "a82098214a2a4250848625162738f6c6f040fadd5fd769e9d897f6552fd847d3"
+  },
+  {
+    "path": "results/leave_one_gauge_out.csv",
+    "bytes": 787,
+    "sha256": "a4ef0f15ab4e78703aff515b9d18f551ff63b713d19d8ad4b3a2284b5c26832d"
+  },
+  {
+    "path": "results/metrics_by_lead.csv",
+    "bytes": 11956,
+    "sha256": "35fdc8ef0515cf1f00d89b50c08444078365e2aede6fdd2b09387c5fbe91cbc6"
+  },
+  {
+    "path": "results/metrics_seed.csv",
+    "bytes": 91625,
+    "sha256": "7185f9d56fdd2b847d536d190db20e943bdd9806c96a9d04502a36297156ccfa"
+  },
+  {
+    "path": "results/origin_losses.csv",
+    "bytes": 130560,
+    "sha256": "4f6ac1c98e8d01a5d73084cd7c232db4f6266723e49f10eabf01c58b242929ea"
+  },
+  {
+    "path": "results/rain_events_seed.csv",
+    "bytes": 23865,
+    "sha256": "f4390b7a781e100f0cdd26bb7d574964dc40af20f18252b4e357f966f4739307"
+  },
+  {
+    "path": "results/secondary_HAC_adjusted.csv",
+    "bytes": 4028,
+    "sha256": "22576634e7dc2e3e87aecd54a6947ebed43be7b903004a6aee402b8d834214c2"
+  },
+  {
+    "path": "results/secondary_HAC_audit.json",
+    "bytes": 309,
+    "sha256": "5dd34bcab139ef0f6dc2373e1239f5d216943d2af0157a4bd42646a0f18ba20c"
+  },
+  {
+    "path": "results/sensitivity.csv",
+    "bytes": 5241,
+    "sha256": "d19f836ff53a8963d8ac1971e3b0f9843053a11c83fc70ae332381b25e77d71f"
+  },
+  {
+    "path": "results/window_metrics.csv",
+    "bytes": 2083,
+    "sha256": "cf3b63e62a8eb11685b6b6518e5d951f5ae3cff0f0cbf59220e0e20a9c47a203"
+  }
+]

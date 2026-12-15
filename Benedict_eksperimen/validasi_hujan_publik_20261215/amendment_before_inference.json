@@ -1,0 +1,9 @@
+{
+  "created_utc": "2026-12-15T06:49:21.818328+00:00",
+  "before_forecast_comparisons": true,
+  "original_protocol_sha256": "8998fa166552b5c89ae24b5d8a539782b563f512489a47e4bcc9e84ca3d9a3b6",
+  "reason": "Strengthen measurement support and keep primary targets wholly within the clearly licensed NEA API source; review of MSS website terms does not establish blanket redistribution rights for its CSV exports.",
+  "primary_measurement": "Require the complete288-bin NEA sum for (D08,D+108] SGT. Keep existing MSS same-provider consistency gates as quality checks. The originally specified MSS-total/edge reconstruction is retained only as a measurement diagnostic, never as a primary target or as a missing-value replacement.",
+  "publication_boundary": "Publish NEA/API and ERA5 inputs, primary/strict targets, model outputs, source hashes, and aggregate/source-pass flags. Do not redistribute MSS website exports, MSS HTML/screenshots, or MSS-derived reconstructed amounts. Keep restricted-reference snapshots locally and describe their URLs/hashes. Public model evaluation can use the frozen NEA target CSVs and quality masks.",
+  "other_design_unchanged": "Five stations, October-November dates, frozen B weights/scalers/thresholds, eligibility thresholds and18-hypothesis family unchanged. Amendment made after preliminary measurement-only checks, before inference; not a public preregistration."
+}

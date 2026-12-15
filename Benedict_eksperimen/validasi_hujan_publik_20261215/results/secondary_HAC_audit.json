@@ -1,0 +1,8 @@
+{
+  "input_sha256": "d19f836ff53a8963d8ac1971e3b0f9843053a11c83fc70ae332381b25e77d71f",
+  "code_sha256": "a67794774e75b86d066be4672e7ffd6bde1f5600d133c35124602f89ba48462a",
+  "families": 2,
+  "hypotheses_per_family": 18,
+  "minimum_adjusted_p": 0.2915839651208687,
+  "primary_results_unchanged": true
+}

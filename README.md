@@ -37,3 +37,8 @@ Open-Meteo API data are attributed under CC BY4.0; see [DATA_ACCESS.md](DATA_ACC
 ## Reserved NOAA validation extension
 
 The 14 December 2026 extension evaluates frozen models at five additional NOAA sites and the original-site diagnostic. It reports no significant public-versus-client continuation benefit for temperature/RH, and quarantines unverifiable rainfall. See [protocol, full results and reproduction instructions](Benedict_eksperimen/validasi_noaa_20261214/README.md). Original v1.0.0 results are unchanged.
+
+
+## Public-gauge rainfall validation — 15 December 2026
+
+A separate follow-up evaluates 30 frozen B-fold checkpoints against five quality-screened NEA rainfall gauges, with 53–58 valid daily targets each. Pooled public-versus-client continuation has 1.66% lower mean window-MAE, but the individual 95% interval spans zero and Holm-adjusted p=1; the benefit is not statistically established. The public artifact reproduces all 275 valid target sums and stored-prediction metrics without MSS or BMKG exports. See [protocol, source checks, complete results and frozen public artifact](Benedict_eksperimen/validasi_hujan_publik_20261215/README.md).
