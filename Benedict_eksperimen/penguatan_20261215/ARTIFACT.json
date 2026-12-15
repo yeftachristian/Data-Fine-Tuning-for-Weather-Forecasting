@@ -1,0 +1,15 @@
+{
+  "file": "artifacts/expanded-validation-v1.zip",
+  "bytes": 26167748,
+  "sha256": "97b9b1ec3dcfa9a3aff0a2e7f13167b7776865e619b1044aa2457abe4ae8a406",
+  "git_blob_sha1": "43376cae5c2271e59eec44c1131df55af6de286b",
+  "extract_at": "repository root",
+  "excludes": [
+    "BMKG raw/derived/per-window data and per-origin losses",
+    "MSS exports",
+    "ExtraTrees fitted object (regenerate from original grid)",
+    "manuscripts",
+    "publisher PDFs",
+    "credentials"
+  ]
+}

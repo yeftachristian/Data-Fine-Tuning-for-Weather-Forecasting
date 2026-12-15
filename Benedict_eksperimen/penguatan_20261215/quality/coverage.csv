@@ -1,0 +1,9 @@
+station,name,country,records,valid_6h,conflicting_intervals,moved,consistency_comparisons,consistency_agreement,source_eligible,valid_dates,strict_dates,quarter_counts,station_eligible,heavy50,heavy100,maximum_mm,grid_latitude,grid_longitude
+48601099999,PENANG INTL,MY,34034,505,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,5.25,100.5
+48657099999,KUANTAN,MY,19535,1305,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,3.75,103.25
+96413099999,KUCHING INTL,MY,34058,1136,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,1.5,110.25
+96471099999,KOTA KINABALU INTL,MY,34476,1303,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,5.75,116.0
+48565099999,PHUKET INTL,TH,39938,9,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,8.25,98.5
+48456099999,BANGKOK INTL / DON MUEANG INTL,TH,32588,30,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,14.0,100.5
+48327099999,CHIANG MAI INTL,TH,39610,18,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,18.75,99.0
+98753099999,FRANCISCO BANGOY INTL,RP,18639,180,0,False,0,,False,0,0,"{""1"": 0, ""2"": 0, ""3"": 0, ""4"": 0}",False,0,0,,7.25,125.75

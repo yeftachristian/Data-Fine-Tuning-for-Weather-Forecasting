@@ -1,0 +1,9 @@
+station,name,region,hourly_records,conflicting_duplicates,moved,consistency_comparisons,consistency_agreement,source_eligible,valid_dates,all_precip_dates,cold_or_missing_temperature_days,quarter_counts,station_eligible,heavy50,heavy100,maximum_mm,grid_latitude,grid_longitude,input_days_below15
+21515,Hilo 5 S,HI,25900,0,False,985,1.0,True,642,797,155,"{""1"": 132, ""2"": 108, ""3"": 199, ""4"": 203}",True,28,10,268.3,19.5,-155.0,0
+92826,Everglades City 5 NE,FL,25897,0,False,883,1.0,True,666,699,33,"{""1"": 93, ""2"": 169, ""3"": 237, ""4"": 167}",True,9,0,98.3,26.0,-81.25,40
+92827,Sebring 23 SSE,FL,25904,0,False,1071,1.0,True,789,880,91,"{""1"": 133, ""2"": 172, ""3"": 271, ""4"": 213}",True,8,2,142.2,27.25,-81.25,70
+53960,Lafayette 13 SE,LA,25904,0,False,1075,1.0,True,790,881,91,"{""1"": 147, ""2"": 175, ""3"": 261, ""4"": 207}",True,14,4,157.4,30.0,-91.75,151
+63869,Fairhope 3 NE,AL,25642,0,False,1041,1.0,True,523,859,336,"{""1"": 128, ""2"": 138, ""3"": 125, ""4"": 132}",True,10,2,129.1,30.5,-87.75,171
+12987,Edinburg 17 NNE,TX,25903,0,False,928,1.0,True,716,742,26,"{""1"": 169, ""2"": 178, ""3"": 200, ""4"": 169}",True,4,0,72.0,26.5,-98.0,66
+23906,Port Aransas 32 NNE,TX,25902,0,False,1066,1.0,True,776,876,100,"{""1"": 145, ""2"": 171, ""3"": 231, ""4"": 229}",True,12,0,94.80000000000001,28.25,-97.0,90
+63856,Brunswick 23 S,GA,25902,0,False,979,1.0,True,744,787,43,"{""1"": 143, ""2"": 177, ""3"": 255, ""4"": 169}",True,11,1,129.7,30.75,-81.5,170

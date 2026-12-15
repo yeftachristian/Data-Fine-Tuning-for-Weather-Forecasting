@@ -1,0 +1,98 @@
+{
+  "seed": 43,
+  "method": "FL-publicMatched",
+  "device": "CPU",
+  "unique_windows": 8454,
+  "unique_dates": 1409,
+  "matches_public_t0_histogram": true,
+  "total_updates": 2660,
+  "examples_presented": 170240,
+  "selection": "final fixed-budget weights",
+  "validation_threshold": 0.52,
+  "history": [
+    {
+      "step": 133,
+      "validation_loss": 0.3155006109313845
+    },
+    {
+      "step": 266,
+      "validation_loss": 0.31671459051784756
+    },
+    {
+      "step": 399,
+      "validation_loss": 0.32051105316997464
+    },
+    {
+      "step": 532,
+      "validation_loss": 0.3199607077209361
+    },
+    {
+      "step": 665,
+      "validation_loss": 0.32197957844530956
+    },
+    {
+      "step": 798,
+      "validation_loss": 0.32096016196828575
+    },
+    {
+      "step": 931,
+      "validation_loss": 0.32128571853296106
+    },
+    {
+      "step": 1064,
+      "validation_loss": 0.3220628236675037
+    },
+    {
+      "step": 1197,
+      "validation_loss": 0.3209737348249793
+    },
+    {
+      "step": 1330,
+      "validation_loss": 0.3211628875792443
+    },
+    {
+      "step": 1463,
+      "validation_loss": 0.3194802082574066
+    },
+    {
+      "step": 1596,
+      "validation_loss": 0.3192459895260061
+    },
+    {
+      "step": 1729,
+      "validation_loss": 0.3181402137992372
+    },
+    {
+      "step": 1862,
+      "validation_loss": 0.31873079409641897
+    },
+    {
+      "step": 1995,
+      "validation_loss": 0.31775759102662776
+    },
+    {
+      "step": 2128,
+      "validation_loss": 0.3191493185761735
+    },
+    {
+      "step": 2261,
+      "validation_loss": 0.31696773778008114
+    },
+    {
+      "step": 2394,
+      "validation_loss": 0.3163909151142676
+    },
+    {
+      "step": 2527,
+      "validation_loss": 0.31593303980746346
+    },
+    {
+      "step": 2660,
+      "validation_loss": 0.3168134700585021
+    }
+  ],
+  "time_s": 3116.7376073999985,
+  "torch": "2.15.0+cpu",
+  "script_sha256": "45a05a343b4d0e9b435febf345b17925c01698e58112efafbc7f0bd36bb1fdda",
+  "checkpoint_sha256": "0b0986483a48fa8763ea92f7da1bd0f738ffe5e534204b54c88dd25eb84f8923"
+}

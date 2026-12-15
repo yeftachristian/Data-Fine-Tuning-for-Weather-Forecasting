@@ -1,0 +1,14 @@
+{
+  "created_utc": "2026-12-15T09:44:06.909343+00:00",
+  "reason": "Ensure additional matched-window public/client source contrast is paired on CPU, avoiding CPU/GPU random-number/device differences. Original45-test frozen-model family unchanged. No expanded forecast comparisons inspected before amendment.",
+  "original_protocol_sha256": "229bbfb5eb8447493e3948d0d5eba653c7e21f3d3bdc56e9c75b6bc9481b90f9",
+  "uscrn_protocol_sha256": "6b4d0ea4ff0372e55be4cdfae91213a006e80cb3bbec058dd13a3923a34ed2d5",
+  "design": "Train additional five FL-publicMatched arms on CPU from same frozen FL parents as completed FL-clientMatched. Public has all8454 windows sorted by t0 stable; matched clients already grouped by same t0 counts. Identical8454 unique-window counts, exact t0 histograms, batch-date schedule, fixed2660updates,batch64,originalBpw,AdamW1e-4/decay.001,seed+1000. Final weights, no station fitting or tuning. OriginalGPU-public versus CPU-clientMatched remains diagnostic with deviceconfounding; strongest matched-source comparison uses two CPU arms. No claim of pure windowcount causal mechanism.",
+  "completed_client_hashes": {
+    "s42_FL-clientMatched.pt": "1dec6e5c826c79d427d870a538853bb13d9717a2f5c64f1f18afeb8c4a49b6a9",
+    "s43_FL-clientMatched.pt": "abbce6366001704de370ed718866e907658872b1b2ddd7d04d2935e844aa04cf",
+    "s44_FL-clientMatched.pt": "0d3f9351f1d96dfbe07b95b5814c591245b65093824d354ef46f44cfd572fd4a",
+    "s45_FL-clientMatched.pt": "8482f88a430ae40d6d658362b657276ecb8531f3ef32bcd30146a38a30ff13c8",
+    "s46_FL-clientMatched.pt": "1e69ab0e126dcfcdde4c2b3e359a1ec53d669d42bfbc871b5fb0f6c9a77b946c"
+  }
+}

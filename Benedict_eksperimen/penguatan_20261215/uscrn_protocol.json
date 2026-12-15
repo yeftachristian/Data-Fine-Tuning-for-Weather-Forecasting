@@ -1,0 +1,146 @@
+{
+  "created_utc": "2026-12-15T09:35:04.903641+00:00",
+  "design": "Separate historical USCRN geographic stress test fixed after eight Asian ISD sites failed complete6h/source-consistency coverage, before any new model outcomes. Preserve failed screen and original protocol; no substitution or merging into its45-test family. Earlier NEA/NOAA/A-B-C outcomes known. Not prospective/external preregistration.",
+  "stations": [
+    {
+      "id": "21515",
+      "filename": "HI_Hilo_5_S",
+      "name": "Hilo 5 S",
+      "region": "HI",
+      "latitude": 19.64,
+      "longitude": -155.08
+    },
+    {
+      "id": "92826",
+      "filename": "FL_Everglades_City_5_NE",
+      "name": "Everglades City 5 NE",
+      "region": "FL",
+      "latitude": 25.89,
+      "longitude": -81.31
+    },
+    {
+      "id": "92827",
+      "filename": "FL_Sebring_23_SSE",
+      "name": "Sebring 23 SSE",
+      "region": "FL",
+      "latitude": 27.15,
+      "longitude": -81.36
+    },
+    {
+      "id": "53960",
+      "filename": "LA_Lafayette_13_SE",
+      "name": "Lafayette 13 SE",
+      "region": "LA",
+      "latitude": 30.09,
+      "longitude": -91.87
+    },
+    {
+      "id": "63869",
+      "filename": "AL_Fairhope_3_NE",
+      "name": "Fairhope 3 NE",
+      "region": "AL",
+      "latitude": 30.54,
+      "longitude": -87.87
+    },
+    {
+      "id": "12987",
+      "filename": "TX_Edinburg_17_NNE",
+      "name": "Edinburg 17 NNE",
+      "region": "TX",
+      "latitude": 26.52,
+      "longitude": -98.06
+    },
+    {
+      "id": "23906",
+      "filename": "TX_Port_Aransas_32_NNE",
+      "name": "Port Aransas 32 NNE",
+      "region": "TX",
+      "latitude": 28.3,
+      "longitude": -96.82
+    },
+    {
+      "id": "63856",
+      "filename": "GA_Brunswick_23_S",
+      "name": "Brunswick 23 S",
+      "region": "GA",
+      "latitude": 30.8,
+      "longitude": -81.45
+    }
+  ],
+  "start": "2024-07-01",
+  "end": "2026-11-30",
+  "origin_end": "2026-11-24",
+  "context_start": "2024-06-01",
+  "source": "USCRN official hourly02 P_CALC. Provider sets erroneous derivedprecip missing. Use supplied mm directly, no inferred QC flag, no rescaling/clipping. Compare complete local-standard-day sums to daily01 P_DAILY_CALC.",
+  "target_clock": "Exactly24 finite nonnegative hourlyP_CALC amounts ending D01..(D+1)00UTC = original(D07,D+107]UTC+7. Require24valid T_HR_AVG and all>0C for primary nonfreezing-rain proxy, phase not instrument-confirmed; all-liquid-equivalent precipitation sensitivity has no temperaturegate. UTC+7 clock and dayofyear retained globally rather than relabeling by localday; this is a geographic/time-of-day-support stress test, not local operational forecast.",
+  "quality": "Fixed WBAN and no coordinate change>0.05degree. Exact-hour timestamps. Conflicting duplicate depths make hourmissing. No filling targetbins/zeroingmissing. PerlocalLST civil day interpret midnighttimestamp as precedingday hour; exactly24hour sums required. Compare to daily01 within0.2mm; failing comparison invalidates associated hourly intervals. Source eligibility>=180 complete localdaycomparisons,>=95percent agreement, no coordinate move. Primary source does not require independentnetwork crosscheck; same-provider consistency only.",
+  "eligibility": ">=365 valid primarytargetdates,>=365 pairedorigins, >=60 validtargets percalendarquarter pooledoveryears. Pool equalavailablegauge weights perorigin,>=4eligible sites and>=4ERA5cells; no countryindependenceclaim. Report all8 includingfails, no replacements.",
+  "input": "Source-pinned ERA5 at frozen coordinates 2024-06-01..2026-12-01; original D.aggregate UTC+7,window30,original Bscaler. Transferinput physicalchecks T[-60,60],RH[0,100],rain>=0, preserving finite cool temperatures as real extrapolation; never clip to trainingrange or forwardfill temps merely because outside Batam15..40. Report scaled-range violations and temperature<15 perwindow. This QC difference from oldtropicalarchive is deliberate and prespecified; raw and strict-original15..40-support subsets descriptive.",
+  "models": "All 30 original B weights frozen, original scaler and validation occurrence thresholds; ridge alpha100 refit only to original grid training. No new station target fitting.",
+  "checkpoint_sha256": {
+    "s42_CL-clientFT.pt": "60815b9e3e096608edc90cd971af91f57799573493c29d2952c8627d9ac3eeca",
+    "s42_CL-publicFT.pt": "b14dd5460cc215716a8b6d870b54c088df5d5b707daea9e4938476dac92e8e81",
+    "s42_CL.pt": "c3d4f158e2d14af364108278527c7097713fb09de93d7b55c4872a0b5726d6a2",
+    "s42_FL-clientFT.pt": "07c514362e3417ffd05f6f4b2d95aa2039f2554e32f9f4e674ce409ddd1f43aa",
+    "s42_FL-publicFT.pt": "f08468793bfbec474b9fbfd0f6122dcd353ebc035a1b8cde84d37e130250c096",
+    "s42_FL.pt": "cf8fa9683a80d7dc0fa120a1ffa6abd894382bbd7d4378ae9c8f505c571b1819",
+    "s43_CL-clientFT.pt": "3e83fa358e891b9b7e8a2f374d518ecde1e6e3cfa6fd615b4a6cc525a0aa4d1e",
+    "s43_CL-publicFT.pt": "7bf751d9669512678df2d3e88afaffbd054fcbc2a95f008e8e32faa09138160f",
+    "s43_CL.pt": "e49c671a475e2e6b2ee26ee7ba597878bfc006551643b665091621fa3aed2ee8",
+    "s43_FL-clientFT.pt": "1fbb9de00dbd86486033e903ac8d490d467402c5dc14faa7596d8bfe0c0cbf97",
+    "s43_FL-publicFT.pt": "7b59fff668462d807b9f4f00dcca6f1e24ddc3b36d3b7910a6c4b48846fb0d54",
+    "s43_FL.pt": "98004e06c6de974ef77462a9e9313b907590b8d0212b23e3681860f6b698745f",
+    "s44_CL-clientFT.pt": "2afcf83bea38d6fc1bd852548a569800c52791eb8f01c30750d9babd0f936171",
+    "s44_CL-publicFT.pt": "bae0159b65fbba956c1f5cb0f27c4be980cfee853a6764ca6197f4d08bd4351f",
+    "s44_CL.pt": "bcf6c059899381263bd1a0541e0aba110064740894fc934ed87227d7f8f1401e",
+    "s44_FL-clientFT.pt": "9719f6dc191f9f7df3c49a0fb2d491c919ee3630dd5e1300e83ad2210fd9a883",
+    "s44_FL-publicFT.pt": "cbee35cb39608750be390854b5f35a267f2d197d38d3b63f2bad48ab6a6c01c0",
+    "s44_FL.pt": "f44450977c8fdc76b4737ead5ec096bcc50344ba81bb86382dcb84d579136282",
+    "s45_CL-clientFT.pt": "0a8a80546afd15adffd430c41f22132626a3695d5618d5f88043853fffbb6ff6",
+    "s45_CL-publicFT.pt": "c10fd312961a7d161928e726d85497d5daaee33b8b1fed7d6624e2e41b424185",
+    "s45_CL.pt": "315a1e48470f8469b618e0b94201147c09709ba6bf89b0ed4b790d3d133e1718",
+    "s45_FL-clientFT.pt": "2f17dbd7fa96e3387d7dd9414a69e97edfc5be903707de98a277638250f5e63f",
+    "s45_FL-publicFT.pt": "c618d3f7841f0bed5f74d7fd4846c6d433bdb06ab8f3943dd28aa2a6b2f99147",
+    "s45_FL.pt": "84e020f97eecb07660404067b4151c0d311abb8068c49f2a4120704d48a1c3f8",
+    "s46_CL-clientFT.pt": "4db51ae7df58fdf5e8cd575f0f745d7bb8c41bee66d72fa847feb957881c9037",
+    "s46_CL-publicFT.pt": "4421bd4cf12ede082386dcc615b60d24bbb4a1ca720a82cb5c6aa1593bf203ff",
+    "s46_CL.pt": "3378163f0717a18d4e84bd41ddf213fdde49e087196322987b4eea501d255e48",
+    "s46_FL-clientFT.pt": "6f26655b2e842a7f09f17f2d2c4e09ecb92cd19edb5dd7ba31a0edaeee373710",
+    "s46_FL-publicFT.pt": "b043f85d582346b1db4394bcf12962d2879f74c290457e74790bfaa524862a09",
+    "s46_FL.pt": "9baad2f3b1209e97d104de5b31e09b142bf6ace51f54bb6f76ef3cb8c739ac32"
+  },
+  "contrasts": [
+    [
+      "FL-publicFT",
+      "FL-clientFT"
+    ],
+    [
+      "CL-publicFT",
+      "CL-clientFT"
+    ],
+    [
+      "FL-publicFT",
+      "Ridge"
+    ],
+    [
+      "FL-publicFT",
+      "FL"
+    ],
+    [
+      "FL-publicFT",
+      "ExtraTrees"
+    ]
+  ],
+  "statistics": "Holm family5contrasts x(8stations+pool)=45 fixed. Loss average availableleads thenseeds thengauges perorigin; dates samplingunit. Primary BartlettHAC lag13, DM-HLN h7, movingblock bootstrap5000draws block28. Negative benefit requires Holm p<.05, individualCIupper<0 and>=4/5seedwins. Missing/ineligible hypotheses p1. Blocks14/56, HAC6/27, strictQC and leave-one-site-out descriptive. Seasonal quarterly effects and individualCIs descriptive; no selecting favorable subsets.",
+  "baseline": "ExtraTreesRegressor multioutput21regression+7binary targets. Fixed n_estimators256,min_samples_leaf5,max_features1.0,random_state20261215,n_jobs2; original B train only, scaler unchanged. No validation/test hyperparameter search. Class-score clip0..1; occurrence threshold chosen only original B validation. Primary new baseline comparison rainonly.",
+  "mechanism_control": "Additional FL-clientMatched continuation: subset original client windows to exactly original public window count, sample withoutreplacement and match original public origin calendar-month counts whenever available (deterministic seed+1000); frozen public arm reused. Same total updates, batch64, AdamW1e-4/decay.001,pw from original train, finalweights. Five seeds42-46, no station targets. Compare with original public/client/parent on originalB and all fixed external sites. Secondary diagnostic, no new confirmatory claims on originalB, outcomes known. This controls windowcount/calendar-month exposure, not unique meteorological content or complete geographic confounding.",
+  "heavy_rain": ">=50mm/day and>=100mm/day fixed. Counts unique stationdates and calendar dates, avoid claiming overlappingleads independent. Perlead MAE/bias and contingency for deterministic amount>=threshold; POD/FAR/CSI/HSS descriptive. No learnedheavythreshold or warning/calibration claim. Occurrence>=1mm scores/Brier raw uncalibrated frozen probabilities plus train-only climatology; reliability diagnostics cannot certify deployment.",
+  "sensitivities": "All liquid-equivalentprecip targets; original tropical15..40C input-support subset; bootstrapblocks14/56, HAC6/27,leave-one-gauge-out and quarterlyeffects. Descriptive, never selectfavorable subset. PrimaryBartlettlag13/bootstrap28 unchanged.",
+  "reporting": "Explicitly separate USCRN stress test from regional NEA and failedISDcoverage. Regional and transoceanic transfer differ, sameproviderQC not independentcalibration,reanalysis mayassimilate observations. Precipphase screened bytemperatureonly. No warningdeployment oralgorithmnovelty guaranteed. Model and threshold fitting remainoriginaltraining/validationonly.",
+  "source_urls": [
+    "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/README.txt",
+    "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/README.txt",
+    "https://www.ncei.noaa.gov/pub/data/uscrn/products/stations.tsv",
+    "https://www.ncei.noaa.gov/access/metadata/landing-page/bin/iso?id=gov.noaa.ncdc%3AC00546"
+  ]
+}

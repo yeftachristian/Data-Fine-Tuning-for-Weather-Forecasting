@@ -1,0 +1,8 @@
+{
+  "primary_DM_HLN_Bartlett13_pvalues_verified": 45,
+  "secondary_HAC_pvalues_verified": 108,
+  "secondary_rows_corrected": 104,
+  "correction": "Sensitivity generation omitted the lag argument and repeated primary lag13. Recomputed lags6/27 directly from unchanged stored origin losses. Primary comparisons, model predictions, targets and bootstrap intervals unchanged.",
+  "current_evaluation_source_sha256": "e6414e691bfa001b7fbd9c8567cdd3b2fc1a6279165572cb492f19195973b510",
+  "executed_evaluation_source_sha256": "d50f81b83c3aa90f7637c6849fafa87317e671ece9ee695c5dfc080672a8e7e4"
+}

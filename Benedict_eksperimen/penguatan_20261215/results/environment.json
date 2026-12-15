@@ -1,0 +1,22 @@
+{
+  "completed_utc": "2026-12-15T09:45:36.500434+00:00",
+  "torch": "2.15.0+cpu",
+  "numpy": "2.3.5",
+  "pandas": "3.0.1",
+  "sklearn": "1.10.0",
+  "device": "CPU",
+  "new_neural_training": "Five matched client-continuation arms only; all original models frozen",
+  "script_sha256": "d50f81b83c3aa90f7637c6849fafa87317e671ece9ee695c5dfc080672a8e7e4",
+  "protocol_sha256": "6b4d0ea4ff0372e55be4cdfae91213a006e80cb3bbec058dd13a3923a34ed2d5",
+  "extra_threshold": 0.75,
+  "eligible_USCRN": [
+    "21515",
+    "92826",
+    "92827",
+    "53960",
+    "63869",
+    "12987",
+    "23906",
+    "63856"
+  ]
+}

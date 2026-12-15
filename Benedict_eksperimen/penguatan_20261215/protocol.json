@@ -1,0 +1,146 @@
+{
+  "created_utc": "2026-12-15T09:28:52.687945+00:00",
+  "design": "Follow-up expansion after previous A/B/C, NOAA T/RH and NEA outcomes known; fixed before retrieval/scoring of these station records. Historical out-of-location, post-original-validation period, not prospective or externally preregistered.",
+  "stations": [
+    {
+      "id": "48601099999",
+      "name": "PENANG INTL",
+      "country": "MY",
+      "latitude": 5.297,
+      "longitude": 100.277,
+      "icao": "WMKP"
+    },
+    {
+      "id": "48657099999",
+      "name": "KUANTAN",
+      "country": "MY",
+      "latitude": 3.775,
+      "longitude": 103.209,
+      "icao": "WMKD"
+    },
+    {
+      "id": "96413099999",
+      "name": "KUCHING INTL",
+      "country": "MY",
+      "latitude": 1.485,
+      "longitude": 110.347,
+      "icao": "WBGG"
+    },
+    {
+      "id": "96471099999",
+      "name": "KOTA KINABALU INTL",
+      "country": "MY",
+      "latitude": 5.937,
+      "longitude": 116.051,
+      "icao": "WBKK"
+    },
+    {
+      "id": "48565099999",
+      "name": "PHUKET INTL",
+      "country": "TH",
+      "latitude": 8.113,
+      "longitude": 98.317,
+      "icao": "VTSP"
+    },
+    {
+      "id": "48456099999",
+      "name": "BANGKOK INTL / DON MUEANG INTL",
+      "country": "TH",
+      "latitude": 13.913,
+      "longitude": 100.607,
+      "icao": "VTBD"
+    },
+    {
+      "id": "48327099999",
+      "name": "CHIANG MAI INTL",
+      "country": "TH",
+      "latitude": 18.767,
+      "longitude": 98.963,
+      "icao": "VTCC"
+    },
+    {
+      "id": "98753099999",
+      "name": "FRANCISCO BANGOY INTL",
+      "country": "RP",
+      "latitude": 7.126,
+      "longitude": 125.646,
+      "icao": "RPMD"
+    }
+  ],
+  "selection": "Eight named tropical/monsoonal airports fixed by geography/official metadata across Malaysia, Thailand and Philippines. No replacements on quality, coverage or forecast outcomes.",
+  "start": "2024-07-01",
+  "end": "2025-08-23",
+  "context_start": "2024-06-01",
+  "origin_end": "2025-08-17",
+  "archive_end_reason": "NOAA ISD updates ended 2025-08-24; final target requires next-day00 endpoint. Start is after original B validation ending 2024-06-15.",
+  "models": "All 30 original B weights frozen, original scaler and validation occurrence thresholds; ridge alpha100 refit only to original grid training. No new station target fitting.",
+  "checkpoint_sha256": {
+    "s42_CL-clientFT.pt": "60815b9e3e096608edc90cd971af91f57799573493c29d2952c8627d9ac3eeca",
+    "s42_CL-publicFT.pt": "b14dd5460cc215716a8b6d870b54c088df5d5b707daea9e4938476dac92e8e81",
+    "s42_CL.pt": "c3d4f158e2d14af364108278527c7097713fb09de93d7b55c4872a0b5726d6a2",
+    "s42_FL-clientFT.pt": "07c514362e3417ffd05f6f4b2d95aa2039f2554e32f9f4e674ce409ddd1f43aa",
+    "s42_FL-publicFT.pt": "f08468793bfbec474b9fbfd0f6122dcd353ebc035a1b8cde84d37e130250c096",
+    "s42_FL.pt": "cf8fa9683a80d7dc0fa120a1ffa6abd894382bbd7d4378ae9c8f505c571b1819",
+    "s43_CL-clientFT.pt": "3e83fa358e891b9b7e8a2f374d518ecde1e6e3cfa6fd615b4a6cc525a0aa4d1e",
+    "s43_CL-publicFT.pt": "7bf751d9669512678df2d3e88afaffbd054fcbc2a95f008e8e32faa09138160f",
+    "s43_CL.pt": "e49c671a475e2e6b2ee26ee7ba597878bfc006551643b665091621fa3aed2ee8",
+    "s43_FL-clientFT.pt": "1fbb9de00dbd86486033e903ac8d490d467402c5dc14faa7596d8bfe0c0cbf97",
+    "s43_FL-publicFT.pt": "7b59fff668462d807b9f4f00dcca6f1e24ddc3b36d3b7910a6c4b48846fb0d54",
+    "s43_FL.pt": "98004e06c6de974ef77462a9e9313b907590b8d0212b23e3681860f6b698745f",
+    "s44_CL-clientFT.pt": "2afcf83bea38d6fc1bd852548a569800c52791eb8f01c30750d9babd0f936171",
+    "s44_CL-publicFT.pt": "bae0159b65fbba956c1f5cb0f27c4be980cfee853a6764ca6197f4d08bd4351f",
+    "s44_CL.pt": "bcf6c059899381263bd1a0541e0aba110064740894fc934ed87227d7f8f1401e",
+    "s44_FL-clientFT.pt": "9719f6dc191f9f7df3c49a0fb2d491c919ee3630dd5e1300e83ad2210fd9a883",
+    "s44_FL-publicFT.pt": "cbee35cb39608750be390854b5f35a267f2d197d38d3b63f2bad48ab6a6c01c0",
+    "s44_FL.pt": "f44450977c8fdc76b4737ead5ec096bcc50344ba81bb86382dcb84d579136282",
+    "s45_CL-clientFT.pt": "0a8a80546afd15adffd430c41f22132626a3695d5618d5f88043853fffbb6ff6",
+    "s45_CL-publicFT.pt": "c10fd312961a7d161928e726d85497d5daaee33b8b1fed7d6624e2e41b424185",
+    "s45_CL.pt": "315a1e48470f8469b618e0b94201147c09709ba6bf89b0ed4b790d3d133e1718",
+    "s45_FL-clientFT.pt": "2f17dbd7fa96e3387d7dd9414a69e97edfc5be903707de98a277638250f5e63f",
+    "s45_FL-publicFT.pt": "c618d3f7841f0bed5f74d7fd4846c6d433bdb06ab8f3943dd28aa2a6b2f99147",
+    "s45_FL.pt": "84e020f97eecb07660404067b4151c0d311abb8068c49f2a4120704d48a1c3f8",
+    "s46_CL-clientFT.pt": "4db51ae7df58fdf5e8cd575f0f745d7bb8c41bee66d72fa847feb957881c9037",
+    "s46_CL-publicFT.pt": "4421bd4cf12ede082386dcc615b60d24bbb4a1ca720a82cb5c6aa1593bf203ff",
+    "s46_CL.pt": "3378163f0717a18d4e84bd41ddf213fdde49e087196322987b4eea501d255e48",
+    "s46_FL-clientFT.pt": "6f26655b2e842a7f09f17f2d2c4e09ecb92cd19edb5dd7ba31a0edaeee373710",
+    "s46_FL-publicFT.pt": "b043f85d582346b1db4394bcf12962d2879f74c290457e74790bfaa524862a09",
+    "s46_FL.pt": "9baad2f3b1209e97d104de5b31e09b142bf6ace51f54bb6f76ef3cb8c739ac32"
+  },
+  "rain_clock": "LabelD is (D00,D+100] UTC = (D07,D+107] UTC+7. Sum four non-overlapping six-hour AA1-AA4 records ending D06,D12,D18,(D+1)00. Exact timestamps only, no rounding, no partial sums or missing-as-zero.",
+  "data_quality": "Full ISD CSV preserves period and QC flags. Precip depth integer tenths mm, 9999 missing; period must6hours; accepted QC0/1/4/5 only. Reject condition1/3/4/5/6/7/8/E/I/J; condition2 trace accepted only with zero depth; condition9/blank means unspecified condition, not a substitute for missing depth. Conflicting valid duplicate same-end same-duration depths invalidate that interval. Require metadata coordinates within0.05degree of frozen station; a move quarantines source. No upper clipping/rescaling. Diagnostic strictQC1/5, trace upper0.1mm, and exact12/24h consistency checks.",
+  "source_check": "Compare eligible directly reported12/24h totals at exact six-hour endpoints to corresponding complete nonoverlapping6h sums, tolerance0.4mm. A discrepancy invalidates intersecting targetdays. Require>=30 comparisons and>=90percent agreement per source; do not choose a clock or scale by model errors.",
+  "eligibility": "Source gate plus>=180 valid unique targetdays,>=180 paired originlosses, >=30 valid targetdays in each calendar quarter Q1-Q4 (years pooled). All failures reported without substitution. Pool available eligible gauges equally per origin; primary cross-region pool requires>=4 gauges, >=3countries and>=4unique ERA5 cells; otherwise descriptive pool and missing p1.",
+  "contrasts": [
+    [
+      "FL-publicFT",
+      "FL-clientFT"
+    ],
+    [
+      "CL-publicFT",
+      "CL-clientFT"
+    ],
+    [
+      "FL-publicFT",
+      "Ridge"
+    ],
+    [
+      "FL-publicFT",
+      "FL"
+    ],
+    [
+      "FL-publicFT",
+      "ExtraTrees"
+    ]
+  ],
+  "statistics": "Holm family5contrasts x(8stations+pool)=45 fixed. Loss average availableleads thenseeds thengauges perorigin; dates samplingunit. Primary BartlettHAC lag13, DM-HLN h7, movingblock bootstrap5000draws block28. Negative benefit requires Holm p<.05, individualCIupper<0 and>=4/5seedwins. Missing/ineligible hypotheses p1. Blocks14/56, HAC6/27, strictQC and leave-one-site-out descriptive. Seasonal quarterly effects and individualCIs descriptive; no selecting favorable subsets.",
+  "baseline": "ExtraTreesRegressor multioutput21regression+7binary targets. Fixed n_estimators256,min_samples_leaf5,max_features1.0,random_state20261215,n_jobs2; original B train only, scaler unchanged. No validation/test hyperparameter search. Class-score clip0..1; occurrence threshold chosen only original B validation. Primary new baseline comparison rainonly.",
+  "mechanism_control": "Additional FL-clientMatched continuation: subset original client windows to exactly original public window count, sample withoutreplacement and match original public origin calendar-month counts whenever available (deterministic seed+1000); frozen public arm reused. Same total updates, batch64, AdamW1e-4/decay.001,pw from original train, finalweights. Five seeds42-46, no station targets. Compare with original public/client/parent on originalB and all fixed external sites. Secondary diagnostic, no new confirmatory claims on originalB, outcomes known. This controls windowcount/calendar-month exposure, not unique meteorological content or complete geographic confounding.",
+  "heavy_rain": ">=50mm/day and>=100mm/day fixed. Counts unique stationdates and calendar dates, avoid claiming overlappingleads independent. Perlead MAE/bias and contingency for deterministic amount>=threshold; POD/FAR/CSI/HSS descriptive. No learnedheavythreshold or warning/calibration claim. Occurrence>=1mm scores/Brier raw uncalibrated frozen probabilities plus train-only climatology; reliability diagnostics cannot certify deployment.",
+  "source_urls": [
+    "https://noaa-global-hourly-pds.s3.amazonaws.com/{year}/{id}.csv",
+    "https://noaa-isd-pds.s3.amazonaws.com/isd-history.csv",
+    "https://noaaisd.blob.core.windows.net/noaa-isd/pub/data/noaa/isd-format-document.pdf",
+    "https://www.nesdis.noaa.gov/news/service-location-change-integrated-surface-data-global-hourly"
+  ],
+  "reporting": "Keep original 18-test NEA study separate; do not merge testing families after seeing results or claim this expansion was unknown-outcome original preregistration. Retain null/degraded results; no guarantee of significance or newalgorithm. More sites may still share assimilated observations/reanalysis. All earlier weights/results remain immutable."
+}

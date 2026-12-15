@@ -1,0 +1,40 @@
+{
+  "protocol_sha256": "6b4d0ea4ff0372e55be4cdfae91213a006e80cb3bbec058dd13a3923a34ed2d5",
+  "primary_target_sums_recomputed": 5646,
+  "local_day_consistency_checks": 8028,
+  "excluded_malformed_hourly_lines": 5,
+  "metric_scalar_checks": 3080,
+  "event_contingency_checks": 770,
+  "primary_effects_and_Holm_checks": 45,
+  "bootstrap_interval_checks": 48,
+  "matched_pair_effect_checks": 17,
+  "matched_control_seeds_checked": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "datasets_available": [
+    "USCRN",
+    "NEA",
+    "BMKG"
+  ],
+  "public_only": false,
+  "script_sha256": "1ca2b1787c99313397613d9b89de30c2dadec082c616909458b8c1bc749bbc50",
+  "result_hashes": {
+    "comparisons.csv": "9537065c831cc396c8abc6c2d97586cf22043ee65d65f6be85347fcfcf4135c5",
+    "cpu_paired_comparisons.csv": "6a082df099ab7f9e6020bac33481cf1d5b99dd1420cc919e265c316f63a10a6b",
+    "cpu_paired_seed.csv": "cf4d37b4c953141b92b789b0e785923cf355e8e8a41ea2393f1e46f0f0aa548e",
+    "diagnostic_comparisons.csv": "46cfdf8b54e32584fd3a4b91fbd56bb623cf15726b485911b6a3df1569edf9d4",
+    "heavy_by_lead.csv": "8a55842cc9ec6d4fdc9ea65a0912be37d9e8b13f4e9d29ab6aa3192be04e9575",
+    "input_extrapolation.csv": "67d79c480427b5227bd4d90f2c91b3faea78907fcd037be2a6fb7fdb63727fb0",
+    "leave_one_out.csv": "b909d6ee5e55b56623f3137803d0cf641d6ee36653592810fc034150578820c3",
+    "mae_by_lead.csv": "8ae2ab602f264bd1c0c02578a30ec10fae0500f15c8189af5c5180340bd70fe1",
+    "metrics_seed.csv": "22160b7bce490abbc8606982299c3b7fb242b2b94cb44fe4fb109d85799eb196",
+    "occurrence.csv": "477c62e2561ec18dcbf9404b6483be3fe17b892175b117f2f7f6cd4811c2e70b",
+    "origin_losses.csv": "6a4007375425ef087d6d6140c711c61dbdec99e3768c94112888d4288f5a3c78",
+    "quarterly.csv": "41d32c4a222ba3cde3a0006b41efb9a32bf0faa11cc64fce85b8a9fc21b34089",
+    "sensitivity.csv": "d78714fcdbec2091f3c7c54cb90336dbf09389de6009a28614e93d359678c2e4"
+  }
+}

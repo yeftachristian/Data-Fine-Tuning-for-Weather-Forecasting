@@ -1,0 +1,170 @@
+[
+  {
+    "file": "isd/48601099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/48601099999.csv",
+    "bytes": 8288791,
+    "sha256": "275052d5d66c40787613fb7dc5412a4ad7bdf97ea50a738fcdf45330584ced65",
+    "accessed_utc": "2026-12-15T09:29:24.232341+00:00"
+  },
+  {
+    "file": "isd/48601099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/48601099999.csv",
+    "bytes": 5261370,
+    "sha256": "08b6cb6af84ba82eed28a7fbf42a05104dfa395e34f309a15e3ba86a4cf0be67",
+    "accessed_utc": "2026-12-15T09:29:30.230729+00:00"
+  },
+  {
+    "file": "era5/48601099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.297&longitude=100.277&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 345978,
+    "sha256": "b4955192d82ca08498aafc2b9acbca90d298604230c81668358e96c9c24a06c8",
+    "accessed_utc": "2026-12-15T09:29:26.338431+00:00"
+  },
+  {
+    "file": "isd/48657099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/48657099999.csv",
+    "bytes": 4867635,
+    "sha256": "7d45569ce5754a70177da19545f6149b366d0c6952253065235468b57da5e840",
+    "accessed_utc": "2026-12-15T09:29:30.478919+00:00"
+  },
+  {
+    "file": "isd/48657099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/48657099999.csv",
+    "bytes": 3000813,
+    "sha256": "3e3304e248f8970e953b2066468ebb933065eb7e5692e69f94806e5e5eb313b2",
+    "accessed_utc": "2026-12-15T09:29:33.680564+00:00"
+  },
+  {
+    "file": "era5/48657099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=3.775&longitude=103.209&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 345975,
+    "sha256": "537bf7204fcb39257f54cb321efd90af262e7bbaf4bf4be842ba3361c3074556",
+    "accessed_utc": "2026-12-15T09:29:32.735117+00:00"
+  },
+  {
+    "file": "isd/96413099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/96413099999.csv",
+    "bytes": 8444365,
+    "sha256": "70cc4a769e4229df31a2cf3e04a30b957f5691bca5b3e1881bbb13a21ff469e7",
+    "accessed_utc": "2026-12-15T09:29:37.128825+00:00"
+  },
+  {
+    "file": "isd/96413099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/96413099999.csv",
+    "bytes": 5421339,
+    "sha256": "e4e7410bb1800e168ce5024e4e3b96639e2809aa4f9ffadb58fc1a3697777827",
+    "accessed_utc": "2026-12-15T09:29:37.411238+00:00"
+  },
+  {
+    "file": "era5/96413099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=1.485&longitude=110.347&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 346069,
+    "sha256": "731785f27f42a371fc9c2438c925c400439b51c5ad976600fd05e89835395fc5",
+    "accessed_utc": "2026-12-15T09:29:38.420663+00:00"
+  },
+  {
+    "file": "isd/96471099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/96471099999.csv",
+    "bytes": 8702991,
+    "sha256": "cb512f21c43dd22763148045d391f5a918908ad1f0bbc3b9ba91bcf1633631ec",
+    "accessed_utc": "2026-12-15T09:29:44.678300+00:00"
+  },
+  {
+    "file": "isd/96471099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/96471099999.csv",
+    "bytes": 5513693,
+    "sha256": "67c5f7210d0ec4c052b899cbc905ce0355ab737a05618c39e8aa84c6454b58ce",
+    "accessed_utc": "2026-12-15T09:29:43.971350+00:00"
+  },
+  {
+    "file": "era5/96471099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=5.937&longitude=116.051&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 345980,
+    "sha256": "168fe019e07befcf2257f85957b30c145da2bd724477ffec770125bc696b0639",
+    "accessed_utc": "2026-12-15T09:29:46.720921+00:00"
+  },
+  {
+    "file": "isd/48565099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/48565099999.csv",
+    "bytes": 9014131,
+    "sha256": "26c08dd97f2b90cd57fc9c1081e268e35fa0d55fe6343c232a08cb33352ec64e",
+    "accessed_utc": "2026-12-15T09:29:48.887091+00:00"
+  },
+  {
+    "file": "isd/48565099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/48565099999.csv",
+    "bytes": 6360067,
+    "sha256": "c7b189f20df80b178f722591a3d9658f015f2102ee973c2e01bb4457b45b8318",
+    "accessed_utc": "2026-12-15T09:29:50.689834+00:00"
+  },
+  {
+    "file": "era5/48565099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=8.113&longitude=98.317&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 345964,
+    "sha256": "e811d9838bca11848e63d52a76e30f04c6e8c932e036d52f63e8dab409d83f77",
+    "accessed_utc": "2026-12-15T09:29:49.957935+00:00"
+  },
+  {
+    "file": "isd/48456099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/48456099999.csv",
+    "bytes": 7806217,
+    "sha256": "456b487002d050332df740ab80964c384bc91e7983540611bf9ae15abea20568",
+    "accessed_utc": "2026-12-15T09:30:06.757856+00:00"
+  },
+  {
+    "file": "isd/48456099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/48456099999.csv",
+    "bytes": 5477757,
+    "sha256": "b95807061308f44a86abe0f95f264b152a62e4baecb882de930e3a01049bd423",
+    "accessed_utc": "2026-12-15T09:29:57.590671+00:00"
+  },
+  {
+    "file": "era5/48456099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=13.913&longitude=100.607&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 345962,
+    "sha256": "5d38179331177d5d25533041493f5a2e0f9c1953f4775fd2fbe4c289dc829d73",
+    "accessed_utc": "2026-12-15T09:29:58.722511+00:00"
+  },
+  {
+    "file": "isd/48327099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/48327099999.csv",
+    "bytes": 8822236,
+    "sha256": "cef936ca5d40fc1d4bfd91c018c1995fdd3b45b6fb59bf7d8e3f4d1852a263d7",
+    "accessed_utc": "2026-12-15T09:30:16.328161+00:00"
+  },
+  {
+    "file": "isd/48327099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/48327099999.csv",
+    "bytes": 6248579,
+    "sha256": "587e63294cb86d4079f28cc3b74f53e6d26d310da39ebc4ef4e2239dd23c00bd",
+    "accessed_utc": "2026-12-15T09:30:11.301906+00:00"
+  },
+  {
+    "file": "era5/48327099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=18.767&longitude=98.963&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 346104,
+    "sha256": "b3c14c100efcfbfb90cb9b6a46f80f31b1b9d6754c27bf832a2e4ea340f540df",
+    "accessed_utc": "2026-12-15T09:30:12.339503+00:00"
+  },
+  {
+    "file": "isd/98753099999_2024.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2024/98753099999.csv",
+    "bytes": 4921923,
+    "sha256": "f082c387709c6155f77270d875824a3cace99f0e38437eb607d8f3fcfcd43bf6",
+    "accessed_utc": "2026-12-15T09:30:16.839012+00:00"
+  },
+  {
+    "file": "isd/98753099999_2025.csv",
+    "url": "https://noaa-global-hourly-pds.s3.amazonaws.com/2025/98753099999.csv",
+    "bytes": 3312124,
+    "sha256": "0616b7b1e3b9f19d3a6c4a1d4bedda6c02ae1a4d6ec88c6ee5f4424496083956",
+    "accessed_utc": "2026-12-15T09:30:19.898193+00:00"
+  },
+  {
+    "file": "era5/98753099999.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=7.126&longitude=125.646&start_date=2024-06-01&end_date=2025-08-24&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 345973,
+    "sha256": "41239030d9c510facb101a59abeeceb14c67e5bf14beea9f6dfb3c4fa04ccede",
+    "accessed_utc": "2026-12-15T09:30:18.007242+00:00"
+  }
+]

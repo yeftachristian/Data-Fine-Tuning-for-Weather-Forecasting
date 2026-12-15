@@ -42,3 +42,10 @@ The 14 December 2026 extension evaluates frozen models at five additional NOAA s
 ## Public-gauge rainfall validation — 15 December 2026
 
 A separate follow-up evaluates 30 frozen B-fold checkpoints against five quality-screened NEA rainfall gauges, with 53–58 valid daily targets each. Pooled public-versus-client continuation has 1.66% lower mean window-MAE, but the individual 95% interval spans zero and Holm-adjusted p=1; the benefit is not statistically established. The public artifact reproduces all 275 valid target sums and stored-prediction metrics without MSS or BMKG exports. See [protocol, source checks, complete results and frozen public artifact](Benedict_eksperimen/validasi_hujan_publik_20261215/README.md).
+
+
+## Expanded rainfall validation and matched-origin controls (15 December 2026)
+
+[Expanded validation](Benedict_eksperimen/penguatan_20261215/README.md) adds eight USCRN gauges, eight ERA5 cells, July 2024–November 2026, 5,646 complete nonfreezing station-day targets, a fixed ExtraTrees comparator and ten same-device matched-source continuation arms. Original FL-publicFT/clientFT pooled window-MAE changes by -1.52% (45-test Holm p<0.001); ridge remains better, with FL-publicFT having 3.14% higher loss. Point forecasts miss the 96 gauge-day events at >=50 mm, so no extreme-warning utility is established. The failed Asian ISD coverage screen is retained. This is a separate historical stress test; the earlier NEA null result is unchanged.
+
+The 26 MB public archive contains raw USCRN/ERA5 snapshots, licensed NEA targets, frozen predictions and paired-control weights. Its independent audit passes without MSS or BMKG exports. Restricted BMKG per-window data and losses, manuscripts, publisher PDFs, credentials, and the 118 MB ExtraTrees fitted object are excluded; the fixed tree fit is reproducible from the original public grid training series.

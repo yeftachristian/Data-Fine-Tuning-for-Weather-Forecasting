@@ -1,0 +1,394 @@
+[
+  {
+    "file": "hourly02/21515_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-HI_Hilo_5_S.txt",
+    "bytes": 2143296,
+    "sha256": "639a5236e3628fb3fda2e6f6c029a2d65a16ff0a9b6a0b95eb4b91f48bfe9948",
+    "accessed_utc": "2026-12-15T09:35:41.081443+00:00"
+  },
+  {
+    "file": "daily01/21515_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-HI_Hilo_5_S.txt",
+    "bytes": 79422,
+    "sha256": "1f93855d5ba22c7af45ba4f0af71864ed33af5ba3ec1bda3c3434065bd7e620f",
+    "accessed_utc": "2026-12-15T09:35:38.852500+00:00"
+  },
+  {
+    "file": "hourly02/21515_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-HI_Hilo_5_S.txt",
+    "bytes": 2137440,
+    "sha256": "a35356df88dad4316002e64c657dc915950569e88f342f53b67fc38d429baf1b",
+    "accessed_utc": "2026-12-15T09:35:43.328755+00:00"
+  },
+  {
+    "file": "daily01/21515_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-HI_Hilo_5_S.txt",
+    "bytes": 79205,
+    "sha256": "73576382c325ab40ef04869738a8d72729e6c6265d71d4daebcb6aac585be15d",
+    "accessed_utc": "2026-12-15T09:35:42.387531+00:00"
+  },
+  {
+    "file": "hourly02/21515_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-HI_Hilo_5_S.txt",
+    "bytes": 2039840,
+    "sha256": "58acc598d213ee92b41b9de5d6e17cb5f48caf2b7c387bcc7b8fb034549df330",
+    "accessed_utc": "2026-12-15T09:35:47.197548+00:00"
+  },
+  {
+    "file": "daily01/21515_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-HI_Hilo_5_S.txt",
+    "bytes": 75299,
+    "sha256": "278da99ba0c46304fb7e67fb80fb143ebd7f3205a2f43d8f0de6bdb964e1f840",
+    "accessed_utc": "2026-12-15T09:35:44.766347+00:00"
+  },
+  {
+    "file": "era5/21515.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=19.64&longitude=-155.08&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 702340,
+    "sha256": "cc81a2b13168ea51e755851b94005c1f45e929a0e5d8f7baac1b9f5cc37fd89f",
+    "accessed_utc": "2026-12-15T09:35:46.423756+00:00"
+  },
+  {
+    "file": "hourly02/92826_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-FL_Everglades_City_5_NE.txt",
+    "bytes": 2143296,
+    "sha256": "59e053142b329fca7cef3b0cedde298f5c7bd3369c3d414e917667cf2930dca2",
+    "accessed_utc": "2026-12-15T09:35:49.509826+00:00"
+  },
+  {
+    "file": "daily01/92826_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-FL_Everglades_City_5_NE.txt",
+    "bytes": 79422,
+    "sha256": "0b90137abd0149cc82f1fb5897a816819176099009ecc9e338ccbabdd7bf43d8",
+    "accessed_utc": "2026-12-15T09:35:48.664620+00:00"
+  },
+  {
+    "file": "hourly02/92826_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-FL_Everglades_City_5_NE.txt",
+    "bytes": 2137440,
+    "sha256": "cc8aa749e3d319479f31f3551bce1542af595e901c9d97fd9969a39cd94865c3",
+    "accessed_utc": "2026-12-15T09:35:51.600431+00:00"
+  },
+  {
+    "file": "daily01/92826_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-FL_Everglades_City_5_NE.txt",
+    "bytes": 79205,
+    "sha256": "22191c5803847a2a4585edca60818844b0440a4ebfb2091230c902c9afefc3d1",
+    "accessed_utc": "2026-12-15T09:35:50.883128+00:00"
+  },
+  {
+    "file": "hourly02/92826_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-FL_Everglades_City_5_NE.txt",
+    "bytes": 2038132,
+    "sha256": "ab9fefb620cf005ccced258a4e76b8c4e80b8031dcec5f3cdc9dd953540e28c8",
+    "accessed_utc": "2026-12-15T09:35:53.504179+00:00"
+  },
+  {
+    "file": "daily01/92826_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-FL_Everglades_City_5_NE.txt",
+    "bytes": 75299,
+    "sha256": "637956e2deccd596850d06dd82f1d4d122c9223f4c0123288f043689d94b2abe",
+    "accessed_utc": "2026-12-15T09:35:53.225585+00:00"
+  },
+  {
+    "file": "era5/92826.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=25.89&longitude=-81.31&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 702138,
+    "sha256": "ba53833d62bb95f127b6a3598dbbb58ee1f5f1fd2589233aab85b0816be4bca4",
+    "accessed_utc": "2026-12-15T09:35:54.876176+00:00"
+  },
+  {
+    "file": "hourly02/92827_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-FL_Sebring_23_SSE.txt",
+    "bytes": 2143296,
+    "sha256": "1d112e04fc3ca297bdd911a5a918f9c8c23e8870a384fbdfcc50abbb099f3600",
+    "accessed_utc": "2026-12-15T09:35:56.198690+00:00"
+  },
+  {
+    "file": "daily01/92827_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-FL_Sebring_23_SSE.txt",
+    "bytes": 79422,
+    "sha256": "6a8aebfd71575e5a3606aeece212cc313fcfd04a6e6cee5fc5b51374b46bcd7a",
+    "accessed_utc": "2026-12-15T09:35:56.151087+00:00"
+  },
+  {
+    "file": "hourly02/92827_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-FL_Sebring_23_SSE.txt",
+    "bytes": 2137440,
+    "sha256": "24fc7468603185c37b871b8e117a626c93221d2030e9e2055cf19fb63dd85de4",
+    "accessed_utc": "2026-12-15T09:35:59.446453+00:00"
+  },
+  {
+    "file": "daily01/92827_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-FL_Sebring_23_SSE.txt",
+    "bytes": 79205,
+    "sha256": "4e8a7d8ed109006a2d2b0b64295e1e3a14d06d261d5a0e80538ae3f092930a0c",
+    "accessed_utc": "2026-12-15T09:35:57.599264+00:00"
+  },
+  {
+    "file": "hourly02/92827_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-FL_Sebring_23_SSE.txt",
+    "bytes": 2039840,
+    "sha256": "5eb7853cc81b174a2cceb5612824d00dcd86cdab58c2889e48352bff54662eaf",
+    "accessed_utc": "2026-12-15T09:36:01.730761+00:00"
+  },
+  {
+    "file": "daily01/92827_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-FL_Sebring_23_SSE.txt",
+    "bytes": 75299,
+    "sha256": "18be3dfd40aa969b831ddaba16e666d6fe0946cb1a4ffd426ba71da068a47e02",
+    "accessed_utc": "2026-12-15T09:36:00.915276+00:00"
+  },
+  {
+    "file": "era5/92827.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=27.15&longitude=-81.36&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 701876,
+    "sha256": "9a3e22eebda231af18e5b18cb8c672a9deb2d85107fed49c510894ec6e29ab07",
+    "accessed_utc": "2026-12-15T09:36:03.957094+00:00"
+  },
+  {
+    "file": "hourly02/53960_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-LA_Lafayette_13_SE.txt",
+    "bytes": 2143296,
+    "sha256": "988d50aecf60cf5c87b16f6db83930a185e8f865ff9e10f2f8d73f998089d051",
+    "accessed_utc": "2026-12-15T09:36:04.784721+00:00"
+  },
+  {
+    "file": "daily01/53960_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-LA_Lafayette_13_SE.txt",
+    "bytes": 79422,
+    "sha256": "dc2670d2d2d2108cfc8dc84a47c268ed4dd43296f9c6cbf6f65e9e2f73d4824e",
+    "accessed_utc": "2026-12-15T09:36:05.365403+00:00"
+  },
+  {
+    "file": "hourly02/53960_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-LA_Lafayette_13_SE.txt",
+    "bytes": 2137440,
+    "sha256": "5d0452beaca9694780399f3b707022f0a8d243120b10339e30305cac30ec507f",
+    "accessed_utc": "2026-12-15T09:36:07.981992+00:00"
+  },
+  {
+    "file": "daily01/53960_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-LA_Lafayette_13_SE.txt",
+    "bytes": 79205,
+    "sha256": "a2a7932219d23520ccc851cade2c90ffb2a07b991f528bd5000e442e242b0376",
+    "accessed_utc": "2026-12-15T09:36:06.950344+00:00"
+  },
+  {
+    "file": "hourly02/53960_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-LA_Lafayette_13_SE.txt",
+    "bytes": 2039840,
+    "sha256": "20ec63f3af0925291a784d3a9cae203259006ec3ca501fb7718b486c22d59781",
+    "accessed_utc": "2026-12-15T09:36:09.837657+00:00"
+  },
+  {
+    "file": "daily01/53960_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-LA_Lafayette_13_SE.txt",
+    "bytes": 75299,
+    "sha256": "d4042baad91fa8f3887fc99e5da62c618ef58de8162c653b38cd8dac985ea789",
+    "accessed_utc": "2026-12-15T09:36:09.412123+00:00"
+  },
+  {
+    "file": "era5/53960.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.09&longitude=-91.87&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 700874,
+    "sha256": "86313e015535e4b4e92190398c4c61a837e0fb3080a6cb2636ba80beb8e2ef9a",
+    "accessed_utc": "2026-12-15T09:36:10.751531+00:00"
+  },
+  {
+    "file": "hourly02/63869_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-AL_Fairhope_3_NE.txt",
+    "bytes": 2143296,
+    "sha256": "7c81c4623ee8f7a1ca906c31b6f9394e06f1f0dc18b405fe174fc7ddd3779d10",
+    "accessed_utc": "2026-12-15T09:36:12.413091+00:00"
+  },
+  {
+    "file": "daily01/63869_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-AL_Fairhope_3_NE.txt",
+    "bytes": 79422,
+    "sha256": "31e9ae033ffb7028ac1450642137084b7f06cdf37ce70b498935ac917a834057",
+    "accessed_utc": "2026-12-15T09:36:12.087708+00:00"
+  },
+  {
+    "file": "hourly02/63869_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-AL_Fairhope_3_NE.txt",
+    "bytes": 2137440,
+    "sha256": "1ae6c6273c9df56a22038ac11e9182d4306012d24b8f41eba0ade5f8fd117d7c",
+    "accessed_utc": "2026-12-15T09:36:15.203463+00:00"
+  },
+  {
+    "file": "daily01/63869_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-AL_Fairhope_3_NE.txt",
+    "bytes": 79205,
+    "sha256": "c9ed4b92bdcb2e26d46c3dfc92df00ae4bb7c6bad3b8599e1329832e0903368e",
+    "accessed_utc": "2026-12-15T09:36:13.685991+00:00"
+  },
+  {
+    "file": "hourly02/63869_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-AL_Fairhope_3_NE.txt",
+    "bytes": 1975912,
+    "sha256": "a697bb488603a0206f91b49cf6e3872fe380ecc56f624e303362a3f14ebe377b",
+    "accessed_utc": "2026-12-15T09:36:16.707909+00:00"
+  },
+  {
+    "file": "daily01/63869_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-AL_Fairhope_3_NE.txt",
+    "bytes": 73346,
+    "sha256": "751f60ab7dd2b94b613fa54baffb7d996814622fb76ed261afcdb546d23c9b54",
+    "accessed_utc": "2026-12-15T09:36:16.583430+00:00"
+  },
+  {
+    "file": "era5/63869.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.54&longitude=-87.87&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 700680,
+    "sha256": "1fe607fb2aecebb89104e3e281b4481f1e186eca591fc2e6cc23b05a6481edbb",
+    "accessed_utc": "2026-12-15T09:36:18.262232+00:00"
+  },
+  {
+    "file": "hourly02/12987_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-TX_Edinburg_17_NNE.txt",
+    "bytes": 2143296,
+    "sha256": "bbb475bd2b88a034808be852a662fa5d3489b27d7e0cefce753810666bba3749",
+    "accessed_utc": "2026-12-15T09:36:19.657714+00:00"
+  },
+  {
+    "file": "daily01/12987_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-TX_Edinburg_17_NNE.txt",
+    "bytes": 79422,
+    "sha256": "ab173e50222183c2c311901a90782f99d6a97c171c6c3f70276269eff434625f",
+    "accessed_utc": "2026-12-15T09:36:19.636617+00:00"
+  },
+  {
+    "file": "hourly02/12987_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-TX_Edinburg_17_NNE.txt",
+    "bytes": 2137440,
+    "sha256": "5caea2dae58092eead25e2fde01964aec1e015069d1d59a1a7acb7c2ae24c4b8",
+    "accessed_utc": "2026-12-15T09:36:22.717652+00:00"
+  },
+  {
+    "file": "daily01/12987_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-TX_Edinburg_17_NNE.txt",
+    "bytes": 79205,
+    "sha256": "a6db7ce464c273f177777782c045c3f061c38ea8db28080600ec25f4b3ed6697",
+    "accessed_utc": "2026-12-15T09:36:20.989060+00:00"
+  },
+  {
+    "file": "hourly02/12987_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-TX_Edinburg_17_NNE.txt",
+    "bytes": 2040084,
+    "sha256": "ae03c390ade73d2c95efde012a186314ddced361d50881f853ff9508e480073a",
+    "accessed_utc": "2026-12-15T09:36:24.135293+00:00"
+  },
+  {
+    "file": "daily01/12987_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-TX_Edinburg_17_NNE.txt",
+    "bytes": 75299,
+    "sha256": "88182ce3de71a6ba8e1ea09d58cbc97772de20362a9e10c1517852d74e948222",
+    "accessed_utc": "2026-12-15T09:36:24.126721+00:00"
+  },
+  {
+    "file": "era5/12987.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=26.52&longitude=-98.06&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 701735,
+    "sha256": "09afce11467f9d2ec5449ad290ee38cae817e7ef082e0ff1a1f86c82f57b360a",
+    "accessed_utc": "2026-12-15T09:36:26.962864+00:00"
+  },
+  {
+    "file": "hourly02/23906_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-TX_Port_Aransas_32_NNE.txt",
+    "bytes": 2143296,
+    "sha256": "9401026058036eebaca16acb39c905ff4d11d232fa821daf72e6e85a3ba5379c",
+    "accessed_utc": "2026-12-15T09:36:27.681644+00:00"
+  },
+  {
+    "file": "daily01/23906_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-TX_Port_Aransas_32_NNE.txt",
+    "bytes": 79422,
+    "sha256": "c962055c06f0b7a9970b1141cfd381f9961c2fcd79f4a493480023b8011bd11e",
+    "accessed_utc": "2026-12-15T09:36:28.252675+00:00"
+  },
+  {
+    "file": "hourly02/23906_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-TX_Port_Aransas_32_NNE.txt",
+    "bytes": 2137440,
+    "sha256": "dcd66b05d5f0c80eac2e8674eb5f9bcf341a3afc551dde45dd9767e03abf730a",
+    "accessed_utc": "2026-12-15T09:36:36.157560+00:00"
+  },
+  {
+    "file": "daily01/23906_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-TX_Port_Aransas_32_NNE.txt",
+    "bytes": 79205,
+    "sha256": "b8d3073fd9762beb35d053f095d65ec5a50c1d13f98f01fd55298a92995033c9",
+    "accessed_utc": "2026-12-15T09:36:31.597148+00:00"
+  },
+  {
+    "file": "hourly02/23906_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-TX_Port_Aransas_32_NNE.txt",
+    "bytes": 2039840,
+    "sha256": "d791d90fc5c40cd85be8837efc04649b35cef52896b2e6052c8b69cdee5c1aaf",
+    "accessed_utc": "2026-12-15T09:36:35.057532+00:00"
+  },
+  {
+    "file": "daily01/23906_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-TX_Port_Aransas_32_NNE.txt",
+    "bytes": 75299,
+    "sha256": "62c2bd0a3efebf5bd8691f2d6239891a3453dbf4c12e86c6271571416132d6dd",
+    "accessed_utc": "2026-12-15T09:36:36.457632+00:00"
+  },
+  {
+    "file": "era5/23906.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=28.3&longitude=-96.82&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 701429,
+    "sha256": "faa9007ca405fa0d28b900ed8ef86612e5bf27152cdf28f2dcb30fbc594a33fc",
+    "accessed_utc": "2026-12-15T09:36:37.713829+00:00"
+  },
+  {
+    "file": "hourly02/63856_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2024/CRNH0203-2024-GA_Brunswick_23_S.txt",
+    "bytes": 2143296,
+    "sha256": "08e2e78967a71adb13da87c893ed58124abf0a22384fbcbb1ae5cddd09b3e0bd",
+    "accessed_utc": "2026-12-15T09:36:39.542974+00:00"
+  },
+  {
+    "file": "daily01/63856_2024.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2024/CRND0103-2024-GA_Brunswick_23_S.txt",
+    "bytes": 79422,
+    "sha256": "601b3570825fc3fd67973f9a5cbd46cd71c316a2e3ee583e068e7dfd25dcb67f",
+    "accessed_utc": "2026-12-15T09:36:39.122237+00:00"
+  },
+  {
+    "file": "hourly02/63856_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2025/CRNH0203-2025-GA_Brunswick_23_S.txt",
+    "bytes": 2137440,
+    "sha256": "b0d1a7b36be097037acdb7239e9af74107d29984a90e8ceb9df513968ded325d",
+    "accessed_utc": "2026-12-15T09:36:41.968011+00:00"
+  },
+  {
+    "file": "daily01/63856_2025.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2025/CRND0103-2025-GA_Brunswick_23_S.txt",
+    "bytes": 79205,
+    "sha256": "ed6d3e65f8d7e0b4cd45549308b8dc2e921a77f3ce7055ff277dc67347fef4c5",
+    "accessed_utc": "2026-12-15T09:36:40.968089+00:00"
+  },
+  {
+    "file": "hourly02/63856_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/hourly02/2026/CRNH0203-2026-GA_Brunswick_23_S.txt",
+    "bytes": 2039840,
+    "sha256": "3894291b113dc3f56080d84fea74f63b5258c42454f7b84e9b250cf264e6a61c",
+    "accessed_utc": "2026-12-15T09:36:44.121343+00:00"
+  },
+  {
+    "file": "daily01/63856_2026.txt",
+    "url": "https://www.ncei.noaa.gov/pub/data/uscrn/products/daily01/2026/CRND0103-2026-GA_Brunswick_23_S.txt",
+    "bytes": 75299,
+    "sha256": "59f47a41e6ea4da519f865ee72f63858e5799824d82eae149ff8a09cf25e1f0a",
+    "accessed_utc": "2026-12-15T09:36:43.416643+00:00"
+  },
+  {
+    "file": "era5/63856.json",
+    "url": "https://archive-api.open-meteo.com/v1/archive?latitude=30.8&longitude=-81.45&start_date=2024-06-01&end_date=2026-12-01&hourly=temperature_2m%2Crelative_humidity_2m%2Cprecipitation&timezone=Asia%2FJakarta&models=era5",
+    "bytes": 700811,
+    "sha256": "fd3e483d25b7513c52865f5d393f85193911cb4e1457fb0cdf3aea2c86dabf8e",
+    "accessed_utc": "2026-12-15T09:36:44.961135+00:00"
+  }
+]
