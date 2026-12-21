@@ -1,5 +1,7 @@
 # Expanded rainfall validation and matched-origin controls
 
+The v2 archive contains the corrected Persistence and WindowMean wet-day scores and occurrence metrics. Scores now use unscaled rainfall histories. Amount predictions and neural event metrics are unchanged. See the [scope and impact of the correction](../lanjutan_20261210/OCCURRENCE_CORRECTION.md).
+
 This follow-up was designed after the earlier Batam/NOAA/NEA outcomes were known. Protocols were locally hashed before the corresponding new forecast comparisons; this is historical analysis, not prospective validation or external preregistration.
 
 ## What was actually run
@@ -22,7 +24,7 @@ USCRN keeps the original UTC+7 day support globally: it is a source-pinned geogr
 
 ## Reproduction
 
-1. Extract `artifacts/expanded-validation-v1.zip` at repository root. It includes the previously licensed public NEA archive paths as well as this extension. Verify the archive hash against `ARTIFACT.json`, and each extension file against `PUBLIC_MANIFEST.json`.
+1. Extract `artifacts/expanded-validation-v2.zip` at repository root. It includes the previously licensed public NEA archive paths as well as this extension. Verify the archive hash against `ARTIFACT.json`, and each extension file against `PUBLIC_MANIFEST.json`.
 2. Run `python Benedict_eksperimen/penguatan_20261215/audit_expansion.py`. It independently recomputes USCRN target sums from raw hourly records, daily-source consistency, stored prediction metrics and event counts, all 45 primary effects/Holm adjustments, bootstrap intervals, and the same-device paired-source effects. It works without BMKG or MSS exports. Run `verify_statistics.py` for independent primary DM-HLN/HAC verification and secondary-lag recalculation. The archived correction note records that two secondary lag settings initially repeated lag 13; this was corrected from unchanged origin losses. The primary outcomes and intervals did not change.
 3. For fresh inference or refitting, also obtain the original release v1.0.0 public grid series, original training code, B metrics and checkpoints. Packages are numpy, pandas, scipy, scikit-learn, torch and joblib; executed versions are in `results/environment.json`. Run `evaluate_expansion.py`; it refits the fixed ExtraTrees and ridge using original grid training, evaluates frozen neural weights, and reproduces public targets without private BMKG files. The original B cutoffs are retained when BMKG is absent. Copy frozen output files first because rerunning writes new results. Whole-model refitting across library versions may differ; the archived snapshots and predictions reproduce the reported numerical comparisons.
 4. `train_controls.py --source client` and `--source public` reproduce the matched arms using original grid train/validation only. `evaluate_cpu_pair.py` compares the completed pairs; it skips private BMKG diagnostics when those truth/input files are absent. Executed training sources are retained separately from the public-only optional-dependency fallback. Public CPU arms and client CPU arms use the same runtime/version. Wall-clock training logs include an interrupted workstation interval and are not computation-speed benchmarks.

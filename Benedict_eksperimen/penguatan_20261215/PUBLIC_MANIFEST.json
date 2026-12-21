@@ -166,8 +166,8 @@
   },
   {
     "path": "evaluate_expansion.py",
-    "bytes": 14155,
-    "sha256": "ba9254b14287ff3936ee7eb785abc71df488f8327b5ef5de33dfc120be3a45f2"
+    "bytes": 14676,
+    "sha256": "e64b700352ebc6f50d9353b92e849d7b6b2680af19c28f94b8be9abcd81f6638"
   },
   {
     "path": "evaluate_expansion_executed.py",
@@ -221,8 +221,8 @@
   },
   {
     "path": "README.md",
-    "bytes": 8305,
-    "sha256": "65b5b643f99ae38467d06b20248703feb51020604c692a0268d255db7880ed41"
+    "bytes": 8608,
+    "sha256": "7b0f515b806be731299a2ff604851b00b60a79d0f85a5961e52f0ddc1a24d917"
   },
   {
     "path": "results/comparisons.csv",
@@ -261,8 +261,8 @@
   },
   {
     "path": "results/independent_audit.json",
-    "bytes": 1935,
-    "sha256": "1a5064111a62270484c8a522003ff72b0e848497fd013412675d398c4a05adaf"
+    "bytes": 1921,
+    "sha256": "f5e55c6a004816fda5c21a9ea9237123c4d8de354bdf9ae6c30158cc5a4ef93e"
   },
   {
     "path": "results/input_extrapolation.csv",
@@ -286,8 +286,8 @@
   },
   {
     "path": "results/occurrence.csv",
-    "bytes": 140606,
-    "sha256": "477c62e2561ec18dcbf9404b6483be3fe17b892175b117f2f7f6cd4811c2e70b"
+    "bytes": 138578,
+    "sha256": "4eec0f2c7e16d08efc6cf4ac473ad1f3857052b918e84b20397e6655f5f9c1b2"
   },
   {
     "path": "results/origin_losses.csv",
@@ -351,8 +351,8 @@
   },
   {
     "path": "results/predictions/NEA__Persistence.npz",
-    "bytes": 1173,
-    "sha256": "58f7f31e82c93d01a7f710f69e88e1b87a9bb6d29dc08eeae748b335ac9fb568"
+    "bytes": 1164,
+    "sha256": "8a6eb84ee7bec1088541ca0e848d3bf73930796631da4b0c2ddc99f5f6d43a63"
   },
   {
     "path": "results/predictions/NEA__Ridge.npz",
@@ -366,8 +366,8 @@
   },
   {
     "path": "results/predictions/NEA__WindowMean.npz",
-    "bytes": 1327,
-    "sha256": "fe74e5a679c961c72d0816ee5b3bcbf464fcf89156dc5605f7ee92d5fb9d21bf"
+    "bytes": 1318,
+    "sha256": "a58789848a94f3e10f23120c1dffba7f1c728efcfcda1edc93ac36b6f5397046"
   },
   {
     "path": "results/predictions/USCRN__CL-clientFT__s42.npz",
@@ -576,8 +576,8 @@
   },
   {
     "path": "results/predictions/USCRN__Persistence.npz",
-    "bytes": 16051,
-    "sha256": "6b68c2d423e57279b6b6362405e39df6055336ce811932fa2672dfdf456bced9"
+    "bytes": 16087,
+    "sha256": "fdbdcb7ca367ca3cf8f2c58a278b99aadb782e7891b9d6c328db2c2be4175d70"
   },
   {
     "path": "results/predictions/USCRN__Ridge.npz",
@@ -591,8 +591,8 @@
   },
   {
     "path": "results/predictions/USCRN__WindowMean.npz",
-    "bytes": 29389,
-    "sha256": "48bd786e35b6b1d23c607ca4c6b964ae54d2c5dcb6cde770f78b36012ed1f130"
+    "bytes": 29401,
+    "sha256": "df80375ad83b46361295c0e7f6ce9ace7b9444e07d8ebb0f7badc9165e82ad87"
   },
   {
     "path": "results/quarterly.csv",

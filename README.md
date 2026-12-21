@@ -7,6 +7,11 @@ Contact: yefta@uib.ac.id.
 
 This repository documents the completed retrospective rerun, not an untouched prospective test. It compares CL, FL, four equal-budget continuation controls, and three simple baselines using seeds42–46. Original runs used a TeslaT4 in Colab, Python3.13.18, PyTorch2.14.1+cu130, NumPy2.4.6 and cuDNN92900.
 
+## Current manuscript reproduction package
+
+Use the [corrected expanded v2 archive](Benedict_eksperimen/penguatan_20261215/artifacts/expanded-validation-v2.zip) and its [checksum](Benedict_eksperimen/penguatan_20261215/ARTIFACT.json). The [occurrence correction audit](Benedict_eksperimen/lanjutan_20261210/OCCURRENCE_CORRECTION.md) documents the corrected wet-day scores of Persistence and WindowMean, including manuscript Table 5 and supplementary BMKG, NEA and USCRN results. The v1.0.0 release preserves original inputs and training outputs, and the v1 extension archives preserve the historical occurrence results. The [NEA-only v2 archive](Benedict_eksperimen/validasi_hujan_publik_20261215/artifacts/frozen-public-rain-v2.zip) is also available.
+
+
 ## What is provided
 
 - The exact executed training, alignment and analysis sources, with a frozen protocol.

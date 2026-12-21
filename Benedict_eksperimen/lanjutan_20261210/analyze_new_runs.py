@@ -5,12 +5,19 @@ H=Path(__file__).resolve().parent;R=H.parents[1]
 sys.path.insert(0,str(R/'.review/audit_deps'))
 import numpy as np,pandas as pd
 from scipy.stats import t as student
+from audit_table5_occurrence import occurrence, rain_history, score
 P=json.loads((H/'protocol.json').read_text());SEEDS=P['seeds'];V=['temperature','humidity','precipitation']
 OUT=H/'analysis';OUT.mkdir(exist_ok=True)
 RUN=None
 for candidate in ['runs_gpu','runs']:
     if all((H/candidate/f/'COMPLETE.txt').exists() for f in ['A','B']):RUN=H/candidate;break
 assert RUN is not None,'Both folds must finish in the same environment before analysis'
+def read_aligned(path):
+    return pd.read_csv(path,index_col='label_date',parse_dates=True)
+aligned=H/'data_aligned'
+rain_sources={p.stem[7:]:read_aligned(p) for p in sorted(aligned.glob('client_*.csv'))}
+station_sources={key:{'Hang Nadim':read_aligned(aligned/file)} for key,file in
+                 [('B','bmkg_primary.csv'),('B_8888_zero','bmkg_8888_zero.csv')]}
 (OUT/'run_source.json').write_text(json.dumps(dict(directory=RUN.name,reason='Use a complete five-seed pair of folds from one environment; do not mix environments'),indent=2))
 def dm(d,lag=6,bartlett=False):
     d=d[np.isfinite(d)];n=len(d);c=d-d.mean()
@@ -33,7 +40,9 @@ for fold,names in [('A',['A','C']),('B',['B','B_grid_paired','B_8888_zero'])]:
     assert env['cuda']==(RUN.name=='runs_gpu')
     for name,sha in env['code_sha256'].items():
         source=R/'Benedict_eksperimen/sumber/v5/models.py' if name=='models.py' else H/name
-        assert hashlib.sha256(source.read_bytes()).hexdigest()==sha,('code hash mismatch',name)
+        archived=H/'executed_source'/name
+        assert (hashlib.sha256(source.read_bytes()).hexdigest()==sha or
+                (archived.is_file() and hashlib.sha256(archived.read_bytes()).hexdigest()==sha)),('code hash mismatch',name)
     assert hashlib.sha256((H/'protocol.json').read_bytes()).hexdigest()==env['protocol_sha256']
     m=json.loads((base/'metrics.json').read_text());assert sorted(map(int,m['runs']))==SEEDS
     for sd in SEEDS:
@@ -43,6 +52,7 @@ for fold,names in [('A',['A','C']),('B',['B','B_grid_paired','B_8888_zero'])]:
         checks.append(dict(fold=fold,seed=sd,paired_updates=budgets[0],paired_examples=logs[P['fine_tuning_arms'][0]]['examples_presented'],CL_updates=logs['CL']['total_updates'],FL_updates=logs['FL']['total_updates'],CL_epoch=logs['CL']['selected_epoch'],FL_round=logs['FL']['selected_round']))
     for dataset in names:
         tr=np.load(base/'predictions'/f'{dataset}__truth.npz');y=tr['truth'].astype(float);dates=tr['t0'];sid=tr['sid'];errs={};seedloss={};losses[dataset]={}
+        unscaled=rain_history(station_sources.get(dataset,rain_sources),tr['names'],dates,sid)
         for method in ['Persistence','WindowMean','Ridge','CL','FL']+P['fine_tuning_arms']:
             ss=['det'] if method in ['Persistence','WindowMean','Ridge'] else SEEDS
             arr=[];seedloss[method]=[]
@@ -50,6 +60,8 @@ for fold,names in [('A',['A','C']),('B',['B','B_grid_paired','B_8888_zero'])]:
                 f=base/'predictions'/f'{dataset}__{method}__s{sd}.npz';z=np.load(f);pred=z['pred'].astype(float);prob=z['prob'];assert pred.shape==y.shape and np.isfinite(pred).all() and np.isfinite(prob).all()
                 ae=np.abs(pred-y);win=np.nanmean(ae,axis=1);arr.append(dated(win,dates));seedloss[method].append(np.nanmean(win,axis=0))
                 e=m['baselines'][dataset][method]['rain_event'] if sd=='det' else m['runs'][str(sd)]['metrics'][dataset][method]['rain_event']
+                if method in ('Persistence','WindowMean'):
+                    e=dict(n=int(np.isfinite(y[:,:,2]).sum()),**occurrence(y[:,:,2],score(unscaled,method),float(z['thr'])))
                 events.append(dict(dataset=dataset,method=method,seed=sd,threshold=float(z['thr']),**e))
                 logged=m['baselines'][dataset][method] if sd=='det' else m['runs'][str(sd)]['metrics'][dataset][method]
                 assert np.allclose(np.nanmean(ae,axis=(0,1)),logged['MAE'],rtol=1e-7,atol=1e-8)

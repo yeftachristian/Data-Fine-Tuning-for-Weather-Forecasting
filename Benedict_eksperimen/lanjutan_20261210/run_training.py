@@ -141,8 +141,8 @@ def baselines(fold,tests,result):
         if v<vl:best=r;vl=v
     def get(method,split):
         raw=physical_inputs(split,space)
-        if method=='Persistence':p=np.repeat(raw[:,-1:, :],7,axis=1);prob=np.repeat((raw[:,-1:,2]>=1).astype(np.float32),7,axis=1)
-        elif method=='WindowMean':p=np.repeat(raw.mean(1)[:,None,:],7,axis=1);prob=np.repeat((raw[:,:,2]>=1).mean(1)[:,None],7,axis=1)
+        if method=='Persistence':p=np.repeat(raw[:,-1:, :],7,axis=1);prob=np.repeat(split['wet_input'][:,-1:].astype(np.float32),7,axis=1)
+        elif method=='WindowMean':p=np.repeat(raw.mean(1)[:,None,:],7,axis=1);prob=np.repeat(split['wet_input'].mean(1)[:,None],7,axis=1)
         else:
             o=best.predict(split['X'].reshape(len(split['X']),-1));p=space.inverse_targets(o[:,:21].reshape(-1,7,3).astype(np.float32));prob=np.clip(o[:,21:],0,1)
         return p,prob

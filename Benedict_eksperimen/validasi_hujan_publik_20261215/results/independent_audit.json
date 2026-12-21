@@ -14,7 +14,8 @@
     "metrics_by_lead.csv": "35fdc8ef0515cf1f00d89b50c08444078365e2aede6fdd2b09387c5fbe91cbc6",
     "metrics_seed.csv": "7185f9d56fdd2b847d536d190db20e943bdd9806c96a9d04502a36297156ccfa",
     "origin_losses.csv": "4f6ac1c98e8d01a5d73084cd7c232db4f6266723e49f10eabf01c58b242929ea",
-    "rain_events_seed.csv": "f4390b7a781e100f0cdd26bb7d574964dc40af20f18252b4e357f966f4739307",
+    "rain_events_seed.csv": "8f771909784e813a9b4c6585aeb4f3fba77c7c277b9765ea3d5478cbc1f70d93",
+    "secondary_HAC_adjusted.csv": "22576634e7dc2e3e87aecd54a6947ebed43be7b903004a6aee402b8d834214c2",
     "sensitivity.csv": "d19f836ff53a8963d8ac1971e3b0f9843053a11c83fc70ae332381b25e77d71f",
     "window_metrics.csv": "cf3b63e62a8eb11685b6b6518e5d951f5ae3cff0f0cbf59220e0e20a9c47a203"
   }

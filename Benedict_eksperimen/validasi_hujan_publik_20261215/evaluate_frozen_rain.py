@@ -25,12 +25,12 @@ old=json.loads((B/'runs_gpu/B/metrics.json').read_text());assert old['ridge_alph
 frozen_thresholds=dict(source_metrics_sha256=hashlib.sha256((B/'runs_gpu/B/metrics.json').read_bytes()).hexdigest(),neural={method:{str(seed):old['runs'][str(seed)]['metrics']['B'][method]['threshold'] for seed in range(42,47)} for method in ['CL','FL','CL-publicFT','CL-clientFT','FL-publicFT','FL-clientFT']},baselines={method:old['baselines']['B'][method]['threshold'] for method in ['Persistence','WindowMean','Ridge']})
 (O/'frozen_original_thresholds.json').write_text(json.dumps(frozen_thresholds,indent=2))
 yy=np.concatenate([train['y'].reshape(len(train['X']),-1),train['rain']],1);assert train['mask'].all();ridge=Ridge(alpha=100).fit(train['X'].reshape(len(train['X']),-1),yy)
-X=[];truths={key:[] for key in ['primary','strict','minus5','plus5']};columns={'primary':'precipitation','strict':'strict_288','minus5':'shift_-5_minutes','plus5':'shift_+5_minutes'};unique_days={key:{} for key in columns}
+X=[];wet=[];truths={key:[] for key in ['primary','strict','minus5','plus5']};columns={'primary':'precipitation','strict':'strict_288','minus5':'shift_-5_minutes','plus5':'shift_+5_minutes'};unique_days={key:{} for key in columns}
 for sid in stations:
  grid=read(H/f'daily/{sid}_era5.csv');gauge=read(H/f'daily/{sid}_gauge.csv');f=D.features(grid)
  for key,c in columns.items():unique_days[key][sid]=int(gauge.loc[P['target_start']:P['target_end'],c].notna().sum())
  for t0 in origins:
-  ix=grid.index.get_loc(t0);assert ix>=30;X.append(space.transform(f['inp'][ix-30:ix]))
+  ix=grid.index.get_loc(t0);assert ix>=30;X.append(space.transform(f['inp'][ix-30:ix]));wet.append(f['inp'][ix-30:ix,2]>=1)
   for key,c in columns.items():truths[key].append(gauge[c].reindex(pd.date_range(t0,periods=7)).to_numpy(np.float32))
 X=np.asarray(X);assert X.shape==(275,30,5) and np.isfinite(X).all();truths={k:np.asarray(v).reshape(5,55,7) for k,v in truths.items()}
 np.savez_compressed(O/'predictions/truths.npz',**truths,origins=origins.to_numpy(),stations=stations,X=X)
@@ -52,7 +52,7 @@ for method in methods:
   a,b=predict(model,X);threshold=old['runs'][str(seed)]['metrics']['B'][method]['threshold'];np.savez_compressed(O/f'predictions/{method}__s{seed}.npz',pred=a,prob=b,threshold=threshold)
   pp.append(a[:,:,2].reshape(5,55,7));pr.append(b.reshape(5,55,7));ths.append(threshold)
  pred[method]=np.asarray(pp);probs[method]=np.asarray(pr);thresholds[method]=ths;print(method,'evaluated all seeds',flush=True)
-raw=space.inverse_targets(X[:,:,:3]);rp=ridge.predict(X.reshape(len(X),-1));baselines={'Persistence':(np.repeat(raw[:,-1:,2],7,1),np.repeat((raw[:,-1:,2]>=1).astype(float),7,1)),'WindowMean':(np.repeat(raw[:,:,2].mean(1)[:,None],7,1),np.repeat((raw[:,:,2]>=1).mean(1)[:,None],7,1)),'Ridge':(space.inverse_targets(rp[:,:21].reshape(-1,7,3).astype(np.float32))[:,:,2],np.clip(rp[:,21:],0,1))}
+wet=np.asarray(wet);raw=space.inverse_targets(X[:,:,:3]);rp=ridge.predict(X.reshape(len(X),-1));baselines={'Persistence':(np.repeat(raw[:,-1:,2],7,1),np.repeat(wet[:,-1:].astype(float),7,1)),'WindowMean':(np.repeat(raw[:,:,2].mean(1)[:,None],7,1),np.repeat(wet.mean(1)[:,None],7,1)),'Ridge':(space.inverse_targets(rp[:,:21].reshape(-1,7,3).astype(np.float32))[:,:,2],np.clip(rp[:,21:],0,1))}
 for method,(a,b) in baselines.items():
  threshold=old['baselines']['B'][method]['threshold'];np.savez_compressed(O/f'predictions/{method}.npz',pred=a,prob=b,threshold=threshold)
  pred[method]=np.repeat(a.reshape(1,5,55,7),5,0);probs[method]=np.repeat(b.reshape(1,5,55,7),5,0);thresholds[method]=[threshold]*5

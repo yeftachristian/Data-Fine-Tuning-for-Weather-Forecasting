@@ -8,6 +8,7 @@ from sklearn.ensemble import ExtraTreesRegressor
 from sklearn.linear_model import Ridge
 from scipy.stats import t as student
 import aligned_data as D,run_training as T
+from audit_table5_occurrence import rain_history
 from models import create_model
 torch.set_num_threads(2);torch.set_num_interop_threads(1);warnings.filterwarnings('ignore',message='Mean of empty slice')
 P=json.loads((H/'uscrn_protocol.json').read_text());assert hashlib.sha256((H/'uscrn_protocol.json').read_bytes()).hexdigest()==(H/'uscrn_protocol.sha256').read_text()
@@ -22,17 +23,22 @@ extra=ExtraTreesRegressor(n_estimators=256,min_samples_leaf=5,max_features=1.,ra
 import joblib
 joblib.dump(extra,out/'ExtraTrees.joblib',compress=3)
 print('Trained fixed ExtraTrees on original B training only',flush=True)
-origins=pd.date_range(P['start'],P['origin_end']);N=len(origins);stations=[s['id'] for s in P['stations']];S=len(stations);coverage=pd.read_csv(H/'uscrn_quality/coverage.csv',dtype={'station':str}).set_index('station');Xs=[];truth=[];alltruth=[];strict=[];extrap=[]
+origins=pd.date_range(P['start'],P['origin_end']);N=len(origins);stations=[s['id'] for s in P['stations']];S=len(stations);coverage=pd.read_csv(H/'uscrn_quality/coverage.csv',dtype={'station':str}).set_index('station');Xs=[];wet=[];truth=[];alltruth=[];strict=[];extrap=[]
 for s in P['stations']:
  sid=s['id'];grid=read(H/f'uscrn_daily/{sid}_era5.csv');gauge=read(H/f'uscrn_daily/{sid}_gauge.csv');f=D.features(grid)
  for t0 in origins:
-  ix=grid.index.get_loc(t0);x=space.transform(f['inp'][ix-30:ix]);assert x.shape==(30,5) and np.isfinite(x).all();Xs.append(x);days=pd.date_range(t0,periods=7);truth.append(gauge.precipitation.reindex(days).to_numpy(float));alltruth.append(gauge.all_precipitation.reindex(days).to_numpy(float));t=grid.temperature.iloc[ix-30:ix];strict.append(bool(t.between(15,40).all()));extrap.append(dict(station=sid,origin=str(t0.date()),outside_scaled_training_range=bool(((x[:,:3]<0)|(x[:,:3]>1)).any()),original_tropical_temperature_support=bool(t.between(15,40).all())))
+  ix=grid.index.get_loc(t0);x=space.transform(f['inp'][ix-30:ix]);assert x.shape==(30,5) and np.isfinite(x).all();Xs.append(x);wet.append(f['inp'][ix-30:ix,2]>=1);days=pd.date_range(t0,periods=7);truth.append(gauge.precipitation.reindex(days).to_numpy(float));alltruth.append(gauge.all_precipitation.reindex(days).to_numpy(float));t=grid.temperature.iloc[ix-30:ix];strict.append(bool(t.between(15,40).all()));extrap.append(dict(station=sid,origin=str(t0.date()),outside_scaled_training_range=bool(((x[:,:3]<0)|(x[:,:3]>1)).any()),original_tropical_temperature_support=bool(t.between(15,40).all())))
 X=np.asarray(Xs);truth=np.asarray(truth).reshape(S,N,7);alltruth=np.asarray(alltruth).reshape(S,N,7);strict=np.asarray(strict).reshape(S,N)
-datasets={'USCRN':dict(X=X,truth=truth,alltruth=alltruth,stations=stations,origins=origins,eligible=[s for s in stations if bool(coverage.loc[s,'station_eligible'])],strict=strict)}
-z=np.load(NEA/'results/predictions/truths.npz');datasets['NEA']=dict(X=z['X'],truth=z['primary'].astype(float),stations=z['stations'].tolist(),origins=pd.to_datetime(z['origins']),eligible=z['stations'].tolist())
+datasets={'USCRN':dict(X=X,truth=truth,alltruth=alltruth,stations=stations,origins=origins,eligible=[s for s in stations if bool(coverage.loc[s,'station_eligible'])],strict=strict,wet=np.asarray(wet))}
+z=np.load(NEA/'results/predictions/truths.npz')
+nea_stations=z['stations'].tolist()
+nea_origins=pd.to_datetime(z['origins'])
+nea_grids={sid:read(NEA/f'daily/{sid}_era5.csv') for sid in nea_stations}
+nea_wet=rain_history(nea_grids,nea_stations,np.tile(nea_origins,len(nea_stations)),np.repeat(np.arange(len(nea_stations)),len(nea_origins)))>=1
+datasets['NEA']=dict(X=z['X'],truth=z['primary'].astype(float),stations=nea_stations,origins=nea_origins,eligible=nea_stations,wet=nea_wet)
 if station_path.exists():
  test=fold['test'];legacy=np.load(B/'runs_gpu/B/predictions/B__truth.npz');assert np.array_equal(test['t0'].astype('datetime64[ns]').astype('int64'),legacy['t0']);assert np.allclose(test['truth'],legacy['truth'],equal_nan=True)
- datasets['BMKG']=dict(X=test['X'],truth=test['truth'][None,:,:,2].astype(float),stations=['Hang Nadim'],origins=pd.to_datetime(test['t0']),eligible=['Hang Nadim'])
+ datasets['BMKG']=dict(X=test['X'],truth=test['truth'][None,:,:,2].astype(float),stations=['Hang Nadim'],origins=pd.to_datetime(test['t0']),eligible=['Hang Nadim'],wet=test['wet_input'])
 pd.DataFrame(extrap).to_csv(out/'input_extrapolation.csv',index=False)
 neural=['CL','FL','CL-publicFT','CL-clientFT','FL-publicFT','FL-clientFT','FL-clientMatched'];saved={};eventrows=[];metricrows=[];heavyrows=[];leadrows=[];thresholds={}
 @torch.no_grad()
@@ -54,7 +60,7 @@ for name,ds in datasets.items():
     np.savez_compressed(dest,pred=p,prob=q,threshold=thr)
    pp.append(p.reshape(s,n,7));qq.append(q.reshape(s,n,7));tt.append(thr)
   pred[method]=np.asarray(pp);probs[method]=np.asarray(qq);th[method]=tt;print(name,method,'ready',flush=True)
- raw=space.inverse_targets(ds['X'][:,:,:3]);ep=extra.predict(ds['X'].reshape(len(ds['X']),-1));rp=ridge.predict(ds['X'].reshape(len(ds['X']),-1));base={'Persistence':(np.repeat(raw[:,-1:,2],7,1),np.repeat((raw[:,-1:,2]>=1).astype(float),7,1)),'WindowMean':(np.repeat(raw[:,:,2].mean(1)[:,None],7,1),np.repeat((raw[:,:,2]>=1).mean(1)[:,None],7,1)),'Ridge':(space.inverse_targets(rp[:,:21].reshape(-1,7,3).astype(np.float32))[:,:,2],np.clip(rp[:,21:],0,1)),'ExtraTrees':(space.inverse_targets(ep[:,:21].reshape(-1,7,3).astype(np.float32))[:,:,2],np.clip(ep[:,21:],0,1))}
+ raw=space.inverse_targets(ds['X'][:,:,:3]);ep=extra.predict(ds['X'].reshape(len(ds['X']),-1));rp=ridge.predict(ds['X'].reshape(len(ds['X']),-1));base={'Persistence':(np.repeat(raw[:,-1:,2],7,1),np.repeat(ds['wet'][:,-1:].astype(float),7,1)),'WindowMean':(np.repeat(raw[:,:,2].mean(1)[:,None],7,1),np.repeat(ds['wet'].mean(1)[:,None],7,1)),'Ridge':(space.inverse_targets(rp[:,:21].reshape(-1,7,3).astype(np.float32))[:,:,2],np.clip(rp[:,21:],0,1)),'ExtraTrees':(space.inverse_targets(ep[:,:21].reshape(-1,7,3).astype(np.float32))[:,:,2],np.clip(ep[:,21:],0,1))}
  for method,(p,q) in base.items():
   thr=extra_threshold if method=='ExtraTrees' else old['baselines']['B'][method]['threshold'];pred[method]=np.repeat(p.reshape(1,s,n,7),5,0);probs[method]=np.repeat(q.reshape(1,s,n,7),5,0);th[method]=[thr]*5;np.savez_compressed(out/f'predictions/{name}__{method}.npz',pred=p,prob=q,threshold=thr)
  saved[name]=dict(pred=pred,prob=probs);thresholds[name]=th

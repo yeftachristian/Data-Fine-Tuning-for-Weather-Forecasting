@@ -1,0 +1,306 @@
+[
+  {
+    "dataset": "NEA frozen",
+    "station": "S24",
+    "method": "Persistence",
+    "score_entries_changed": 7,
+    "alerts_changed": 7,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S43",
+    "method": "Persistence",
+    "score_entries_changed": 7,
+    "alerts_changed": 5,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S50",
+    "method": "Persistence",
+    "score_entries_changed": 0,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S104",
+    "method": "Persistence",
+    "score_entries_changed": 0,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S108",
+    "method": "Persistence",
+    "score_entries_changed": 0,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S24",
+    "method": "WindowMean",
+    "score_entries_changed": 294,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S43",
+    "method": "WindowMean",
+    "score_entries_changed": 294,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S50",
+    "method": "WindowMean",
+    "score_entries_changed": 28,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S104",
+    "method": "WindowMean",
+    "score_entries_changed": 28,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA frozen",
+    "station": "S108",
+    "method": "WindowMean",
+    "score_entries_changed": 28,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "USCRN",
+    "station": "21515",
+    "method": "Persistence",
+    "score_entries_changed": 133,
+    "alerts_changed": 107,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "92826",
+    "method": "Persistence",
+    "score_entries_changed": 77,
+    "alerts_changed": 57,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "92827",
+    "method": "Persistence",
+    "score_entries_changed": 98,
+    "alerts_changed": 84,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "53960",
+    "method": "Persistence",
+    "score_entries_changed": 49,
+    "alerts_changed": 46,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "63869",
+    "method": "Persistence",
+    "score_entries_changed": 70,
+    "alerts_changed": 39,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "12987",
+    "method": "Persistence",
+    "score_entries_changed": 84,
+    "alerts_changed": 66,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "23906",
+    "method": "Persistence",
+    "score_entries_changed": 84,
+    "alerts_changed": 74,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "63856",
+    "method": "Persistence",
+    "score_entries_changed": 98,
+    "alerts_changed": 83,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "21515",
+    "method": "WindowMean",
+    "score_entries_changed": 2541,
+    "alerts_changed": 207,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "92826",
+    "method": "WindowMean",
+    "score_entries_changed": 1799,
+    "alerts_changed": 320,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "92827",
+    "method": "WindowMean",
+    "score_entries_changed": 2219,
+    "alerts_changed": 30,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "USCRN",
+    "station": "53960",
+    "method": "WindowMean",
+    "score_entries_changed": 1197,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "USCRN",
+    "station": "63869",
+    "method": "WindowMean",
+    "score_entries_changed": 1806,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "USCRN",
+    "station": "12987",
+    "method": "WindowMean",
+    "score_entries_changed": 2065,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "USCRN",
+    "station": "23906",
+    "method": "WindowMean",
+    "score_entries_changed": 2352,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "USCRN",
+    "station": "63856",
+    "method": "WindowMean",
+    "score_entries_changed": 2163,
+    "alerts_changed": 56,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "NEA",
+    "station": "S24",
+    "method": "Persistence",
+    "score_entries_changed": 7,
+    "alerts_changed": 7,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "NEA",
+    "station": "S43",
+    "method": "Persistence",
+    "score_entries_changed": 7,
+    "alerts_changed": 5,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "NEA",
+    "station": "S50",
+    "method": "Persistence",
+    "score_entries_changed": 0,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA",
+    "station": "S104",
+    "method": "Persistence",
+    "score_entries_changed": 0,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA",
+    "station": "S108",
+    "method": "Persistence",
+    "score_entries_changed": 0,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA",
+    "station": "S24",
+    "method": "WindowMean",
+    "score_entries_changed": 294,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA",
+    "station": "S43",
+    "method": "WindowMean",
+    "score_entries_changed": 294,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA",
+    "station": "S50",
+    "method": "WindowMean",
+    "score_entries_changed": 28,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA",
+    "station": "S104",
+    "method": "WindowMean",
+    "score_entries_changed": 28,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "NEA",
+    "station": "S108",
+    "method": "WindowMean",
+    "score_entries_changed": 28,
+    "alerts_changed": 0,
+    "contingency_changed": false
+  },
+  {
+    "dataset": "BMKG",
+    "station": "Hang Nadim",
+    "method": "Persistence",
+    "score_entries_changed": 119,
+    "alerts_changed": 109,
+    "contingency_changed": true
+  },
+  {
+    "dataset": "BMKG",
+    "station": "Hang Nadim",
+    "method": "WindowMean",
+    "score_entries_changed": 2548,
+    "alerts_changed": 47,
+    "contingency_changed": true
+  }
+]

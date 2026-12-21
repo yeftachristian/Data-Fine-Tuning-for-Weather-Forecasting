@@ -115,7 +115,7 @@ def slice_s(s,start=None,end=None):
     return {k:v[mask] for k,v in s.items()}
 
 def windows(segs,space,names):
-    arrays={k:[] for k in ['X','y','mask','rain','rain_mask','truth','t0','sid']}
+    arrays={k:[] for k in ['X','y','mask','rain','rain_mask','truth','t0','sid','wet_input']}
     skipped=0
     for sid,s in enumerate(segs):
         inp=space.transform(s['inp']);obs=s['obs'];yd=space.transform(np.column_stack([obs,s['inp'][:,3:]]))[:,:3]
@@ -124,6 +124,7 @@ def windows(segs,space,names):
             if not np.isfinite(xx).all():skipped+=1;continue
             truth=obs[i+L:i+L+H];mask=np.isfinite(truth);yy=yd[i+L:i+L+H]
             arrays['X'].append(xx);arrays['y'].append(np.nan_to_num(yy));arrays['mask'].append(mask)
+            arrays['wet_input'].append(s['inp'][i:i+L,2]>=1)
             arrays['rain'].append(np.nan_to_num(truth[:,2]>=1).astype(np.float32));arrays['rain_mask'].append(mask[:,2])
             arrays['truth'].append(truth);arrays['t0'].append(s['dates'][i+L].to_datetime64());arrays['sid'].append(sid)
             # All inputs labelled at most D-1; their rain interval ends at D07.

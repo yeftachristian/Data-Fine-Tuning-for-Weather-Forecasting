@@ -1,0 +1,72 @@
+[
+  {
+    "path": "aligned_data.py",
+    "bytes": 9625,
+    "sha256": "8ac8e02a7d38f2f0bdd18983c3fae1c67dcd33c62e2ee6e8c22f3e1a9fca5604"
+  },
+  {
+    "path": "analysis/occurrence_correction.csv",
+    "bytes": 3073,
+    "sha256": "95cfc8f8c133570aa44c4445cb8357ad897ff6bdb3a9245b438bbebc4dfda5a8"
+  },
+  {
+    "path": "analysis/occurrence_scope.json",
+    "bytes": 7034,
+    "sha256": "6f9d4a4f9e972af7bb2b107a0cd11afc543e73297e97ad9fb4526d506451b36b"
+  },
+  {
+    "path": "analysis/rain_events_seed.csv",
+    "bytes": 20879,
+    "sha256": "4ea7ad943d3f96a29da5ab4f689aa4c22f48762a82e0ac6d6149bf57f8b48434"
+  },
+  {
+    "path": "analysis/rain_events_summary.csv",
+    "bytes": 8342,
+    "sha256": "4b72fde3a195634c7caae15767f9febb9db1b4fe111c5e3d54fd9adc79281183"
+  },
+  {
+    "path": "analyze_new_runs.py",
+    "bytes": 10134,
+    "sha256": "c7a8f40669120540748ad66815ace145f37257b5eb5df1729b6cac48caeba662"
+  },
+  {
+    "path": "audit_table5_occurrence.py",
+    "bytes": 5228,
+    "sha256": "5b45906a968987f20cf229a1665af309acf6046e34bcbc5f284eb6ec97ebd8e8"
+  },
+  {
+    "path": "correct_baseline_occurrence.py",
+    "bytes": 6801,
+    "sha256": "06e39b15316368e7e8b04542ee6d64f5761f06efd347f907f8576c18efe216f7"
+  },
+  {
+    "path": "executed_source/aligned_data.py",
+    "bytes": 9552,
+    "sha256": "e8a64367d548afcf3090b06fcf4794a1ed9e665d2f933700782f516f7299f948"
+  },
+  {
+    "path": "executed_source/run_training.py",
+    "bytes": 14633,
+    "sha256": "2b7dac58e969bf2a7aed4410ab06cb55c2699d314645b0eb2e55aa405aea3ebc"
+  },
+  {
+    "path": "executed_source/run_training_gpu.py",
+    "bytes": 15753,
+    "sha256": "87df42a8cdc73d17db7dc62b9dbe6164063b99fe800c50eb61786879f00e188a"
+  },
+  {
+    "path": "OCCURRENCE_CORRECTION.md",
+    "bytes": 2188,
+    "sha256": "4ee55278f5623e8a699ff0a025422777d9f445004a79512f0adde4a21f01c2cf"
+  },
+  {
+    "path": "run_training.py",
+    "bytes": 14843,
+    "sha256": "b7a0e0ca82e138655f82575faa41f389af143301eb15b425ae9c273e83667cfc"
+  },
+  {
+    "path": "run_training_gpu.py",
+    "bytes": 15764,
+    "sha256": "9a96bf160a94a5f95c7c31db5300e27b841eb54eadd514debeecc0597ea1acca"
+  }
+]
